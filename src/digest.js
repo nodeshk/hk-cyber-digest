@@ -81,6 +81,10 @@ async function run() {
 
   // Generate Website HTML (docs/index.html)
   const hktToday = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Hong_Kong' });
+  const repositoryUrl = process.env.GITHUB_SERVER_URL && process.env.GITHUB_REPOSITORY
+    ? `${process.env.GITHUB_SERVER_URL}/${process.env.GITHUB_REPOSITORY}`
+    : 'https://github.com/nodeshk/hk-cyber-digest';
+  const workflowUrl = `${repositoryUrl}/actions/workflows/daily-digest.yml`;
   const rowsHtml = merged.map(i => `
     <tr>
       <td><span class="badge ${i.criticality.toLowerCase()}">${i.criticality}</span></td>
@@ -99,6 +103,8 @@ async function run() {
     table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
     th, td { border-bottom: 1px solid #e2e8f0; padding: 12px; text-align: left; vertical-align: top; }
     th { background: #f8fafc; }
+    .run-button { display: inline-block; padding: 8px 12px; border-radius: 4px; background: #166534; color: white; font-weight: bold; text-decoration: none; }
+    .run-button:hover { background: #14532d; }
     .badge { padding: 3px 8px; border-radius: 4px; font-size: 12px; font-weight: bold; }
     .high { background: #fee2e2; color: #991b1b; }
     .medium { background: #fef3c7; color: #92400e; }
@@ -107,6 +113,7 @@ async function run() {
 <body>
   <h1>Hong Kong Cyber & Data Breach Digest</h1>
   <p>Last updated: <strong>${hktToday} 08:00 HKT</strong></p>
+  <p><a class="run-button" href="${workflowUrl}">Run digest on GitHub</a></p>
   <table>
     <thead><tr><th>Severity</th><th>Date (HKT)</th><th>Incident</th><th>Source</th></tr></thead>
     <tbody>${rowsHtml || '<tr><td colspan="4">No incidents logged yet.</td></tr>'}</tbody>
