@@ -1,193 +1,192 @@
 import fs from 'fs';
+import http from 'http';
+import https from 'https';
+import path from 'path';
+import { pathToFileURL } from 'url';
 import Parser from 'rss-parser';
-import nodemailer from 'nodemailer';
+import { getFeeds } from './feeds.js';
+import { isRelevant } from './classify.js';
+import { finalise, mergeCandidates, normaliseFeedItem } from './archive.js';
+import { sendDigestEmail } from './email.js';
 
-const parser = new Parser();
+const ARCHIVE_PATH = 'docs/incidents.json';
+const STATUS_PATH = 'docs/status.json'; // generated each run, git-ignored, deployed with Pages
+const OVERRIDES_PATH = 'data/overrides.json';
+const rawLookback = Number(process.env.LOOKBACK_DAYS);
+const LOOKBACK_DAYS = Number.isFinite(rawLookback) && rawLookback > 0 ? rawLookback : 7;
+const inActions = Boolean(process.env.GITHUB_ACTIONS);
 
-const FEEDS = [
-  'https://govcert.gov.hk',
-  'https://info.gov.hk',
-  'https://bleepingcomputer.com',
-  'https://therecord.media',
-  'https://databreaches.net',
-  'https://google.com("Hong+Kong"+OR+"HKID"+OR+"PCPD")+("data+breach"+OR+"cyber+attack"+OR+"ransomware"+OR+"data+leak")&hl=en-HK&gl=HK&ceid=HK:en',
-  'https://google.com("香港"+OR+"私隱專員")+("資料外洩"+OR+"網絡攻擊"+OR+"勒索軟件")&hl=zh-HK&gl=HK&ceid=HK:zh-Hant'
-];
+const parser = new Parser({
+  timeout: 20000,
+  headers: {
+    'User-Agent': 'Mozilla/5.0 (compatible; hk-cyber-digest; +https://github.com/nodeshk/hk-cyber-digest)',
+    Connection: 'close'
+  },
+  customFields: { item: ['source'] }
+});
 
-const HK_TERMS = ['hong kong', 'hkcert', 'govcert', 'pcpd', 'hkid', '香港', '私隱專員'];
-const CYBER_TERMS = ['breach', 'attack', 'ransomware', 'leak', 'vulnerability', '資料外洩', '網絡攻擊', '勒索軟件'];
-
-function isRelevant(title = '', summary = '', feedUrl = '') {
-  if (feedUrl.includes('govcert.gov.hk')) return true;
-  const text = `${title} ${summary}`.toLowerCase();
-  const hasHK = HK_TERMS.some(t => text.includes(t));
-  const hasCyber = CYBER_TERMS.some(t => text.includes(t));
-  return hasHK && hasCyber;
+function warn(message) {
+  console.warn(inActions ? `::warning::${message}` : `WARN: ${message}`);
 }
 
-function getCriticality(title = '') {
-  const t = title.toLowerCase();
-  if (t.includes('ransomware') || t.includes('hkid') || t.includes('pcpd') || t.includes('勒索')) return 'High';
-  return 'Medium';
-}
-
-function escapeHtml(value = '') {
-  return String(value).replace(/[&<>"']/g, char => ({
-    '&': '&amp;',
-    '<': '&lt;',
-    '>': '&gt;',
-    '"': '&quot;',
-    "'": '&#39;'
-  })[char]);
-}
-
-function safeHttpUrl(value = '') {
+function readJson(filePath, fallback) {
+  if (!fs.existsSync(filePath)) return fallback;
   try {
-    const url = new URL(value);
-    return url.protocol === 'http:' || url.protocol === 'https:' ? url.href : '';
-  } catch {
-    return '';
+    return JSON.parse(fs.readFileSync(filePath, 'utf8'));
+  } catch (err) {
+    throw new Error(`${filePath} is not valid JSON: ${err.message}`);
   }
 }
 
-// Simple word-overlap deduplication
-function isDuplicate(title, existingTitles) {
-  const words = new Set(title.toLowerCase().replace(/[^\w\s\u4e00-\u9fa5]/g, '').split(/\s+/).filter(w => w.length > 3));
-  for (const prev of existingTitles) {
-    const prevWords = new Set(prev.toLowerCase().replace(/[^\w\s\u4e00-\u9fa5]/g, '').split(/\s+/).filter(w => w.length > 3));
-    const intersection = [...words].filter(x => prevWords.has(x));
-    if (words.size > 0 && intersection.length / Math.min(words.size, prevWords.size) >= 0.6) return true;
+const RETRYABLE_ERROR = /status code (429|5\d\d)|timed? ?out|ECONNRESET|ETIMEDOUT|EAI_AGAIN|socket hang up/i;
+const defaultSleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+
+export async function fetchWithRetry(fn, { retries = 2, baseDelayMs = 2000, sleep = defaultSleep } = {}) {
+  let lastErr;
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    try {
+      return await fn();
+    } catch (err) {
+      lastErr = err;
+      if (attempt === retries || !RETRYABLE_ERROR.test(err?.message || '')) throw err;
+      await sleep(baseDelayMs * (2 ** attempt));
+    }
   }
-  return false;
+  throw lastErr;
+}
+
+async function fetchFeed(feed) {
+  return fetchWithRetry(async () => {
+    const parsed = await parser.parseURL(feed.url);
+    if (!Array.isArray(parsed.items)) throw new Error('no items in feed');
+    return parsed.items;
+  });
+}
+
+function writeStepSummary(lines) {
+  if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${lines.join('\n')}\n`);
 }
 
 async function run() {
-  const cutoff = Date.now() - 24 * 60 * 60 * 1000;
-  const cutoff90Days = Date.now() - 90 * 24 * 60 * 60 * 1000;
-  const newItems = [];
-  const seenTitles = [];
+  const now = Date.now();
+  const nowIso = new Date(now).toISOString();
+  const feeds = getFeeds(LOOKBACK_DAYS);
 
-  for (const url of FEEDS) {
-    try {
-      const feed = await parser.parseURL(url);
-      for (const item of feed.items) {
-        const pubDate = item.isoDate ? new Date(item.isoDate).getTime() : Date.now();
-        if (pubDate < cutoff) continue;
-        if (!isRelevant(item.title, item.contentSnippet, url)) continue;
-        if (isDuplicate(item.title, seenTitles)) continue;
+  const results = new Array(feeds.length);
+  const directJobs = feeds.map((feed, idx) => ({ feed, idx })).filter(({ feed }) => !feed.aggregator);
+  const aggJobs = feeds.map((feed, idx) => ({ feed, idx })).filter(({ feed }) => feed.aggregator);
 
-        seenTitles.push(item.title);
-        newItems.push({
-          title: item.title,
-          date: new Date(pubDate).toLocaleString('en-HK', { timeZone: 'Asia/Hong_Kong' }),
-          source: feed.title || new URL(url).hostname,
-          summary: (item.contentSnippet || '').slice(0, 220) + '...',
-          link: item.link,
-          criticality: getCriticality(item.title),
-          within90Days: pubDate >= cutoff90Days ? 'Yes' : 'No',
-          status: 'Unverified'
-        });
+  const directPromise = Promise.allSettled(directJobs.map(({ feed }) => fetchFeed(feed)))
+    .then(settled => settled.forEach((res, i) => { results[directJobs[i].idx] = res; }));
+
+  // Stagger Google News queries slightly to reduce HTTP 429 throttling.
+  const aggPromise = (async () => {
+    for (let i = 0; i < aggJobs.length; i++) {
+      if (i > 0) await defaultSleep(1500);
+      const { feed, idx } = aggJobs[i];
+      try {
+        results[idx] = { status: 'fulfilled', value: await fetchFeed(feed) };
+      } catch (reason) {
+        results[idx] = { status: 'rejected', reason };
       }
-    } catch (err) {
-      console.error(`Failed feed ${url}:`, err.message);
     }
+  })();
+
+  await Promise.all([directPromise, aggPromise]);
+
+  const feedStatus = [];
+  const candidates = [];
+  const certItems = [];
+
+  results.forEach((result, idx) => {
+    const feed = feeds[idx];
+    if (result.status === 'rejected') {
+      warn(`Feed failed: ${feed.name} (${feed.url}): ${result.reason?.message || result.reason}`);
+      feedStatus.push({ name: feed.name, ok: false, error: String(result.reason?.message || result.reason) });
+      return;
+    }
+    const counts = { fetched: result.value.length, relevant: 0, undated: 0 };
+    const isCert = Boolean(feed.cert);
+    for (const raw of result.value) {
+      const { item, skip } = normaliseFeedItem(raw, feed, { now, lookbackDays: LOOKBACK_DAYS });
+      if (skip === 'undated') counts.undated++;
+      if (!item) continue;
+      if (isCert) certItems.push(item);
+      if (!isRelevant(item, feed)) continue;
+      counts.relevant++;
+      candidates.push(item);
+    }
+    if (counts.undated) warn(`${feed.name}: skipped ${counts.undated} undated item(s)`);
+    feedStatus.push({ name: feed.name, ok: true, ...counts });
+  });
+
+  const failed = feedStatus.filter(f => !f.ok);
+  if (failed.length === feeds.length) {
+    throw new Error('All feeds failed — archive left unchanged. Check network access and feed URLs.');
   }
 
-  // Load existing archive for the website
+  // Oldest first, so the earliest report of a story becomes the primary entry.
+  candidates.sort((a, b) => Date.parse(a.publishedAt) - Date.parse(b.publishedAt));
+
+  const previousRaw = fs.existsSync(ARCHIVE_PATH) ? fs.readFileSync(ARCHIVE_PATH, 'utf8') : '[]';
+  const archive = readJson(ARCHIVE_PATH, []);
+  const overrides = readJson(OVERRIDES_PATH, {});
+  const { items, added } = mergeCandidates(Array.isArray(archive) ? archive : [], candidates, { nowIso });
+  const finalItems = finalise(items, overrides, { certItems });
+
   fs.mkdirSync('docs', { recursive: true });
-  const archivePath = 'docs/incidents.json';
-  const archive = fs.existsSync(archivePath) ? JSON.parse(fs.readFileSync(archivePath, 'utf8')) : [];
-  const existingLinks = new Set(archive.map(i => i.link));
-  const merged = [...newItems.filter(i => !existingLinks.has(i.link)), ...archive].slice(0, 100);
-  fs.writeFileSync(archivePath, JSON.stringify(merged, null, 2));
+  const nextRaw = `${JSON.stringify(finalItems, null, 2)}\n`;
+  const changed = nextRaw !== previousRaw;
+  if (changed) fs.writeFileSync(ARCHIVE_PATH, nextRaw);
 
-  // Generate Website HTML (docs/index.html)
-  const hktToday = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Hong_Kong' });
-  const repositoryUrl = process.env.GITHUB_SERVER_URL && process.env.GITHUB_REPOSITORY
-    ? `${process.env.GITHUB_SERVER_URL}/${process.env.GITHUB_REPOSITORY}`
-    : 'https://github.com/nodeshk/hk-cyber-digest';
-  const workflowUrl = `${repositoryUrl}/actions/workflows/daily-digest.yml`;
-  const notReported = 'Not reported';
-  const rowsHtml = merged.map(i => {
-    const severity = ['High', 'Medium'].includes(i.criticality) ? i.criticality : 'Not rated';
-    const incidentTitle = escapeHtml(i.breachType || i.title || notReported);
-    const incidentLink = safeHttpUrl(i.link);
-    const incidentCell = incidentLink
-      ? `<a href="${escapeHtml(incidentLink)}" target="_blank" rel="noopener noreferrer">${incidentTitle}</a>`
-      : incidentTitle;
+  const addedIds = new Set(added.map(a => a.id));
+  const newVisible = finalItems.filter(i => addedIds.has(i.id) && !i.hidden);
+  const newIncidents = newVisible.filter(i => i.type === 'Incident');
+  const newNews = newVisible.filter(i => i.type !== 'Incident');
+  const emailItems = [...newIncidents, ...newNews];
 
-    return `
-    <tr>
-      <td>${escapeHtml(i.date || notReported)}</td>
-      <td>${escapeHtml(i.within90Days || notReported)}</td>
-      <td>${escapeHtml(i.status || 'Unverified')}</td>
-      <td>${escapeHtml(i.citedByHKCERT || notReported)}</td>
-      <td>${escapeHtml(i.sectorCategory || notReported)}</td>
-      <td>${escapeHtml(i.industrySubCategory || notReported)}</td>
-      <td>${escapeHtml(i.organisation || i.organization || notReported)}</td>
-      <td>${incidentCell}</td>
-      <td>${escapeHtml(i.compromisedData || i.summary || notReported)}</td>
-      <td>${escapeHtml(i.estimatedAffectedCount ?? notReported)}</td>
-      <td><span class="badge ${severity.toLowerCase().replace(/[^a-z]+/g, '-')}">${escapeHtml(severity)}</span></td>
-      <td>${escapeHtml(i.source || notReported)}</td>
-    </tr>`;
-  }).join('');
-
-  const webpageHtml = `<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HK Cyber Breach Monitor</title>
-  <style>
-    body { font-family: system-ui, sans-serif; max-width: 1000px; margin: 2rem auto; padding: 0 1rem; color: #1e293b; }
-    .table-wrap { overflow-x: auto; margin-top: 1rem; }
-    table { width: 100%; min-width: 1500px; border-collapse: collapse; }
-    th, td { border-bottom: 1px solid #e2e8f0; padding: 10px; text-align: left; vertical-align: top; }
-    th { background: #f8fafc; position: sticky; top: 0; }
-    .run-button { display: inline-block; padding: 8px 12px; border-radius: 4px; background: #166534; color: white; font-weight: bold; text-decoration: none; }
-    .run-button:hover { background: #14532d; }
-    .badge { padding: 3px 8px; border-radius: 4px; font-size: 12px; font-weight: bold; }
-    .high { background: #fee2e2; color: #991b1b; }
-    .medium { background: #fef3c7; color: #92400e; }
-  </style>
-</head>
-<body>
-  <h1>Hong Kong Cyber & Data Breach Digest</h1>
-  <p>Last updated: <strong>${hktToday} 08:00 HKT</strong></p>
-  <p><a class="run-button" href="${workflowUrl}">Run digest on GitHub</a></p>
-  <div class="table-wrap">
-    <table>
-      <thead><tr><th>Date Reported</th><th>90-Day Window</th><th>Status</th><th>Cited by HKCERT</th><th>Sector Category</th><th>Industry Sub-Category</th><th>Organisation / Company Name</th><th>Breach Type &amp; Root Cause</th><th>Compromised Data Details</th><th>Estimated Affected Count</th><th>Severity</th><th>Source</th></tr></thead>
-      <tbody>${rowsHtml || '<tr><td colspan="12">No incidents logged yet.</td></tr>'}</tbody>
-    </table>
-  </div>
-</body>
-</html>`;
-  fs.writeFileSync('docs/index.html', webpageHtml);
-
-  // Send Daily Email if new items found
-  if (newItems.length > 0 && process.env.SMTP_HOST) {
-    const transporter = nodemailer.createTransport({
-      host: process.env.SMTP_HOST,
-      port: Number(process.env.SMTP_PORT || 587),
-      secure: false,
-      auth: { user: process.env.SMTP_USER, pass: process.env.SMTP_PASS }
-    });
-
-    const emailBody = newItems.map((item, idx) => `
-      <p><strong>${idx + 1}. ${item.title}</strong> [${item.criticality}]<br>
-      Date: ${item.date} | Source: ${item.source}<br>
-      ${item.summary}<br>
-      <a href="${item.link}">Read article</a></p>
-    `).join('<hr>');
-
-    await transporter.sendMail({
-      from: process.env.SMTP_USER,
-      to: process.env.RECIPIENT_EMAIL,
-      subject: `Daily Hong Kong Cyber Breach Digest - ${hktToday}`,
-      html: `<h2>Daily Hong Kong Cyber Breach Digest (${hktToday})</h2>${emailBody}<p><a href="${process.env.SITE_URL || ''}">View Full Web Archive</a></p>`
-    });
+  const hktToday = new Date(now).toLocaleDateString('en-CA', { timeZone: 'Asia/Hong_Kong' });
+  let emailStatus;
+  try {
+    emailStatus = await sendDigestEmail(emailItems, { dateLabel: hktToday });
+  } catch (err) {
+    emailStatus = `failed: ${err.message}`;
+    warn(`Email ${emailStatus}`);
   }
+
+  fs.writeFileSync(STATUS_PATH, `${JSON.stringify({
+    lastRunAt: nowIso,
+    lookbackDays: LOOKBACK_DAYS,
+    newItems: newVisible.length,
+    newIncidents: newIncidents.length,
+    totalItems: finalItems.filter(i => !i.hidden).length,
+    feeds: feedStatus
+  }, null, 2)}\n`);
+
+  const summary = [
+    `## HK Cyber Digest – ${hktToday}`,
+    `- New items: **${newVisible.length}** (${newIncidents.length} incidents, ${newNews.length} policy/news; archive: ${finalItems.length}, ${changed ? 'updated' : 'unchanged'})`,
+    `- Email: ${emailStatus}`,
+    '',
+    '| Feed | Status | Fetched | Relevant |',
+    '|---|---|---|---|',
+    ...feedStatus.map(f => `| ${f.name} | ${f.ok ? '✅' : `❌ ${String(f.error).replace(/[\r\n|]+/g, ' ')}`} | ${f.fetched ?? '-'} | ${f.relevant ?? '-'} |`),
+    '',
+    ...newVisible.map(i => `- [${i.title}](${i.link}) — ${i.source} (${i.severity})`)
+  ];
+  console.log(summary.join('\n'));
+  writeStepSummary(summary);
 }
 
-run();
+const isMain = process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href;
+if (isMain) {
+  run()
+    .catch(err => {
+      console.error(inActions ? `::error::${err.message}` : err);
+      process.exitCode = 1;
+    })
+    .finally(() => {
+      http.globalAgent.destroy();
+      https.globalAgent.destroy();
+    });
+}
