@@ -84,8 +84,8 @@ const STOP = new Set([
   'hong', 'kong', 'data', 'breach', 'breaches', 'leak', 'leaked', 'hack', 'hacked', 'hackers', 'hacker', 'cyber', 'attack', 'attacks', 'cyberattack', 'cyberattacks', 'personal', 'information', 'security', 'incident', 'privacy', 'exposes', 'exposed'
 ]);
 const STOP_BIGRAMS = new Set([
-  '香港', '本港', '資料', '料外', '外洩', '個人', '人資', '黑客', '客入', '入侵', '私隱', '隱公', '公署', '隱專', '專員', '網絡', '絡攻', '攻擊', '數據', '據外',
-  '遭黑', '被黑', '事故', '洩露', '洩漏', '保安', '資訊', '訊保', '安事', '暗網', '勒索', '索軟', '軟件', '涉及', '影響'
+  '香港', '本港', '資料', '料外', '外洩', '外泄', '個人', '人資', '黑客', '客入', '入侵', '私隱', '隱公', '公署', '隱專', '專員', '網絡', '絡攻', '攻擊', '網攻', '數據', '據外',
+  '遭黑', '被黑', '事故', '洩露', '洩漏', '泄露', '泄漏', '保安', '資訊', '訊保', '安事', '暗網', '勒索', '索軟', '軟件', '涉及', '影響'
 ]);
 export function tokens(text = '') {
   const lower = String(text).replace(/(?<=\d),(?=\d)/g, '').toLowerCase();

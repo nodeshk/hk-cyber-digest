@@ -1,10 +1,41 @@
-import { canonicalOrg, classify } from './classify.js';
+import {
+  affectedCount,
+  breachType,
+  canonicalOrg,
+  classify,
+  compromisedData,
+  organisation,
+  sector,
+  severity,
+  stripFalseFriends
+} from './classify.js';
 import { canonicalLink, cleanSource, cleanTitle, makeId, safeHttpUrl, similarity, tokens } from './text.js';
 
 export const DAY_MS = 24 * 60 * 60 * 1000;
 const DUP_THRESHOLD = 0.55;
 const DUP_WINDOW_DAYS = 5;
 const SUMMARY_MAX = 300;
+
+const OFFICIAL_HOSTS = /^(?:www\.)?(?:info\.gov\.hk|hkma\.gov\.hk|sfc\.hk|govcert\.gov\.hk|hkcert\.org|pcpd\.org\.hk|ia\.org\.hk)$/i;
+const AGGREGATOR_HOSTS = /^news\.google\.com$/i;
+
+/** Lower is more authoritative: 1 official HK govt/regulator, 2 direct publisher, 3 aggregator. */
+export function sourceRank(link = '') {
+  const safe = safeHttpUrl(link);
+  if (!safe) return 3;
+  try {
+    const host = new URL(safe).hostname;
+    if (OFFICIAL_HOSTS.test(host)) return 1;
+    if (AGGREGATOR_HOSTS.test(host)) return 3;
+    return 2;
+  } catch {
+    return 3;
+  }
+}
+
+export function isOfficialLink(link = '') {
+  return sourceRank(link) === 1;
+}
 
 /** Fields derived by heuristics; recomputed every run so classifier fixes apply retroactively. */
 const DERIVED = ['type', 'organisation', 'sectorCategory', 'industrySubCategory', 'breachType', 'compromisedData', 'estimatedAffectedCount', 'severity'];
@@ -134,8 +165,8 @@ export function isCitedByHKCERT(item, certItems) {
 }
 
 /**
- * Merge new candidates into the archive. Returns { items, added } where `added`
- * are the genuinely new entries (for the email).
+ * Merge new candidates into the archive, promoting direct/official primary links
+ * over aggregator redirects while keeping IDs and firstSeenAt stable.
  */
 export function mergeCandidates(archive, candidates, { nowIso = new Date().toISOString() } = {}) {
   const items = archive.map(i => ({
@@ -147,23 +178,85 @@ export function mergeCandidates(archive, candidates, { nowIso = new Date().toISO
   for (const cand of candidates) {
     const dup = findDuplicate(cand, items, cache);
     if (dup) {
-      if (canonicalLink(dup.link) !== canonicalLink(cand.link)) {
+      if (Date.parse(cand.publishedAt) < Date.parse(dup.publishedAt)) {
+        dup.publishedAt = cand.publishedAt;
+      }
+      const candCanon = canonicalLink(cand.link);
+      const dupCanon = canonicalLink(dup.link);
+      if (candCanon !== dupCanon) {
         dup.relatedLinks = dup.relatedLinks || [];
-        if (!dup.relatedLinks.some(r => canonicalLink(r.link) === canonicalLink(cand.link))) {
+        if (sourceRank(cand.link) < sourceRank(dup.link)) {
+          dup.relatedLinks = dup.relatedLinks.filter(r => canonicalLink(r.link) !== candCanon);
+          if (!dup.relatedLinks.some(r => canonicalLink(r.link) === dupCanon)) {
+            dup.relatedLinks.push({ source: dup.source, title: dup.title, link: dup.link });
+          }
+          dup.title = cand.title;
+          dup.link = cand.link;
+          dup.source = cand.source;
+          if (cand.summary || dup.summary) dup.summary = cand.summary || dup.summary;
+          cache.delete(dup);
+        } else if (!dup.relatedLinks.some(r => canonicalLink(r.link) === candCanon)) {
           dup.relatedLinks.push({ source: cand.source, title: cand.title, link: cand.link });
         }
       }
       continue;
     }
-    const item = { ...cand, firstSeenAt: nowIso, status: 'Unverified' };
+    const item = {
+      ...cand,
+      firstSeenAt: nowIso,
+      status: isOfficialLink(cand.link) ? 'Official' : 'Unverified'
+    };
     items.push(item);
     added.push(item);
   }
   return { items, added };
 }
 
+function splitCsv(val = '') {
+  return String(val).split(',').map(s => s.trim()).filter(Boolean);
+}
+
+/** Enrich missing/partial impact fields from related reports covering the same incident. */
+function enrichWithRelated(item, base) {
+  if (base.type !== 'Incident' || !(item.relatedLinks || []).length) return base;
+  const relatedTitles = item.relatedLinks.map(r => r.title || '').filter(Boolean);
+  if (!relatedTitles.length) return base;
+
+  const relatedText = relatedTitles.join('. ');
+  const relatedClean = stripFalseFriends(relatedText);
+  const combinedClean = stripFalseFriends(`${item.title}. ${item.summary || ''}. ${relatedText}`);
+
+  const org = base.organisation || relatedTitles.map(t => organisation(t)).find(Boolean) || '';
+  const relCount = affectedCount(relatedClean);
+  const countVals = [base.estimatedAffectedCount, relCount].filter(n => n !== null);
+  const estimatedAffectedCount = countVals.length ? Math.max(...countVals) : null;
+
+  const data = [...new Set([...splitCsv(base.compromisedData), ...splitCsv(compromisedData(relatedClean))])].join(', ');
+  const bt = [...new Set([...splitCsv(base.breachType), ...splitCsv(breachType(relatedClean))])].slice(0, 2).join(', ');
+  const sec = base.sectorCategory
+    ? { sectorCategory: base.sectorCategory, industrySubCategory: base.industrySubCategory }
+    : sector(relatedClean, { org });
+
+  return {
+    ...base,
+    organisation: org,
+    sectorCategory: sec.sectorCategory,
+    industrySubCategory: sec.industrySubCategory,
+    breachType: bt,
+    compromisedData: data,
+    estimatedAffectedCount,
+    severity: severity({
+      type: base.type,
+      text: combinedClean,
+      count: estimatedAffectedCount,
+      sectorCategory: sec.sectorCategory,
+      compromisedData: data
+    })
+  };
+}
+
 /**
- * Recompute derived fields, apply manual overrides/additions, sort newest first.
+ * Recompute derived fields (with cross-report enrichment), apply manual overrides/additions, sort newest first.
  * overrides = { overrides: { [id]: {...fields, hidden?} }, additions: [ {...item} ] }
  */
 export function finalise(items, overrides = {}, { certItems = [] } = {}) {
@@ -179,14 +272,15 @@ export function finalise(items, overrides = {}, { certItems = [] } = {}) {
     const item = migrateLegacy(raw);
     // Override-only fields are re-applied below, so removing an override reverts it.
     delete item.hidden;
-    if (!item.manual) item.status = 'Unverified';
-    Object.assign(item, classify(item));
+    if (!item.manual) item.status = isOfficialLink(item.link) ? 'Official' : 'Unverified';
+    Object.assign(item, enrichWithRelated(item, classify(item)));
     if (item.citedByHKCERT !== 'Yes' && isCitedByHKCERT(item, certItems)) item.citedByHKCERT = 'Yes';
     byId.set(item.id, item);
   }
   for (const item of additions) {
     const existing = byId.get(item.id);
-    byId.set(item.id, { ...classify(item), ...item, relatedLinks: item.relatedLinks || existing?.relatedLinks });
+    const merged = { ...item, relatedLinks: item.relatedLinks || existing?.relatedLinks };
+    byId.set(item.id, { ...enrichWithRelated(merged, classify(merged)), ...merged });
   }
   for (const [id, fields] of Object.entries(overrides.overrides || {})) {
     if (byId.has(id)) {

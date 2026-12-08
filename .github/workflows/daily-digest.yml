@@ -2,6 +2,9 @@
 name: Daily HK Cyber Digest
 
 on:
+  push:
+    branches: [master]
+    paths: ['docs/**', 'src/**', 'data/**', '.github/workflows/daily-digest.yml']
   schedule:
     - cron: '0 0 * * *' # Runs at 00:00 UTC = 08:00 HKT daily
   workflow_dispatch:     # Lets you click "Run workflow" manually anytime

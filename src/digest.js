@@ -6,7 +6,7 @@ import { pathToFileURL } from 'url';
 import Parser from 'rss-parser';
 import { getFeeds } from './feeds.js';
 import { isRelevant } from './classify.js';
-import { finalise, mergeCandidates, normaliseFeedItem } from './archive.js';
+import { finalise, mergeCandidates, normaliseFeedItem, sourceRank } from './archive.js';
 import { sendDigestEmail } from './email.js';
 
 const ARCHIVE_PATH = 'docs/incidents.json';
@@ -38,8 +38,15 @@ function readJson(filePath, fallback) {
   }
 }
 
-const RETRYABLE_ERROR = /status code (429|5\d\d)|timed? ?out|ECONNRESET|ETIMEDOUT|EAI_AGAIN|socket hang up/i;
+const RETRYABLE_ERROR = /status code (429|5\d\d)|timed? ?out|ECONNRESET|ETIMEDOUT|EAI_AGAIN|ECONNREFUSED|ENETUNREACH|EHOSTUNREACH|ENOTFOUND|socket hang up/i;
 const defaultSleep = ms => new Promise(resolve => setTimeout(resolve, ms));
+
+function isRetryableError(err) {
+  if (!err) return false;
+  if (err.name === 'AggregateError') return true;
+  if (RETRYABLE_ERROR.test(`${err.code || ''} ${err.message || ''}`)) return true;
+  return Array.isArray(err.errors) && err.errors.some(isRetryableError);
+}
 
 export async function fetchWithRetry(fn, { retries = 2, baseDelayMs = 2000, sleep = defaultSleep } = {}) {
   let lastErr;
@@ -48,7 +55,7 @@ export async function fetchWithRetry(fn, { retries = 2, baseDelayMs = 2000, slee
       return await fn();
     } catch (err) {
       lastErr = err;
-      if (attempt === retries || !RETRYABLE_ERROR.test(err?.message || '')) throw err;
+      if (attempt === retries || !isRetryableError(err)) throw err;
       await sleep(baseDelayMs * (2 ** attempt));
     }
   }
@@ -60,7 +67,7 @@ async function fetchFeed(feed) {
     const parsed = await parser.parseURL(feed.url);
     if (!Array.isArray(parsed.items)) throw new Error('no items in feed');
     return parsed.items;
-  });
+  }, { baseDelayMs: feed.aggregator ? 3000 : 2000 });
 }
 
 function writeStepSummary(lines) {
@@ -82,7 +89,7 @@ async function run() {
   // Stagger Google News queries slightly to reduce HTTP 429 throttling.
   const aggPromise = (async () => {
     for (let i = 0; i < aggJobs.length; i++) {
-      if (i > 0) await defaultSleep(1500);
+      if (i > 0) await defaultSleep(2500);
       const { feed, idx } = aggJobs[i];
       try {
         results[idx] = { status: 'fulfilled', value: await fetchFeed(feed) };
@@ -100,9 +107,10 @@ async function run() {
 
   results.forEach((result, idx) => {
     const feed = feeds[idx];
+    const tier = feed.tier || 'other';
     if (result.status === 'rejected') {
       warn(`Feed failed: ${feed.name} (${feed.url}): ${result.reason?.message || result.reason}`);
-      feedStatus.push({ name: feed.name, ok: false, error: String(result.reason?.message || result.reason) });
+      feedStatus.push({ name: feed.name, tier, ok: false, error: String(result.reason?.message || result.reason) });
       return;
     }
     const counts = { fetched: result.value.length, relevant: 0, undated: 0 };
@@ -117,7 +125,7 @@ async function run() {
       candidates.push(item);
     }
     if (counts.undated) warn(`${feed.name}: skipped ${counts.undated} undated item(s)`);
-    feedStatus.push({ name: feed.name, ok: true, ...counts });
+    feedStatus.push({ name: feed.name, tier, ok: true, ...counts });
   });
 
   const failed = feedStatus.filter(f => !f.ok);
@@ -125,8 +133,8 @@ async function run() {
     throw new Error('All feeds failed — archive left unchanged. Check network access and feed URLs.');
   }
 
-  // Oldest first, so the earliest report of a story becomes the primary entry.
-  candidates.sort((a, b) => Date.parse(a.publishedAt) - Date.parse(b.publishedAt));
+  // Primary direct/official sources first, then oldest first within the same rank.
+  candidates.sort((a, b) => sourceRank(a.link) - sourceRank(b.link) || Date.parse(a.publishedAt) - Date.parse(b.publishedAt));
 
   const previousRaw = fs.existsSync(ARCHIVE_PATH) ? fs.readFileSync(ARCHIVE_PATH, 'utf8') : '[]';
   const archive = readJson(ARCHIVE_PATH, []);
