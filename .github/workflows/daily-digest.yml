@@ -5,6 +5,16 @@ on:
   schedule:
     - cron: '0 0 * * *' # Runs at 00:00 UTC = 08:00 HKT daily
   workflow_dispatch:     # Lets you click "Run workflow" manually anytime
+    inputs:
+      lookback_days:
+        description: 'Lookback window in days'
+        required: false
+        default: '7'
+        type: string
+
+concurrency:
+  group: daily-digest
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -22,27 +32,35 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
+          cache: 'npm'
 
-      - run: npm install
+      - run: npm ci
+
+      - name: Run tests
+        run: npm test
 
       - name: Run Digest Script
         env:
+          LOOKBACK_DAYS: ${{ inputs.lookback_days || '7' }}
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
           SMTP_USER: ${{ secrets.SMTP_USER }}
           SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          SMTP_FROM: ${{ secrets.SMTP_FROM }}
           RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
           SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
         run: npm run build
 
-      - name: Commit updated webpage to GitHub
+      - name: Commit updated archive to GitHub
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@://github.com"
-          git add docs/
-          git diff --quiet && git diff --staged --quiet || git commit -m "Update daily cyber digest"
-          git push
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/incidents.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Update daily cyber digest"
+            git push
+          fi
 
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5

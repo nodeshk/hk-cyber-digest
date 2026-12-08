@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "build": "node src/digest.js"
+    "build": "node src/digest.js",
+    "test": "node --test"
   },
   "dependencies": {
     "nodemailer": "^6.9.16",
