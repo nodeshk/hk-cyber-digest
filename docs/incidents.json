@@ -1,5 +1,128 @@
 [
   {
+    "id": "68c015efc278",
+    "publishedAt": "2026-12-08T09:15:00.000Z",
+    "firstSeenAt": "2026-12-08T10:42:48.242Z",
+    "title": "與銀行有關的騙案通知",
+    "link": "https://www.info.gov.hk/gia/general/202612/08/P2026120800511.htm",
+    "source": "政府新聞公報",
+    "summary": "下稿代香港金融管理局發出︰ 香港金融管理局（金管局）呼籲市民提高警覺，留意以下銀行已就欺詐網站、網上銀行登入畫面、偽冒電郵或其他騙案發出新聞稿。有關銀行已向金管局匯報事件，其新聞稿的超連結已上載至金管局網站。 銀行 騙案類別 螞蟻銀行（香港）有限公司 「網絡釣魚」短訊 中國建設銀行（亞洲）股份有限公司 欺詐網站、網上銀行登入畫面及流動應用程式 金管局提醒公眾，銀行不會透過短訊或電郵超連結，引領他們到其網站進行交易，更不會以電話、電郵及手機短訊（包括以超連結方式），要求客戶提供任何敏感資料（包括登入密碼和一次性密碼）。…",
+    "status": "Official",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Phishing / Scam",
+    "compromisedData": "Phone numbers, Email addresses, Credentials",
+    "severity": "High"
+  },
+  {
+    "id": "a58894ce99fc",
+    "publishedAt": "2026-12-08T09:15:00.000Z",
+    "firstSeenAt": "2026-12-08T10:42:48.242Z",
+    "title": "香港銀行同業結算有限公司提醒公眾慎防偽冒網站",
+    "link": "https://www.info.gov.hk/gia/general/202612/08/P2026120800501.htm",
+    "source": "政府新聞公報",
+    "summary": "下稿代香港金融管理局發出︰ 香港銀行同業結算有限公司（結算公司）近日發現一個偽冒成仿如結算公司官方網站的詐騙網站hkmonetaryauthority.co。該偽冒網站偽裝成「買家網上安全保障」，提供轉數快FPS網上交易安全服務，包括1）退款、2）舉報未經授權的網上交易，以及3）網上交易支援。該網站企圖誘騙用戶提供個人證件號碼、身分證照片以及電話號碼以進行實名驗證，從而獲得現金獎勵。此外，該網站意圖誘導用戶提供銀行名稱、銀行帳號和銀行帳號持有人姓名，以便從其平台的虛擬錢包充值和提款，及進一步引導用戶與偽冒客服的人員進行對話。 請注意以上偽冒網站連結的結尾可能有多種組合，例如：…",
+    "status": "Official",
+    "type": "Policy / News",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Phishing / Scam",
+    "severity": "Low"
+  },
+  {
+    "id": "e8a9a1509838",
+    "publishedAt": "2026-12-08T09:15:00.000Z",
+    "firstSeenAt": "2026-12-08T10:42:48.242Z",
+    "title": "Scam alert related to banks",
+    "link": "https://www.info.gov.hk/gia/general/202612/08/P2026120800510.htm",
+    "source": "HK Government Press Releases",
+    "summary": "The following is issued on behalf of the Hong Kong Monetary Authority: The Hong Kong Monetary Authority (HKMA) wishes to alert members of the public to the press releases issued by the banks listed below relating to fraudulent websites, internet banking login screens, phishing emails or other…",
+    "status": "Official",
+    "type": "Policy / News",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Phishing / Scam",
+    "severity": "Low"
+  },
+  {
+    "id": "9b9b73f87a43",
+    "publishedAt": "2026-12-08T09:00:22.000Z",
+    "firstSeenAt": "2026-12-08T10:42:48.242Z",
+    "title": "Amway安利香港資料外泄 疑送貨單資料未經授權存取 涉7000客戶",
+    "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxNSXlvZ3pMcFo2QUR1ckd5ZmUxVXNLWTltelZQdjRrM0xKMzltZlBQb1BqYkRkVnNCOV9pM05ub2ZWME9CVzhOX1hGX0hfajYxRUtDV3pRa3cwaC1tWUQ3c1RqNVhza0VaNTVPZHVLclNzbmlWT1B0SFNaMHJjVTJacVZ4QU01QUhsVUFlakk5UjlxQVk3M3RsamJRQ19RNHVlYTVLWXZJdzlzWFhhd3JyZXhJUF9hcERMZVJPUzVDb2VQenFWWjFRcGo2QXp1MXZJT253X1Q5d0NVYk1oeWJrdmZ0dkFNZlQ0Q29rRE9Wc3Y1a1BEQzMtYWhGM09TeXZ4eDFwRnJ5azNrS0RkTUxtTS1ZVER1MEhRbzlyeXNZUWd5UXlfV1l0SnNHbFMxZERFTHozLXNUTk9LM2ZkYlBDSFg2cHU3a3piWUwtajdIUmk3R2x0RnNYcHNvc0kzTXRhWXhiWVFpSUZ1c2FzWVlmdmdIVkJELXA0RE81WmVLU2xaaXQ1YjBDTjF3LWhndnM1STRweDQtczQ?oc=5",
+    "source": "香港01",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Amway安利香港",
+    "breachType": "Data leak / exposure",
+    "estimatedAffectedCount": 7000,
+    "severity": "Medium"
+  },
+  {
+    "id": "aafb73c1a12a",
+    "publishedAt": "2026-12-08T08:25:11.000Z",
+    "firstSeenAt": "2026-12-08T10:42:48.242Z",
+    "title": "Hong Kong privacy watchdog updates social media guidelines amid wave of data breaches",
+    "link": "https://hongkongfp.com/2026/12/08/hong-kong-privacy-watchdog-updates-social-media-guidelines-amid-wave-of-data-breaches/",
+    "source": "Hong Kong Free Press",
+    "summary": "Hong Kong’s privacy watchdog has issued a new personal data privacy guideline amid a spate of data breaches citywide, most recently involving a cinema chain that saw the data of some 30,000 users leaked. The Office of the Privacy Commissioner for Personal Data (PCPD) on Tuesday published the…",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Hospitality & Leisure",
+    "industrySubCategory": "Hospitality / travel",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
+    "id": "d77502338e01",
+    "publishedAt": "2026-12-08T06:21:30.000Z",
+    "firstSeenAt": "2026-12-08T10:42:48.242Z",
+    "title": "私隱公署發布社交媒體指引 應對個人資料外洩風險",
+    "link": "https://news.google.com/rss/articles/CBMi7wJBVV95cUxQcnRDN3BEUDl5Q1ZEOFI3REdEUTNvYXd1VzBnY2VadjBETF84Y1BMWEJKa3pSSUZ1bDFBQnN3LXpzZUw5Vkk0TmRHclBVSUxaNEtSdEEwYlNrQmt0dC04bW1POUVOZG9GRjBCNWxXb0NCdnNlQ2dmTVVsSTlkaHJsLTVBOERSUGlLRXd6QXNacFAxSzlUdW1sLUNyUUpDRTJRbGVpZWJwVk9WSDhTOUI4UTdxMUJDUEtkWEM4QU51TUZpZzIteGdQNjJtX1FHVHY0aUxxUENla2JORGh3N1VXTlBaWVJGSzZtZ3VxZ1JQNEZuVnN2OGRRbThoajhKUkxvMldYYUxoRWVnUGdXZmY5NElLQlpqNHNOVlppcEVTM1MxSGpjRlJnSXA3S1BKenh3SFV1RG9KNzhYSFhLbjZsWDBDV2l1MGh1VHg1Ukl5MDRjWXdyYk43bzBrdm92cmU0N1lCRlFUN3RjVy0tdTJF?oc=5",
+    "source": "巴士的報",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
+    "id": "c7bbcb067912",
+    "publishedAt": "2026-12-08T06:09:58.000Z",
+    "firstSeenAt": "2026-12-08T10:42:48.242Z",
+    "title": "資料外泄｜私隱專員公署發布使用社交媒體新指引 籲分享資料前三思",
+    "link": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxQR2N4dG5oSENDNEdLVFd4eThlYml1S1BENHp2bXVaSkhhX3dlU1docHEzTnVSLXFqV0RhWXkyN2JheW56RTdXNk43ZWVvZ2ZnVE4tSU1CR0J0eHhxbW44OC1GaFlHQ1VWU0FLVTBVZmV0UmJSWTE5RUI4c0ZMTUh1encxcVRnQlBXOHZ1SzVwdVEwMU5oY2taV2NKVV80RkpPSF9pWWJiSjl4QUMyV05zYkJodlRvcGEwRDZWQV9JVG5fZC05d2I5TjJMbmplY0tGaHpFUF92a1VGM1dRWnNTWFR4ci1WLW9jNlhmMlRONE8tVWN2QjFqaDMweWNHYnBlX2R0ZzlsWXI3ZHVVX3V4Vk5fVVBEODF1MmkxaldaTEZiazNXSGVYVDRjUmx2NGswZTVjRXoxX0JSb2haTDhfRGV1dHFBaTRKcWVzak0yUXdEWE1UVm1LREtaRjhqWGtvTHhrVy1ueFRPb2ZLNTNjd3JzSUs4VVN2Yy1xSE9OY2FjQVJIazYzMzBaRUJ5V1FYeG1pTXNpLW5LWUdlZy1qdmR3Sk9PaDdMUUFBYVdRS25qM0JBZzNMcDdkbUtzdUdCZVpv?oc=5",
+    "source": "香港經濟日報HKET",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
+    "id": "86bd276e2c1f",
+    "publishedAt": "2026-12-08T05:16:00.000Z",
+    "firstSeenAt": "2026-12-08T10:42:48.242Z",
+    "title": "私隱公署新指引應對資料外洩事故 籲留意平台用個人資料訓練AI",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NQl9uWlZEdzk5bXVxdm53UnVZWjctdWRiUTZsXzZRSldzUUlybmdOLVVCZmoxMWdYSkNGbjZ0VGVMZ0RaaEhmeVk5N0JzN2xybC0xVDk4VjBZMlJXRWtmS2JBQkVKdE1Yc3VqLWRsTQ?oc=5",
+    "source": "香港電台新聞網",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
+    "id": "ac874cae7805",
+    "publishedAt": "2026-12-08T03:26:00.000Z",
+    "firstSeenAt": "2026-12-08T10:42:48.242Z",
+    "title": "【獨家文章】資料外泄原因與防範對策- 港人博評- 港人講地",
+    "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPYXZGMlFWVmZoMHB1cFhxRnZWQ2ZmbENOUTZQNjJBLUN0M0pEQVo3ODllWXAwTDNKR0MxTUtTWmdwUmcxR21lb3RXMDRjUWMtME9Yak9EUHpkWlhBbHQzeW9EVFNxd1RzNTdjUE1xQ04xT1VFcEd4c1l2MXJxT3VsWXF0OEhlM1VhZHVDMmJuakd3WG85ZEZBNVJ3VndieEdxYTc5ME1KUlF2bGtKdlZtR2JqUlcySFZhaXpabi1Md3ZEUUg5bnZUQnNReEFxUFFrNkZxd1RQYkxBaXQxcERSZ1U5TVNwU0VYeUhmbnRxWXJXbGtUaWtNXzhiWjczODF1RnJ4TmVoUGVlUmFWT2I5TUJCSFk0MlNGRmRwbnVTMk1TeHEtNDhKOEZDNUdDZw?oc=5",
+    "source": "LOOOP MEDIA LIMITED",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
     "id": "214b5d9aee3b",
     "publishedAt": "2026-12-07T16:26:16.000Z",
     "firstSeenAt": "2026-12-08T02:31:42.508Z",
@@ -12,7 +135,24 @@
     "sectorCategory": "Finance & Insurance",
     "industrySubCategory": "Banking",
     "breachType": "Hacking / unauthorised access",
-    "severity": "Medium"
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "香港01",
+        "title": "渣打網銀「死機」逾45小時終復常 傳遭黑客攻擊高層對防火牆憂慮",
+        "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxOeDJxWmVKUUg5UVVnX2V6TnhLamhlZ2o2U1B2bXdoUHVzazJKaDJ5T09XQXhTMDFWYWZjNTRMV19jVjVLVFRxLTJiZ091UE5KSGRvcUx6MmxlWUVtamVkVHhQMHhqVVc0RnprVWREOWR5aXdJbXJ5UmRMbG83Vm1ScFpraHNpeE5Odjh6ZWhZTGF4SlJQNHdGX09yRlZrRkdkcllJSzl0dTlxMG85MXRHRGFjczhmN1NRN05TOHh2SW1jY2VfamlaTHhpOW4wNnpGLXRGSjlITThOUmswZmN0Q2hZN1JjUlZIZkw1STRBNjdXOXpQblhsSmFRbEdqS0t1ckRfSXpWRVVwRHpENHJLaVJ2QjhEMzJHOTIyWWpVZ2VNaXVPb291VmJaOUhsSVpsSjFlczFwVHBtQlRFRW9BSW5OcFh0UGE2NHBqR3R6YUVYb1hBYkRocGJQNFptY3puVlNnT3VJd0tLRlgxSW51MTlobTg2S3VpVl9GOFRYajRfSmlWdlhZdWhtdDFsd2dTdWRIbm9lRVBSbHhnWFJ4ejk5WTVZbTZzVjlGZlNZbG42MldV?oc=5"
+      },
+      {
+        "source": "BigGo Finance",
+        "title": "Standard Chartered Online Banking Outage Tops 45 Hours; Cyberattack Suspected, Firewall Defenses Questioned",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1hMWlVdVFibVNhY0Y1c3BxX1FacmJTTVBEblNmT2R3c3I2QXRQZVh2eXc1VzVFckkzUDdPMFV1aW5DOXNRbEpQMERPZVVaVTlIeUFrNmpMUmZOTTRlbU9Hbm5KX3Jxc3EzNGhHOXlrZTZGcmtzdmc?oc=5"
+      },
+      {
+        "source": "Yahoo 財經",
+        "title": "網絡安全｜受網絡攻擊暫停 渣打網上手機銀行服務恢復 彭博：香港新加坡印度等受影響",
+        "link": "https://news.google.com/rss/articles/CBMikwRBVV95cUxNbVFpR2lVZXBTYWZFTUs5YnRRTGlWVHpfTDNxMHZmYWlmeTBrM3k3R1JBdG9CaENGdURmYXJOWTVIMEpBZkx5SGkxOVR1dnRzN2RGeURFTUNGYUNSdV8teHZrWjhFMkM1UUFyWHFoOXNRV1lfV0oxY3hDN0tEYlJORHhrR1NFVkx5WHFIZGRXNDFKdUdlS1ZaelBTRVQ3Tml6X3V2Y2NxU21YNXkzX25OZWZCZnVvUmNVdHBsQ3ZDd1EzUTIta3RDbGU4VFlWUHJZQmRFdEVvaGFCR3k1NnJYQUdjNmo3YW9ZVC0zaGJNT3dWX0dQN3NXNDNwUzVudDNHRC1hVm5uTGVKdWhTNTlKX3ZRc0I3X01kVEJxRlEwRTJqWWNLbGVjRWFFcktmajd2dGUzWEpLLWcxMHNiUHRaSVJFYlZDVE91M091NWpwbjExdkZpRTNHMmZwTEFmS2N3VzVXd0dsUHpydDd3UUxZSlY1YjRYZzJFZm43OS1QLXRKeDkyc0RHYjktVnFIWjFtVnl6a2FURjVhVXFkc3pReE9nX2dyelhzeUhhMDVOUDhOZngzWllHcWpRMTFxMUZvazNUaXZvOU1oRWdncG93NHBrcUlsbXFyOFJtdHltUEwweDdzdVZfMkpfSlo3a1l0RUtpcWtvbGo2V2t6c19YOVNyN2N2OWZCZFRUWjVXMkl5OU0?oc=5"
+      }
+    ]
   },
   {
     "id": "74b8b787c96c",
@@ -31,7 +171,7 @@
   },
   {
     "id": "ce08b150ef10",
-    "publishedAt": "2026-12-07T13:05:24.000Z",
+    "publishedAt": "2026-12-07T13:05:00.000Z",
     "firstSeenAt": "2026-12-08T02:31:42.508Z",
     "title": "百老匯院線受網絡攻擊涉三萬會員電話電郵等 不涉信用卡資料",
     "link": "https://news.rthk.hk/rthk/ch/component/k2/1880641-20261207.htm",
@@ -91,6 +231,26 @@
         "source": "香港電台新聞網",
         "title": "Broadway Circuit cyberattack affects 30,000 members",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IcVRyRXFVWUNPbWtkNV81MjUyLWJocFFzeUdkRy1GeUZNbE9KeFhqMUhSSnJFOHY5VzhzTVNxcWRJVTVpeUl3RFNlYmdneDNmQ19aeU5pcmJIY3dneW9JNldhQ2hYZF8wb0ZURUszUQ?oc=5"
+      },
+      {
+        "source": "香港電台新聞網",
+        "title": "百老匯院線受網絡攻擊涉三萬會員電話電郵等 不涉信用卡資料",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12anMyNlozNWZKeGcwZzh2bjI4Q3JLdkxoakZSTFdjb0ctQkh5VkFxT1U5QjRYWVBDWHptWWdhbDhTMG1yQWVMUl95UTJNcEQzTkZ4ME5KNm03RHNyNExGeW9RcHNCYU9UMG9fR2xYYw?oc=5"
+      },
+      {
+        "source": "unwire",
+        "title": "百老匯院線遇網攻 約 3 萬會員電話及生日等資料受影響",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUGFQUHAxQWxZclBPQlktM0J2M0pVTllQUXBjb1UyQmM0NGE4Q0I3SmhsLUFKVHVMWjBHNzl4Ykt5ZVZBc2JLbkFKVk9OS19FUEhCeVE4M0ppZjJWVUVBYjg2bDJqRnowb3JxdzJEWE5laXYwbjJNZTdxMGp3eGVyU0lRMA?oc=5"
+      },
+      {
+        "source": "chinadailyhk",
+        "title": "Broadway Circuit hit by cyberattack, affecting 30,000 members",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuWE02cGIyaVF2OXlnUlRDN3VJa2t6VVlOUncwQU0zUDlwSjVMdEtXQUI5bXRoRkZvbENnUmtqOGxmcFBhVzFKX1otMHdTbm5uSHFpV042R1A?oc=5"
+      },
+      {
+        "source": "The Star",
+        "title": "Broadway Circuit cyberattack compromises personal data of 30,000 members",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS1BEeEY5OWpmV29UdURPY0pxUlJ0Y2hCSDdSc25GZW5EX2Q2MFBRcHpidHRFdTcyd2ZvME5qN2EwazRaQ3M3STBPNFJKeUZnTjlGakNJUVRHbktaYnpfY0dCb3JWLWtTZ2xsXzR5TTlXamNXS054dTFUUWp2ejFSc240a1hIQTQtNzZGZl84QmwtZ1NjejlOMkZDUll0RFplSnlld3c2UmFsYmRDaV9wZHN0NUlzR2lhbjFRMHd1cjlwS1MtcG1kMExyTHhBMUE?oc=5"
       }
     ]
   },
@@ -137,6 +297,20 @@
     "industrySubCategory": "Banking",
     "breachType": "Hacking / unauthorised access",
     "severity": "Low"
+  },
+  {
+    "id": "a43fc3be09b3",
+    "publishedAt": "2026-12-07T03:44:06.000Z",
+    "firstSeenAt": "2026-12-08T10:42:48.242Z",
+    "title": "數碼風暴｜水務署、宏利、浸會醫院資料外洩 渣打突暫停網上銀行",
+    "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNYzdDRHNDZWZ2TkU1Nm9DbGZwOV9ldkV3RTJ3SGxnRDduUy1oU0RMT0djTGp3OUlzMGo3bG8zd3lkdkxpeWdsQ2ktSmJYaDBLSlhzVzJ0QjBrWjg5SmFCRXpVLXhFSDlPODRKVHRlUV9TUjFSeVhmby13a19xdWJ3YzA1N1FqbUNGVFl2THE0VzlfV0pIeDU4d09ELVVwRzJaenY5OXppQlFFWi03c01KaVVqWUpPVW5ET25pMHNsSHNwQVk4NkwyVlNES19BY2tYZzZnUVRMdlVyeTIyakFNRVRrdFFVcElRbXh6OEpIMXZpZDVIVUhjQlZMb2tfVnRlZk1Ub1Y1RFo2QkRVMVpOUlVnTnJ5WlhKYzU2ZElPUU1uVExTTkFxM05hX3NCeXFtX1JGNFM2bzh2dXdTVzhiZVEzRWtrTlk?oc=5",
+    "source": "wepro180",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Healthcare, Finance & Insurance",
+    "industrySubCategory": "Hospital / clinic, Insurance",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium"
   },
   {
     "id": "00bc376bc474",
@@ -263,6 +437,21 @@
         "link": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxPaFdXcWFjbk4zaXprSWZZeEFJNVo5cTdHRW9rdGk5Y0VnWG1pOU02WWtQNFZwZDFnbDdoaGlSWXdkTlRYMVlxNy1Ya0haWXRkU3paT2FNejdHOTFHSTNrZTZzWlZyRlI3Uzd3ZHNObGpUT1JtaGtVaWthbGl5MTQ2YUlpREFnS3pEbW5EUWFiRFdHNEp4ZVdFTDVRbDV6RmtMTms5WUlmYjQxR2d2b1Q1b01pLUpkRXVTdVpSRUpGYzl3MG1SRnpnTHRYdjVjcjAzWDlYX3hHak5vUEYxcDlnZDQ1eWFSNThTX0ZwbmJhUGVxWElPcGVobFcyMDVZZ1l3dXRBWVVrQ3lnRDlETEd1WmdMUHFsRnRMZzY5Q2ZSMXNvNEN3dlhtVkptcHFUa056VkVSUkJnWDhDaGZiQmQ3ZWlpcXJ2Q05vb2pja3UyalNBeFAwSTZNNy1sWnZFTzVhWWtHaHJVZkVLOUw5bXVsNnIxS0tzeFFGbFBuRTdFOTNQRVoyMXB3S2FRd1J2MHlId1BkbDd0Nmg3ejkxblpMRFp2eWxsUWpOM041SlUtaEl6ano2VjJuYXI4bHJDOUV4STUzdE9FaEktMGNacTBRNHhIdGExMV9BNXB0VDBaWUlYU1dHRlV2UGxvd1dJTldmQjhDZTI4WGtQM1lNcUlz0gGKAUFVX3lxTE01bE4tWmllRUtsZFhFT3dBZUVGTzZJY2NMRUt6MmEycEQ4Ymt2RUctR3lCZ2s4ZXBlNm5EM2hZRFZNQTg3QWNhY0I5TnJ1SmFjR2VtaWJLcWc5TGlnZTdnbHUzUzQ3MFZHWnRWNlBlV0VjUzZwUzl6ODdPajVwaFdqNzJaXzJLMWNpQQ?oc=5"
       }
     ]
+  },
+  {
+    "id": "fb55e0e49f60",
+    "publishedAt": "2026-12-05T21:55:34.000Z",
+    "firstSeenAt": "2026-12-08T10:42:48.242Z",
+    "title": "Water Supplies Department e-Application System hacked",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVEcxaDgxemtJM0xGSzV2RFM4aGwtclpFdmhZQ1VXc3VIeHRiN0ZNVXg3VEMzTl9kNVBVRm1ld2oxUHhjd3RIZ3c1VGNSNVdUTkkwYlRBWnRzbUdRSEdFRkpBTVY0OTEwRXFrS3hHczhXNE1KNVJuOVJKQzZXVFJOSjJKcGxibUlJ?oc=5",
+    "source": "Dimsum Daily",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Water Supplies Department e-Application System",
+    "sectorCategory": "Government & Public, Utilities & Energy",
+    "industrySubCategory": "Government, Utilities",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
   },
   {
     "id": "9fe98c734ea5",
@@ -407,6 +596,20 @@
         "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9iWmFTdjVycGVidlc2QW1tZFpXZWlpd3ZlSTZhLTRNellrUS13QmlmemRCWTZFbUd6NWtLUU1yS1dqek1qc21oTktNa2dneXVZbFZPdU1SWjlvLU0xaHNlWUdR?oc=5"
       }
     ]
+  },
+  {
+    "id": "b217bee708ab",
+    "publishedAt": "2026-12-05T11:38:00.000Z",
+    "firstSeenAt": "2026-12-08T10:42:48.242Z",
+    "title": "Shue Yan University latest to be hit amid spate of cyberattacks in Hong Kong",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ1ZxZUFGc1dUMVVWZzNKYTlzVjZ5VHdkY1F2TS1zRWF1dk14bWtjVXRFZzBwSWN6Q095UHR4SDJtdFZBWGd0OVQydmZxQjYyWFJ6eFlmdEFJZTNZUlNYRjEzY3J1NHlqMFBpS0tTa2FndVEwYWJvM0prM2hYb2JkaUdoUlN2amRvOHhZQ0N4ZWFlMlZhY0FJaTZWdk03N1MxaGJIa25zZW5sUm5ZSkt6MHlXYnFiNm40dUFiTks0cUdnbkhuZUFiZFNmcEtpbW90MkZyUnN3?oc=5",
+    "source": "The Star",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Shue Yan University",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Higher education",
+    "severity": "Medium"
   },
   {
     "id": "8975f2d3cb7d",
@@ -587,6 +790,11 @@
         "source": "TVB",
         "title": "都大或外洩逾67萬人個人資料 專家指深入檢查可發現更多潛在受影響人士",
         "link": "https://news.google.com/rss/articles/CBMivgNBVV95cUxQWGRJdnZpclNQa01pcFFZdUFaMXJ1T3habTJqdG1UMWx2NHBQSVd6S3l2SFVRWFluM0hiTXFTX3BCamdDanJNbWdmMWpiTDVYc3BkRWtpNlgzSGJ2NHZXQ1daMUtsSnFkbVJNVmt5UTFVNjAyYWN2ZjluTGNybm1WbXNTWUg5eHpJdE1STmpicm9oTlpDZlpTak5DaFJXOGpkY3N3VVNnOTlrbXR0anlZanNZeGRlT2xmTWpVS2ZLem5oN2NUQURFNXFIdWtxQmJ0WkdCa1FhWVBGWVM1a3JiOEtzYkYzQ0doNkQtY3R0LURENDJhckRVVV9wdm5UTWREVzd0THRaOFNzSHl5MW1WcUM1cmNzOHBHRTl6S1hzQnhuQVdteTEybkdHdXU4dnBxclZuZlVfSzVyQkNiQmk5a1YxbFlLa1plYURMbEdyLTZieXotZmxpWE9tUXhWNzdjT001eEZpNEFHUkVuOFBQZnFvbEF0Mjl2NDFvT2VqOFo2TnpHX20yRnpmNXJVNzBXcnJybmZ3d3lSWUxQTU14VGFOQ3RleGk4SmNvZko4WVI3ckFOV3V3UVRHMEkyUQ?oc=5"
+      },
+      {
+        "source": "信報網站",
+        "title": "都大資料外洩丨私隱公署:事件或影響逾67萬個人資料",
+        "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPcnpBeHp2c3RCMUloRS1CRGhPVUF6aGNqRVR4TkFKRkVFRUVzMFRhdnh1WkI5WUNoc3NFYVZwblE1aXRzT0FhcDJiSmw0YmFiS0hNYllEdXBvY3hzc2VNM2s3aGpMU3l1aVEtVTdZemZkX2MxNTMyRFFRVWd5WHZ2a016NTlLeDlQSUlsYXlWaTlQQ2Y1Sm5JcHN3aGZ5b2ZvTWxxQ1k0SkpyWXZmRXdHRWRmY1J0RE5rRWdyOTJHcmdla0kxYUlKQ3ViZnY0RnltdkNFWl9xYnhMNmhBZDdnOFYwcGJLcEJFb05sbmEyOC13SUgwc3cyaklxUmpEZmtVQVN1Z015QTUwaGotRU5TZ0ZXQ084bGpUTXFPU1l4eWlGVnRscU95ZGJuU0hSNmh1TEQ2VExmeDQxQjZYalBlci1fTkNIQXFTbHNnWEcxZU1KdHNhZERENUJsZHRpS3B3cEp3WkI3c3pTRDQ?oc=5"
       }
     ]
   },
@@ -628,7 +836,14 @@
     "sectorCategory": "Healthcare",
     "industrySubCategory": "Health services",
     "breachType": "Hacking / unauthorised access",
-    "severity": "Medium"
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "巴士的報",
+        "title": "QHMS's eHealth Connection Resumes After Security Assessment Clears Risks from Data Breach Incident",
+        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb0Q2Q2hwQTRGLTZjcS1yandsNU1aX1pYLUFENDlmMVkxYlR4YVhMcWdxaU1MLS0wRUI0VTVGQ2lmemhWYXNaNlJaWXlGTnpRX0hqTTBCUnc5Y1JnYmFubDhrTGxIV3J3TUdIYW85bzBjMnZyS3FBLXprZ19MU095ZmJXV0c1MGpvMGd2MWFtc29JQXZVWUZJU3J1OFZtUFloX3QyeW9oQUFmLW8ySVNkYUxCakFGYmJSTnhVS2dPa2daeEdkbmhIbnljMWw1ZGEwNElEbGlOWnlXZEJ3bUgyRmZXYw?oc=5"
+      }
+    ]
   },
   {
     "id": "d682df5e6c11",
@@ -762,8 +977,26 @@
         "source": "www.hkcna.hk",
         "title": "香港“八達通”遭網絡攻擊 60萬人資料被存取",
         "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1UHNwaDJreUZWQmdvRDdLS0JzQ3BoRlFuSElpdVB1Z0U3NzVQMENCc3NtN3ZScTRwR3pONTZVMjlUbS0wRHZWM01Oai01VndHQktvVktfZDZqZ25oNTVTOUZqTGpGMU1xaE1OSzdPZw?oc=5"
+      },
+      {
+        "source": "UDN",
+        "title": "香港八達通遭網攻連接「轉數快」60萬項收款人資料被竊| 陸港經貿| 兩岸",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9iT2NpNWVyNmF0b3lGQzFYUkY0WDZ6Qk9HZHozUUpjSzZ6eGtOellQOWNpTUxJS0Q1eUNZaW9JZ1dYUi1rdG9kZlZqSDV3eGRTWnpBQkFVZE9kamRHcFFLM3hyUVBGNENTdXE2alZlXzRfZw?oc=5"
       }
     ]
+  },
+  {
+    "id": "2366825b0d62",
+    "publishedAt": "2026-12-02T14:33:36.000Z",
+    "firstSeenAt": "2026-12-08T10:42:48.242Z",
+    "title": "Hong Kong cyber breach wave triggers insurer obligations",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY1RtRnNMdmRxSlJsNDVORHJCN1dOaUpEdDNlY05DS1BKV1hvbEd5WDdvVEVhQ09OQWpjMG9HRWZBZ3U3aWpURld0OHRsV1BQVnM0TkhNaGsxeEUxcDBzVm9FU1Jab1FxM3B6X0FYUFdoQzBrSzlMZkctbmpiYmNUSmEwZjlJdjR1endLTV9TLXY5aU5sZ0dneWFpZW5RVE9nUm5TSmpPUTJMY051YnZBQ1M1T1dtaTRVQmphLXRn?oc=5",
+    "source": "Insurance Business",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Insurance",
+    "severity": "Low"
   },
   {
     "id": "5a5faf656ea8",
@@ -880,7 +1113,14 @@
     "source": "South China Morning Post",
     "status": "Unverified",
     "type": "Policy / News",
-    "severity": "Low"
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "South China Morning Post",
+        "title": "Letters | Hong Kong’s data leaks: why fast disclosure is the best defence",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMEN3Vm9qc2JKdTZPZ1hCak9LUi1HOFo0ZzNYTTlXdlRJTzVUc1JjcXFKLU1zWDVoQkNVQWRNUWtzOGg0dG54eU1hQXo1aUtISjJnMEF6RjFfRkpoT24zZFp0OFZTZzk3VEhJd21Zc1ZrMGQwZV9wX29DOGk3bGd0bkhyTTlXYTdrSWhTb0hmTmZ4bDM2bGlrZ0l1bWZNT2dObGk3WkJua0FOYVU?oc=5"
+      }
+    ]
   },
   {
     "id": "8d2e6c02ef3c",
