@@ -1,5 +1,176 @@
 [
   {
+    "id": "5f6d7443bdd0",
+    "publishedAt": "2026-12-10T11:20:00.000Z",
+    "firstSeenAt": "2026-12-10T14:10:44.617Z",
+    "title": "HKMA said measures will be taken after suspected bank cyberattacks",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVm1XdVluX252NTI3RFQ1YlpQLVVSZmM3VG5sd3lEcFlnZTZzSGkxcUYyZ1R6RjRLQU5rY2ZvRUgzY3JSWTZvTGV1RnVCNnltVURSazhrYWFqc0NJVURGS2JIbUk4YWpib29RalRkMmp3OVZXWVV2dEFUV3BEMTdFaGg3Uy13TXVkUGRVQnVBeUN3Tnc?oc=5",
+    "source": "TVB",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "severity": "Medium"
+  },
+  {
+    "id": "7060329850a2",
+    "publishedAt": "2026-12-10T07:45:00.000Z",
+    "firstSeenAt": "2026-12-10T14:10:44.617Z",
+    "title": "HKMA 'highly concerned' about AI-driven cyberattacks",
+    "link": "https://news.rthk.hk/rthk/en/component/k2/1881033-20261210.htm",
+    "source": "RTHK",
+    "summary": "The Hong Kong Monetary Authority (HKMA) said it's highly concerned about recent cybersecurity and data-leak incidents, including attacks in which criminals made use of artificial intelligence. HKMA chief executive Eddie Yue noted that such cases are happening not only in Hong Kong but around the…",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "香港電台新聞網",
+        "title": "HKMA 'highly concerned' about AI-driven cyberattacks",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDl6MVZtY2piUnpoRmp4ZC1Ec3hhYU0wVnl4WUFucHN2bXN0WGpIV01NeXNocEgzcjNKYlMwWHR2M2twVW1zdDJUMFctbTFQMFhYVjFRbEs0WEpSV1h4MEtOWWJNZFNnVkVqVUNjcVNCazdMLXdXTkQweFQ4dzdCSFNxQmFrdFU?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "55dfff15842f",
+    "publishedAt": "2026-12-10T06:45:28.000Z",
+    "firstSeenAt": "2026-12-10T14:10:44.617Z",
+    "title": "香港加強防禦 AI 網絡攻擊 數碼轉型支援先導計劃提前上馬 金管局成立後量子專家小組",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObnZIUU1KQzdXRTN1aldtTmQ0REE3eHhiRlk0T00xTjFTVmJXUWZuMjdrMGVwM1hwXzBvYWllMXU4MG8xMUdRd05RQzJSZTB4ajBSVTNrNV9TZWFBUGRJTU1qeFNJU0ZVdVliV0hYUzFEUUhQSU9sUktXLVhIcXRPTmN2WDR0dVE0aWJJUVQ1dw?oc=5",
+    "source": "電腦廣場",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
+    "id": "fc4074ad44a0",
+    "publishedAt": "2026-12-10T05:38:13.000Z",
+    "firstSeenAt": "2026-12-10T14:10:44.617Z",
+    "title": "Hong Kong government adopts agentic AI to protect systems, critical infrastructure",
+    "link": "https://www.scmp.com/news/hong-kong/society/article/3377542/hong-kong-government-adopts-agentic-ai-protect-systems-critical-infrastructure",
+    "source": "SCMP (Hong Kong)",
+    "summary": "The Hong Kong government has “urgently” adopted agentic artificial intelligence to protect its internal systems and the city’s critical infrastructure, including the banking sector, amid a recent surge in AI-powered cyberattacks on local organisations. Secretary for Innovation, Technology and…",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "severity": "Medium"
+  },
+  {
+    "id": "00aef91c7d7b",
+    "publishedAt": "2026-12-10T05:09:51.000Z",
+    "firstSeenAt": "2026-12-10T14:10:44.617Z",
+    "title": "Cyberattackers stronger than HK's defences: Sun Dong",
+    "link": "https://news.rthk.hk/rthk/en/component/k2/1881011-20261210.htm",
+    "source": "RTHK",
+    "summary": "Hong Kong is in a very difficult position in terms of fending off AI-driven cyberattacks because the hackers are currently stronger than the city's defences, Secretary for Innovation, Technology and Industry Sun Dong said on Thursday. His comments came as he revealed that 500 small and medium…",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "b80af879f58a",
+    "publishedAt": "2026-12-10T03:58:33.000Z",
+    "firstSeenAt": "2026-12-10T14:10:44.617Z",
+    "title": "Unauthorised UK ATM withdrawals from Hong Kong accounts not cyberattacks, HKMA says",
+    "link": "https://www.scmp.com/business/banking-finance/article/3377517/unauthorised-uk-atm-withdrawals-hong-kong-accounts-not-cyberattacks-hkma-says",
+    "source": "SCMP (Hong Kong)",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "severity": "Medium"
+  },
+  {
+    "id": "8510fda90b9a",
+    "publishedAt": "2026-12-10T01:23:12.000Z",
+    "firstSeenAt": "2026-12-10T14:10:44.617Z",
+    "title": "中大圖書館網頁伺服器遭攻擊 涉12.5萬張用戶相 校方稱暫未外泄",
+    "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxNcEdOdVNaTzlxZTlVYlhveVJQU0p0RnF5Wm4xTHFlNUx0ZHVGTF9TZVBJZXFJcVhWc0RMR1d4Q09kRmM4a1NnUlJqYVA5ZEhLRkpzc19HZ2VCYmVOczNQd3ZhRmU5WVphNmhXNlJvT3Q5RUMteGQyTDI5YmdNR2d1S2JwRThDdTQwSDZEUkEzelRSb01KZjl4TTJuQkx5VV8xWWtjaUV5LVR1V2g5V2JfX3hFYU1nVEkzM0l4US1ZT1dvT2FsRHFCR0ZmbUc0QW1KYVcwTElvTFlKTkxRYW5TYmRGdEd1b3NxUS1JRGVEbi1yUGdlT0xTWHd6SG1KNU81WHpKVS1wOHY3VW9PQXYtN29ERnlraTE2UHp0ZVBkRThJbGlrQVNWM21sUEFwTk5mMm5kd1dPRy1rTkJaSlhJSDJtNW5GQk5TT1l1TFZRZU5QZEJUZ3pjdVRsZmYtbHVjZHpCMlRoM1FJa295ZS03MUEzM3o0YVVZQ092czFZZEFzTU5KS1Q2UDZtNUtKLWI2MERkQkRnMTQycDA4bmpBQ1B2V0dfSTNhT2lKeU9OM3F6TWNxbWc?oc=5",
+    "source": "香港01",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "中大",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Higher education",
+    "breachType": "Data leak / exposure",
+    "estimatedAffectedCount": 125000,
+    "severity": "High"
+  },
+  {
+    "id": "ed28218f7d25",
+    "publishedAt": "2026-12-09T21:51:30.000Z",
+    "firstSeenAt": "2026-12-10T14:10:44.617Z",
+    "title": "香港企業接連面對資料外洩與網絡安全事故，強化端點防護成當務之急｜資安新聞",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9DQ3JjakwySjFMTElwem41a2I1eERqM25kSFRlNHpJWkIza0RFMUptYUNscTJELVk1bXpzU1Z0OG1rSTc3bVBTdWxzb21iS1Y0RnNBQXdlcC1TWVNXUVdsczBfVDVlNXljeVY4dnNBeDRDY0tt?oc=5",
+    "source": "Techritual",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium"
+  },
+  {
+    "id": "2e02977ed16a",
+    "publishedAt": "2026-12-09T15:03:13.000Z",
+    "firstSeenAt": "2026-12-10T14:10:44.617Z",
+    "title": "Turnitin breach hits five Hong Kong universities, personal data leaked",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNFlBZnJJamM2SjEyZ2IteEtYc2E4ZGk4czNYTm5jNnBWRm9qVjl4am5KamRMTTlRSVBTeUlMWGpONDdGUUt3VG44MV84Y0YtbXlTcDVwUG5EalFId2NVNHNkcmlUY2xmT3A3dUM4bjBDU2xiZE9VZmdadktDcUl3MnBXaFZuWWQwSWRxd1dIQWlYVHBKUUVYWGp0cHZkVkxG?oc=5",
+    "source": "China Labour Bulletin",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Higher education",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium"
+  },
+  {
+    "id": "e04187b0a85e",
+    "publishedAt": "2026-12-09T15:03:00.000Z",
+    "firstSeenAt": "2026-12-10T14:10:44.617Z",
+    "title": "抄襲檢測網上平台疑遭非法入侵 本港五間院校通報用戶資料外洩",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmMmhDZXhodG1lTTE1bUhrRWpObHRwZjRjRzFwV0I5LUpRVkFfOVVHNzdjRzIzMFdySlgwZHlBNks4MjBaRFdRNVZEWHAxVFVva2xyZGNTU19sNDJyRHF1Y3k5VjAzRVlzaUZtWVh6bw?oc=5",
+    "source": "香港電台新聞網",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "382b27a277db",
+    "publishedAt": "2026-12-09T14:20:32.000Z",
+    "firstSeenAt": "2026-12-10T14:10:44.617Z",
+    "title": "Turnitin資料外泄 涉科大、城大等5所教育機構 至少影響1.5萬人",
+    "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxNRlRjS0NaVHZaaF9nSzVJMjVFMjRpenhyczlCY3ZpTnNocEpWTDR3WUEyVmVNTUNjc1c1bXFTX21sZ0NCcUNqNlhuZHo1YTBySjhZd0txdXNwT3c2aWpyY1hlRkM0bHNhV1JYay1iSEg2U3JPbDFzel92cVRvaFdFUElSSmMtdm9hd1R5ZXZXRk5OM2Z5Y1hHR2JCbEFvX1VKRmNiYVNjczVOR3M2LTd4cGVnUndpVW9YbWhrLWh1Yzg5RDJzLUNKODR6RVFWMXprbFN2SVUxV3B3V3NJVzVTQkV6SW9fcDNxR0kzeDlleXlTeXlfZXd5eGxxZ2pWU3Rha2ZMcVBLTlJLdExzbkJWM0RLMTIxNzV1d2ktQkVSYUNMWVdGTGVPV2Z5NTA1NENoNGpSX2hvUDcwNVhnTWtZdFVEa3pFSXllRmJ4UmRxWmlwczAtak5vT19xOXRWajNnSUlEUWQxeTRCWnV0LWRfY0Q1VVZSQ0RoNzFKcXhmNm9mM2NqRHc?oc=5",
+    "source": "香港01",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Turnitin",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Higher education",
+    "breachType": "Data leak / exposure",
+    "estimatedAffectedCount": 16000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "香港01",
+        "title": "Turnitin資料外泄 涉中大、城大等5所教育機構 至少影響1.5萬人",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BVGY4N2lnRzJQTXJ1TENfaVJRLUM5akRNeXctMEU2alA4Ry1WcXlWX2hLQS1iMU1mU2xxUlRxdWZkcjNBY1JNLTQ5eGlCZw?oc=5"
+      },
+      {
+        "source": "Dimsum Daily",
+        "title": "Turnitin data breach affects over 16,000 users across at least five Hong Kong tertiary institutions",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT0Z6UkUyQVpJSU8wLWZ1c1I3WXBMcXVqSXJsQjYzVUM5b1lLNDByZDN3aTlrQUpib1hWR25jQjNmendfZjNvRzNXTTZuLVRHTU5vUWRFX2JZbGJGS3lPMHFEUm5SQ0pJSmN6MzViempEMkZZc1dVYkp3ang4eHpfREVzYlVWdko2bHFXTHZvVE0tYmhiM3VJX0NHQVl1WGlKeERKd3M4ZUFCcDgzYkZUNE5UNFV0WExYUTU0bzdxUGREZmoy?oc=5"
+      }
+    ]
+  },
+  {
     "id": "ec468a931ae8",
     "publishedAt": "2026-12-09T09:25:03.000Z",
     "firstSeenAt": "2026-12-09T10:56:50.456Z",
@@ -38,7 +209,14 @@
     "type": "Policy / News",
     "sectorCategory": "Education",
     "industrySubCategory": "Schools",
-    "severity": "Low"
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "South China Morning Post",
+        "title": "Exclusive | 16,000 affected by plagiarism checker Turnitin breach across 4 Hong Kong schools",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUnJSRU43V1ZlS0QtdDFLb2VlU2VnT1BqVnREdFQyUEhXWWdHcGcwTXkyMWd0SDV3NFdLZENYQno1b2YxRFJJbmlPUXlvbnAtYTZLTW9uRHczSEN5OXA5czhRQkVKZW5ULWZBYUo5VFE3SEpNOHpXQVBGdG13SEJfNk8ySVFlNk1TWXVxbnNoMEVuTW9wd2FSbXFVMkJFQWRnVjVqUk1HWldveERyNlh1QzZVclVkRmYxOTBfQW10djhuUjhwYVFZ0gHHAUFVX3lxTE1SclJFTjdXVmVLRC10MUtvZWVTZWdPUGpWdER0VDJQSFdZZ0dwZzBNeTIxZ3RINXc0V0tkQ1hCejVvZjFEUkluaU9ReW9ucC1hNktNb25EdzNIQ3k5cDlzOFFCRUplblQtZkFhSjlUUTdISk04eldBUEZ0bXdIQl82TzJJUWU2TVNZdXFuc2gwRW5Nb3B3YVJtcVUyQkVBZGdWNWpSTUdaV294RHI2WHVDNlVyVWRGZjE5MF9BbXR2OG5SOHBhUVk?oc=5"
+      }
+    ]
   },
   {
     "id": "a16d4f223453",
@@ -51,6 +229,17 @@
     "type": "Policy / News",
     "sectorCategory": "Finance & Insurance",
     "industrySubCategory": "Financial services",
+    "severity": "Low"
+  },
+  {
+    "id": "06d92a07d8ce",
+    "publishedAt": "2026-12-09T04:03:00.000Z",
+    "firstSeenAt": "2026-12-10T14:10:44.617Z",
+    "title": "Hong Kong Law Professor Urges Mandatory Fixes for Data Breaches",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWHJoNVZSclhkYW1Cck1ITVAxU2dmeXpvdUJuYzdLTUtFQnc0UTBjVFN4RUczN09RbnVMUVdSOG44dURlSU1HVDNNcktQV1IyUjdIQzVKTmNCaXJKWVlqQ0JLNnlHanVwN0JxbEZNTnk2dF9FNGVtTWI1TFljWkVoZHo0cUJPUlkyNHNLLTlTaTZvZ2liWkVNNXlGVEo?oc=5",
+    "source": "JournalArta",
+    "status": "Unverified",
+    "type": "Policy / News",
     "severity": "Low"
   },
   {
@@ -91,9 +280,17 @@
     "source": "Health Data Management",
     "status": "Unverified",
     "type": "Incident",
+    "organisation": "Hong Kong Baptist Hospital",
     "sectorCategory": "Healthcare",
     "industrySubCategory": "Hospital / clinic",
-    "severity": "Medium"
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "cedarnews.net",
+        "title": "5 New Safeguards — Hong Kong Baptist Hospital Data Breach",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcEQtX2NFNVdZZ2hxNVNUbHE3Smc4czkzV2Y0YnBHNl9MdkNsUkRSU2ZyS2NUSk5IY0RrM252NERUc1A5dlVwNFEzU0hmMksxcEpyY2c1bUZYcFRIcHVvd1NyYWlhdVVhSE5VZFV4RGdoTzMxQVRjamE2Z3dOcERKYUxJUVZEc2E5X0V5MA?oc=5"
+      }
+    ]
   },
   {
     "id": "9cf5ba2ff7da",
@@ -173,6 +370,11 @@
         "source": "HK Government Press Releases",
         "title": "Scam alert related to banks",
         "link": "https://www.info.gov.hk/gia/general/202612/09/P2026120900592.htm"
+      },
+      {
+        "source": "HK Government Press Releases",
+        "title": "Scam alert related to banks",
+        "link": "https://www.info.gov.hk/gia/general/202612/10/P2026121000471.htm"
       }
     ]
   },
@@ -263,7 +465,14 @@
     "organisation": "Amway安利香港",
     "breachType": "Data leak / exposure",
     "estimatedAffectedCount": 7000,
-    "severity": "Medium"
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "香港01",
+        "title": "Amway安利香港資料外泄 疑送貨單資料未經授權存取 已報私隱署",
+        "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxQZFp6MDJidlg1QmJfYVRnMko0cGdFQTNRZ1poTTBqcnM0LVR0SUx3TXhzY2ozYWlqX0Y4dm0tTi1kUWIzUEVoQXEtaGNlT3paUDhZa21jeHNobzRWQzJzOThsQ0FveXJfU3g5MnFyVVdZWGppd0tRWHR6RjFKLWprZG13ZHpFQU9QU0VEVGRlb0dYQ2ZYZkxPMlBvZU5jRnhMSDFJZ2gzM3d6OXdmQzBnVzNWTHV1a2VOXzBBMzdZd0Y4SjFaNjFmeTlDUjdneVIzU2JuY29VeURGU0ZoM3hpSkdsNFRhejdJcUJiSm1hNk9XX2hHOVFiV0Y2UFpvM3lqTnlMN2JLaXpJR1QxVjUybjN4dFh5bXFTT05lTlh6am84U09RN0tQS080YVNLQkFoNVJsa2tfUk9ZNmNwM1RhWVdXUnFybHNZU3kwNEJjQTBzUWpWc2s3ZVJac2d2NHFWQnB5YmVnMDJ3Q09hSFBSbS1Mdno2Q1c2WU1lMjdrX0xueGRTVW5sQVY2SW1DWGdWdk03OVlSMU9sUmptMG1VdUpucnQzSjhQTWhv?oc=5"
+      }
+    ]
   },
   {
     "id": "214b5d9aee3b",
@@ -568,7 +777,14 @@
     "type": "Policy / News",
     "sectorCategory": "Finance & Insurance",
     "industrySubCategory": "Insurance",
-    "severity": "Low"
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "RTHK",
+        "title": "Evening News on TV32 - Dec 10",
+        "link": "https://news.rthk.hk/rthk/en/component/k2/1881073-20261210.htm"
+      }
+    ]
   },
   {
     "id": "d8883f907468",
@@ -627,6 +843,11 @@
         "source": "singtao.ca",
         "title": "個人資料外洩︱私隱專員：新加坡遭網絡攻擊個案升三倍 黑客藉AI全天候掃漏洞",
         "link": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxPaFdXcWFjbk4zaXprSWZZeEFJNVo5cTdHRW9rdGk5Y0VnWG1pOU02WWtQNFZwZDFnbDdoaGlSWXdkTlRYMVlxNy1Ya0haWXRkU3paT2FNejdHOTFHSTNrZTZzWlZyRlI3Uzd3ZHNObGpUT1JtaGtVaWthbGl5MTQ2YUlpREFnS3pEbW5EUWFiRFdHNEp4ZVdFTDVRbDV6RmtMTms5WUlmYjQxR2d2b1Q1b01pLUpkRXVTdVpSRUpGYzl3MG1SRnpnTHRYdjVjcjAzWDlYX3hHak5vUEYxcDlnZDQ1eWFSNThTX0ZwbmJhUGVxWElPcGVobFcyMDVZZ1l3dXRBWVVrQ3lnRDlETEd1WmdMUHFsRnRMZzY5Q2ZSMXNvNEN3dlhtVkptcHFUa056VkVSUkJnWDhDaGZiQmQ3ZWlpcXJ2Q05vb2pja3UyalNBeFAwSTZNNy1sWnZFTzVhWWtHaHJVZkVLOUw5bXVsNnIxS0tzeFFGbFBuRTdFOTNQRVoyMXB3S2FRd1J2MHlId1BkbDd0Nmg3ejkxblpMRFp2eWxsUWpOM041SlUtaEl6ano2VjJuYXI4bHJDOUV4STUzdE9FaEktMGNacTBRNHhIdGExMV9BNXB0VDBaWUlYU1dHRlV2UGxvd1dJTldmQjhDZTI4WGtQM1lNcUlz0gGKAUFVX3lxTE01bE4tWmllRUtsZFhFT3dBZUVGTzZJY2NMRUt6MmEycEQ4Ymt2RUctR3lCZ2s4ZXBlNm5EM2hZRFZNQTg3QWNhY0I5TnJ1SmFjR2VtaWJLcWc5TGlnZTdnbHUzUzQ3MFZHWnRWNlBlV0VjUzZwUzl6ODdPajVwaFdqNzJaXzJLMWNpQQ?oc=5"
+      },
+      {
+        "source": "singtao.ca",
+        "title": "個人資料外洩︱私隱專員：新加坡遭網絡攻擊個案升三倍 黑客藉AI全天候掃漏洞",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNWxOLVppZUVLbGRYRU93QWVFRk82SWNjTEVLejJhMnBEOGJrdkVHLUd5QmdrOGVwZTZuRDNoWURWTUE4N0FjYWNCOU5ydUphY0dlbWliS3FnOUxpZ2U3Z2x1M1M0NzBWR1p0VjZQZVdFY1M2cFM5ejg3T2o1cGhXajcyWl8ySzFjaUHSAYoBQVVfeXFMTTVsTi1aaWVFS2xkWEVPd0FlRUZPNkljY0xFS3oyYTJwRDhia3ZFRy1HeUJnazhlcGU2bkQzaFlEVk1BODdBY2FjQjlOcnVKYWNHZW1pYktxZzlMaWdlN2dsdTNTNDcwVkdadFY2UGVXRWNTNnBTOXo4N09qNXBoV2o3MlpfMksxY2lB?oc=5"
       }
     ]
   },
@@ -644,110 +865,6 @@
     "industrySubCategory": "Government, Utilities",
     "breachType": "Hacking / unauthorised access",
     "severity": "Medium"
-  },
-  {
-    "id": "9fe98c734ea5",
-    "publishedAt": "2026-12-05T15:53:39.000Z",
-    "firstSeenAt": "2026-12-08T02:31:42.508Z",
-    "title": "Manulife data breach may hit 75,000 individuals",
-    "link": "https://news.rthk.hk/rthk/en/component/k2/1880494-20261206.htm",
-    "source": "RTHK",
-    "summary": "Manulife is among the latest victims in a recent wave of cyberattacks, as it reported a data breach that might involve personal data of more than 75,000 customers and agents. In a notice posted on its website, Manulife said it identified unauthorised access to a non-customer facing application…",
-    "status": "Unverified",
-    "type": "Incident",
-    "organisation": "Manulife",
-    "sectorCategory": "Finance & Insurance",
-    "industrySubCategory": "Insurance",
-    "breachType": "Hacking / unauthorised access, Data leak / exposure",
-    "estimatedAffectedCount": 75245,
-    "severity": "High",
-    "relatedLinks": [
-      {
-        "source": "明報新聞網",
-        "title": "宏利應用程式涉資料外泄 非客戶直接使用 涉部分客戶及代理人資料 (23:53) - 20261205 - 港聞",
-        "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxNcmszamxWVDhTTHJFMWdKR2tsbE9XWFRMYURVeDNzT3FqSGUtczBWNXRYNkk1V21jVTY1MlZrS25hWExFcWxPMFdMOVhBVmlXLXI0SkJBVUZZanlyaXR1U2d5NjRGV0dKSW9LLUZfOEEtelNtbC1XSVZQSGg0SWN3eGJPVmdoYndXZjN6cGRWMjlCRmZkaDJSYlg2aW45V3RjLWJnUEpnblBmMDFwOUZZclh0bmhjb19xamF5Z3R0ZFJnRTVjNWN1QXQ5Q0lGVWc0T3pCdC02VTRTSm1yOS00bnc4YzJrWnFXdzlybXFrS3VtOV9PNWYzaXZvVlozNmFweTduTFZJWlN2bW05UHVnQXAyRWl4cW44UmJMQkFGNTd2Vy1RYWZmN1U5VjhtS0R0UVVKVElWZkd3eFdnUG9nZ25OcTVrUDRsdld6bk1LSmZBN2I3cnI3MzB0WTlVOWVSeEdKMmp5X0tYVExfdlNNck45XzE0WkRUUVZyZ2VfenVQaFNvRlIzbHFlRV9VcXBtRjdhR3E4c08yTkY0bUtBQ3dFeTJfSnROa242eG9NY1dIZkFtM3VRb0ZyVzM2cjZXTHhtanl1blRmTHNUbDQwaXBoekRlZ2NFclRwTzh4MmNPMElCbG9nVmUtZXJpZw?oc=5"
-      },
-      {
-        "source": "明報新聞網",
-        "title": "宏利應用程式涉資料外泄 私隱公署：懷疑遭黑客入侵 共影響約7.5萬人資料 (13:05) - 20261206 - 港聞",
-        "link": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQNEJyUnpWR0RPOHVSMm1HTmVNSXJzdUFJR2lKdVlqQWtsMjZycmZISzdzSkNpQmtwUnJQcGwtdkx2UU4xc1E3OXo0UHREeXFFRTQ0NFBucW1FSTMtcWFqWldJa01sYURzTHdkMTk3ZjU3Z2RvT0M2TTlLRTdpWllxTTRVdHIxRTNWVjNlR1R6MlBSN1BMQnQxY1NkVkdpOTZ5dmwyaWVxakxocS00M1IyWFJiODlKUU1xQzhkS21nbGhJXy1Zb0xLZzN5eE9EZ1Y1SnkwSGgxRERWS3lZa3g4eGxFNldvbmUwN1RJaHh4QmVXREhVMW43V1dXb0xxcXdfeUF1dWczNndxNld4amVadGlSYTFDSkl0VmtqeUpFQ1ZqRVBOU1RPd1NFX1FaQ0x3dm4tMVJNX2daTy1DWTZTYjREYlBsUWVLRnA4aF9sSldLSTRsazhDZHIweDU0eFMzOVZMLW56aG1HNV9Xb0ZpUGlYRWJadTZLVWFRcFJiQ1hzT3l4dkgtX1BGSzI1alVGb3BBSGlXdWQ5WmdWb0trQTdBWVQweEU0SDdnZWUtenlfNFliQmp6d0sxUUxOQ0V5Z0FRejVuTUVfMHpIOXM4YlUtUlVXOXJaeXdSYnYwQ1JrTzRQTzkwVlcxYXNpbVJ0bGFwdGlERUx3N3FwenpB?oc=5"
-      },
-      {
-        "source": "香港電台新聞網",
-        "title": "宏利有應用程式疑遭黑客入侵 或影響逾6萬客戶及6千多名經紀",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNV09nMXJ6WExhV3NxVnF1ZV9mcjc5WmN1bzRzS0x3d1ZsNjRQenJCM2RKUmRmZU0wWHp5amYxN09aa2JmUUhFbl93MXgxYVAwcnZrSmFoSms4VG5Tb0hVWDVSUFFpdWY3Mm5qc25kbw?oc=5"
-      },
-      {
-        "source": "香港文匯報",
-        "title": "資料外洩｜宏利應用程式遭入侵 涉部分客戶及代理人資料",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sOU93ektlSHRxdzhwMTZMQW92Q3FsbERZRzhpMHhUZUdFMTUyeC1MQnBEVnBMblpRYi0wTDRXd3piNmJ5d01FemREamdET1hPYUxoZ0QySFJzdXQ3ZWFqVFRuSmRNQ080ajZ1Zlp2czQ0WFBQc2ZJ?oc=5"
-      },
-      {
-        "source": "信報網站",
-        "title": "資料外洩丨宏利有應用程式疑被駭 或涉逾7.5萬客戶及經紀",
-        "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQT1dQLU9hVkFrN0xacWxQUE5NY3J1LW5POHd2TmJDc0tna1Fydjh1a1M2WXdZZDgzSF9GM01OOS0ySzZrb1htZHJiRDREaUp5MkxNZUNfNkZWWElBVV90OTlzLUpoUW1DOFVyYjVyQkZTWHZkV19uWnlCNkFPY0c5QWotR2RSVFkybzJiN01UTmgyODBraFVVTmlIc29qaU5FNGg3QTZXTE5waUFOeVJNWVlTbU1SRm9xQlYzYXJmTS05RjBsQXpuclE3REZZVHJLRW9GdlZCQk1aRHozSmQzTm1Ba29iOWlfbDVLOG90Vy00SHlZTUdFUWxuclV2NTZvVW0xNlRCZTZBck9wdTA1SGpiVVhMRjh2RUVmUld2WHYzdXp4bmF2d1VjUDZfakFaQ1pzVXhkX1Y2aHZPUXdITE9CTWRpbkVGT0dMVTRRaEJVSGM2ZnpoSHpzc1JtVTQwR3E5Wm9XQ2NYSnBKbFFkeHNKR0g3clRqb0paaHlnOE1HU0FyckFCQVBRel8yZw?oc=5"
-      },
-      {
-        "source": "堅料網",
-        "title": "宏利保險醫生交表程式疑遭黑客入侵 逾6.86萬客戶及6,500經紀資料恐外洩",
-        "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOcHVFODYxelVNV3VYYUplSTVaV3BLTzhEOTE0eEs1VUJ4eHhYQjNWa0M5SEI1WlBFeDJLX0VpX2t3TmlOZC0yZjJPeFRVTzd6WU1OTVBHdS1uT3ZmWVl0Z0hTT3c3c2g1Y29hV2FBVHVXME9ZTXpMeEl4WEh1YXdqSXpkQzdNUHdMQUFBbEFsNXlUUnNZUlcyYUFVdDZ5cHN4b1p1elJfQXZ0cjNUMVdqdi1YLWFBbFNvYWhkbkFqdlRRSXVVZlNHUWszUEkxNnUzTTZrMkJiOHhULTJlNF9qS05YSG1DXzVwTUlRQVRoVWUzVklVdzNYcTNETFphSExma0RBdXpWVnlyUjRPeGtTOXdjY0R0MEJsZEk0WkV6eEl0UzlXcW15azhHUXVXdUJUUzc4RHJSMFQyQkV1MWJKTFZ0SmM5a2cxVXdocGt3eGRSbXREUDVQY3hZbVoxZXVpMnNhYW9Sb3NjY0JnTS1RUDJnTllTOW9tVWg0YUNSalZJekE0TDh6VWpoc0JvSHpZcy1JMlpB?oc=5"
-      },
-      {
-        "source": "香港經濟日報HKET",
-        "title": "資料外洩｜宏利有應用程式疑被黑客入侵 私隱公署：涉近7萬名客戶資料",
-        "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxOdFQ5ZmdnNUhsRTltZkZESmlvbVBrMUVDRkNuX2ExVGxhOGhDVTl0OGQ0YU5MQW1uaG4yZW4yLVZYOTVWWTlHZzdQcU9ybTEyTW9Gd2dORXpVc3BKcUZtUFJlVzF6WG5ZOUFiaVhCSUlIN2dTX0lraldLX0NpUVJEZW1hc0g1cV9iZlZwVmc3VnNlX0hqSlJUeUVXY3lDVXEzTkF6ZTdvc2FVcS1IQnoxUW9aMW4wYkR2NEFSQnFIRXRzUnNuZF9WS0M2RzNJdUdrTVZ6eGgxY01yVlNvRkRoRFBndGpQOWZCcmota3JEN01pOEhTSkpCOS03YnV5OEY2b0w1Qkc1cUJURUwtMVZrd1g1UktIS0hYZk5tbVhQWldNeUZza3VsUkxuN2JRRDRHaGpoSXB6U1hDZVU5b3YyalhrdV9sT2pCd00tVGNpSzJQNG1OV3c2eC1LRHJsTVg0aGxPRFFWWmV6YVRBQzFOOUhOMkFnLVI4MkN6X2Mxc0pzZHpYOGtzWjFmekdNRU1YRHY0RlA1dzdBbHBIM2k0VWxtWm4xS25UNzZJTUszZVp1ZnA3T2JRUzhCbXZWVkhDNUdXMnQ0aS1HeW1vMkJTUg?oc=5"
-      },
-      {
-        "source": "香港文匯報",
-        "title": "資料外洩｜宏利應用程式遭入侵 私隱公署：涉近7萬名客戶資料",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SaXJRa0FnX05oVGtsUHV2QmNTRFozZTFtdEFHYldOX0NTU1N2SWdwUmhhSUFYRnNLRDZqRzZ1Q2ZXa2pDYnpBcG9WaU1aT0d3eUh6WExHcGlDOGdIandleTNCdktEZkw0d09NYnUtNUR1ckhILU9B?oc=5"
-      },
-      {
-        "source": "i-CABLE",
-        "title": "宏利應用程式疑遭黑客入侵 私隱公署：涉逾7.5萬客戶及經紀個人資料",
-        "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOaTdJTWJDaVZPb3h1NFJ1Rld3UkR0VGE4Mms4UHZxTkpOVTBQYmF5NXpiUlROcFFqMFBVaW9panVIcGRKOXM4bGs4aXA2LUwxbVFHamJRVzZiZEluVXF5dEYxNG5UOG5RSXRDRmNLTnRfcVlQQlVvd292RjFES21qZEpZdWk2UnhUM2tsbENoRF81UEN5eTM4akxPb20ydzhSRHRHV0dkaHFLblI1LUc2NzBjSGYyYXpqbG15SjhMRExZaEQtYVl3ZUFoU0pHMUFPMzljOE9Va3pTRDcwSVBDeWhwUXc1b3h5WE5kWkZnVUZEaWF3c3lXdEhaVm5ZYVNyNlNqMWQyMVJrbzlEQVhZLW5KZ2pqMTBHS2tLd0xSazc4OWdjdzU3cVJ5ZF9ndzZBVExCVjc1YmVPUnZ2TEVoVk12NHMwZkJJZzdIajVvWXIyWFhjeENBOHM0Z2ZhMC1oMEowag?oc=5"
-      },
-      {
-        "source": "www.hkcna.hk",
-        "title": "宏利應用程式疑遭黑客入侵 逾7.5萬港人資料或外洩",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42cHZwdFVjaV9OeFp5WjRGc1I1ejBzUk5mYWVZTjFETTk3RjI3MzFJdlM1WE9rYnVUcG1kbHlTX2dlWVNTSExuOWxkenRQWnJnOFB4MUh4WGNsNVFnUWtGa1lOYlFqaGNVRnB1OERUSQ?oc=5"
-      },
-      {
-        "source": "Now 新聞",
-        "title": "宏利應用程式疑遭入侵 逾7.5萬人資料外洩",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nWExwOWdHWUhETUN1QjBHYU5JZzJHb0twa3FZSUZsTkdQSS1sMjhIWE5fOVpaRkRaVGFyc3FmWVUtNFJYYmx5STMzQmhUVzdJc3BfWTlkZjVZT2hZdnU3Y0t3?oc=5"
-      },
-      {
-        "source": "Yahoo",
-        "title": "宏利應用程式疑遭入侵 逾7.5萬人資料外洩",
-        "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQMWhqa2E5MVE5MlNVZF9aT3hUUlZXQkdZU2xISWVRVnhVZ1J0UnFqWVVQZWxzVEhrMXY0X2RhZFg0NFdWWXFSZHJnSFY4cDJEcmY5R0R6and1MjZUX2FJdHJHcDd6cVVYbWhkdlZRckJTTzlKeEFSenpFX1VZaDVKcWtTZ3ZEejhiZTY0amdXMFpxUzYyemhIZ0t6NXNsSi1QM3F6YjFGaWpCSWZjcFdkUWVPa1V6T2liaHBFQ1RNZ205MXNEa2htdVRsRUNHeTZyWmQzSXB3UWh2OEo4WTNiOWJtQmNteFd0NV8tbVUxeXFXcnF1RXJOTGVUUGhXWU5ZOWpyQTNwQ1RxUWp2OE9oMVp3LVBjUk5kX1Awc0c2ZnJ2SW1I?oc=5"
-      },
-      {
-        "source": "(Re)in Asia",
-        "title": "Manulife becomes latest Hong Kong insurer hit by data breach involving personal information",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMEMtWEQwSkxiY0JheHpqR1RQRF9hN0ZZSndMUFlLVk0wdkxiSldjTUpsM3JJUjYtTFM3aHlpZlZJYzU0WERxVmZSYk8xczYxdlM1d1g1S2FnQ18zZlBJTXZ3UFBQSS1Obm9LQlh2WjV2VHZUWXkwUUJJNlA2TE8xd2dGVTZDYU5kWFBFNG44dkM3ZS1qem1TT01HNGQ5NDdQSWN6QkhiRERPNV82Yl8xcElBQQ?oc=5"
-      },
-      {
-        "source": "堅料網",
-        "title": "宏利保險醫生交表程式疑遭黑客入侵 逾6.86萬客戶及6,500經紀資料恐外洩",
-        "link": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxPc1BjcURlMjdNMmdsUlFBSlI0YVF0TUJmalFLTmp3cmFQZWEwLXAtT2JydlJmaFpkY3I1MnozYVZtd1JoSTRBVHNsdmRpeWpoczdydGQ1MTdIbE9FQXhQcmlBaExJc2pGdFluaG5qN2tIeUc2eDdET2NkNlZ6U0NtQU9JRW9zM190bVR6RG5la0ZpT1A5SVZZOUdSRWxDaXpCWHpaT1I1U3dHN0VSY3d1SXhSZkluekI2QnpJQk5kaHc2QVRGNUFnVmVoaWJVbVNyQTNTU1pEWHllc1o5ZjQwS0RFTVlSczRXNXAtbzJDMWRPT19MMVpsaXJwbnREX2FLbkh6ZmdSOG1zc0RGZGhjaGxGcjJTOGJMZjc0T3RFZHlfTGx1clZBdFhXcFJBcHdjQURPMUlRdzJvUG1lN0FhRW94NXlUbzVZWURGMFJUc1dYZmxOWTl5SDMxTWRzUF93UWNRUDdhRkFZWEU1SWVfN01EMDdTbkxuWVZTbXFYU1BvVmZUUXNfOXB3NTItRkFVUVE1ODJyajhXT3pUZkVzUm1LZW92UGwxYmllb0VUWUVocjFwQ2RtOVhZano5dGdhX1Z3TGhLYll6RlVFaEdrcU00V3NXTTBmQmdLckJxN1dULUxKaHB4M3A4cTlzYmctS2QzNUxNTDdpajROXzRCbUtRVjhiQXVoRUlF?oc=5"
-      },
-      {
-        "source": "Now 新聞",
-        "title": "宏利資料外洩事故 私隱專員公署:涉約6578名經紀及68667名客戶個人資料",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VTFZwYmJDbmZDajFPdDdqdHo0WFFuU2liT2Z1bWhJdzA1VFVmS21NaktKZG1MalpxM3c5alB6eU50SUFqSFNFV3ZMekgzZmJXNk1NMHdzbzlhdW5l?oc=5"
-      },
-      {
-        "source": "香港經濟日報HKET",
-        "title": "【資料外洩】宏利香港應用程式遭未經授權存取 涉部分客戶及代理人資料、不含密碼",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVY1Zml3S21YM1JWbkNlMVBvRWx2WTVWeE81al95dkhTWUdxQzFPNDFfNFhRTjNZcjNIb1VNTnZyUW1zSTA5cUhudXZfZ3o5SVZxNTkycXdMTHlrVExYaFh4VlpFcjhZS2pRMjBSZWRPbmxtT0tLWmZLaVFtTThhbzJlVnM2c0FDS09CV2tEOUVEMTBrVTNicFJxWU1WRXd6VWhuU0pxb0ktdw?oc=5"
-      },
-      {
-        "source": "信報網站",
-        "title": "資料外洩丨宏利有應用程式疑被駭 或涉逾7.5萬客戶及經紀",
-        "link": "https://news.google.com/rss/articles/CBMiygRBVV95cUxOd3dac2V2NFROT3JFcjBkTGE1a2x0UUpXX2tOdEdKWHZfTGs3X0pBODNQSXZGbnJsUXlfazdyNVhEOGdjQVFMRHZEeUJ6V1JMNVBibU5iTWRvWlpEMVJRSUkyUS1ZUjM3ZlVBUlFaVmdJMi1VM1o3bHBvbUstdGVHeEh1UzNVN2ZpV0RmdjlBYzN0X3FIT3ZCRjdlNno0UVpTM1hkUUt3VHd2MGJwdTYybTZsX09KbUUtd2tubU9TYjNSWDRvcGJNUmt5cVhlQzZUQjZZWU5VRUpzam04TVBkZlVWV2MtbldoRGlqV0pGN0QzbTBwRGRHQW15b0x6MUQ2RXkxWlJweFc1WlBuX2lkaEJxRDFyTVdBR3czMlg5TG1nRzJZbWdzYXdCSFYxUEVfZVFSUVBoT05sRFBQVUdnNnIzdV96MmxHeG16aXBDRWhlNGJOaXdaSkotNExvREpOQ0tfd2g5cWhzclFJZS1xNGtPbGhBeFpKcGoyVm5PWjBIdnczbnA3bW53UnBqT0M1LWF5M3AxeWxhaU9GQWxWTVhlaHVlWi1pRFN1aTVod0RZM0J2Y1VvOVRsM0NWT0xMb1FpSGxBc2JoNzVpVEZEcUFXeXdsZFR6ejJMenpjXzg0a25FVWc5cTlFUDVZbzlGbElJckc2WlRmUWw3RDhTOFJKX2RNUTRSMW1QRk9QTjlCVjBLalBUd3RGNDlFVHFEUzVzR0lWRHJUb1d4Y2tNMkdhZzd2aDRac2pMaGlnNWdhamhMYllzbW93?oc=5"
-      }
-    ]
   },
   {
     "id": "0a21efb6ca2e",
@@ -832,6 +949,30 @@
     "sectorCategory": "Education",
     "industrySubCategory": "Higher education",
     "severity": "Medium"
+  },
+  {
+    "id": "8b86489d981e",
+    "publishedAt": "2026-12-05T08:30:00.000Z",
+    "firstSeenAt": "2026-12-10T14:10:44.617Z",
+    "title": "Hong Kong urges public to adopt ‘zero-trust’ mindset after huge personal data leak",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSU9QMFBITFJLTzVVNkd5LVFsOWwxR2c5MXZlVGZ1czJISW9SV0g2N1hkbk5iX1lSVTBvRGY3SFdUNTJNWTZzLS15UWZqMXM4M3RoUlhudTZWVEhYeGN6Um12S3htX1FEbk1Gc3BiU0ZkRUZGWmpPRVk0NUE1Yk4ySUplOVlXNW15aGtkSE5xaHo1Ykk1SHJ0eGhyelk1M2U3WGR2ZnVwQVpGb045Zi1pNzZROEFuX2Y0b2VYdDhSak04dTZPeDRIUlU5R0kyMmFzcGlVbnA3dV9HYzQ?oc=5",
+    "source": "The Star",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
+    "id": "f6d886c01085",
+    "publishedAt": "2026-12-05T04:06:31.000Z",
+    "firstSeenAt": "2026-12-10T14:10:44.617Z",
+    "title": "香港議員促72小時通報外洩 防AI集體詐騙｜AI 新聞",
+    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fYzFJMkZ2LUZ0Vl9WMTRPMmVMVkJidi1sSlNNUzhsSGxBbzRUTy1pRmx4NGYzaElDOGlrOHZ4Y3JxZHJGUjgzWkNiTlM1bUZBS2FUTHRraVM?oc=5",
+    "source": "Techritual",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
   },
   {
     "id": "8975f2d3cb7d",
@@ -1041,6 +1182,125 @@
     "type": "Policy / News",
     "breachType": "Data leak / exposure",
     "severity": "Low"
+  },
+  {
+    "id": "9fe98c734ea5",
+    "publishedAt": "2026-12-04T08:00:00.000Z",
+    "firstSeenAt": "2026-12-08T02:31:42.508Z",
+    "title": "Manulife data breach may hit 75,000 individuals",
+    "link": "https://news.rthk.hk/rthk/en/component/k2/1880494-20261206.htm",
+    "source": "RTHK",
+    "summary": "Manulife is among the latest victims in a recent wave of cyberattacks, as it reported a data breach that might involve personal data of more than 75,000 customers and agents. In a notice posted on its website, Manulife said it identified unauthorised access to a non-customer facing application…",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Manulife",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Insurance",
+    "breachType": "Hacking / unauthorised access, Data leak / exposure",
+    "estimatedAffectedCount": 75245,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "明報新聞網",
+        "title": "宏利應用程式涉資料外泄 非客戶直接使用 涉部分客戶及代理人資料 (23:53) - 20261205 - 港聞",
+        "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxNcmszamxWVDhTTHJFMWdKR2tsbE9XWFRMYURVeDNzT3FqSGUtczBWNXRYNkk1V21jVTY1MlZrS25hWExFcWxPMFdMOVhBVmlXLXI0SkJBVUZZanlyaXR1U2d5NjRGV0dKSW9LLUZfOEEtelNtbC1XSVZQSGg0SWN3eGJPVmdoYndXZjN6cGRWMjlCRmZkaDJSYlg2aW45V3RjLWJnUEpnblBmMDFwOUZZclh0bmhjb19xamF5Z3R0ZFJnRTVjNWN1QXQ5Q0lGVWc0T3pCdC02VTRTSm1yOS00bnc4YzJrWnFXdzlybXFrS3VtOV9PNWYzaXZvVlozNmFweTduTFZJWlN2bW05UHVnQXAyRWl4cW44UmJMQkFGNTd2Vy1RYWZmN1U5VjhtS0R0UVVKVElWZkd3eFdnUG9nZ25OcTVrUDRsdld6bk1LSmZBN2I3cnI3MzB0WTlVOWVSeEdKMmp5X0tYVExfdlNNck45XzE0WkRUUVZyZ2VfenVQaFNvRlIzbHFlRV9VcXBtRjdhR3E4c08yTkY0bUtBQ3dFeTJfSnROa242eG9NY1dIZkFtM3VRb0ZyVzM2cjZXTHhtanl1blRmTHNUbDQwaXBoekRlZ2NFclRwTzh4MmNPMElCbG9nVmUtZXJpZw?oc=5"
+      },
+      {
+        "source": "明報新聞網",
+        "title": "宏利應用程式涉資料外泄 私隱公署：懷疑遭黑客入侵 共影響約7.5萬人資料 (13:05) - 20261206 - 港聞",
+        "link": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxQNEJyUnpWR0RPOHVSMm1HTmVNSXJzdUFJR2lKdVlqQWtsMjZycmZISzdzSkNpQmtwUnJQcGwtdkx2UU4xc1E3OXo0UHREeXFFRTQ0NFBucW1FSTMtcWFqWldJa01sYURzTHdkMTk3ZjU3Z2RvT0M2TTlLRTdpWllxTTRVdHIxRTNWVjNlR1R6MlBSN1BMQnQxY1NkVkdpOTZ5dmwyaWVxakxocS00M1IyWFJiODlKUU1xQzhkS21nbGhJXy1Zb0xLZzN5eE9EZ1Y1SnkwSGgxRERWS3lZa3g4eGxFNldvbmUwN1RJaHh4QmVXREhVMW43V1dXb0xxcXdfeUF1dWczNndxNld4amVadGlSYTFDSkl0VmtqeUpFQ1ZqRVBOU1RPd1NFX1FaQ0x3dm4tMVJNX2daTy1DWTZTYjREYlBsUWVLRnA4aF9sSldLSTRsazhDZHIweDU0eFMzOVZMLW56aG1HNV9Xb0ZpUGlYRWJadTZLVWFRcFJiQ1hzT3l4dkgtX1BGSzI1alVGb3BBSGlXdWQ5WmdWb0trQTdBWVQweEU0SDdnZWUtenlfNFliQmp6d0sxUUxOQ0V5Z0FRejVuTUVfMHpIOXM4YlUtUlVXOXJaeXdSYnYwQ1JrTzRQTzkwVlcxYXNpbVJ0bGFwdGlERUx3N3FwenpB?oc=5"
+      },
+      {
+        "source": "香港電台新聞網",
+        "title": "宏利有應用程式疑遭黑客入侵 或影響逾6萬客戶及6千多名經紀",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNV09nMXJ6WExhV3NxVnF1ZV9mcjc5WmN1bzRzS0x3d1ZsNjRQenJCM2RKUmRmZU0wWHp5amYxN09aa2JmUUhFbl93MXgxYVAwcnZrSmFoSms4VG5Tb0hVWDVSUFFpdWY3Mm5qc25kbw?oc=5"
+      },
+      {
+        "source": "香港文匯報",
+        "title": "資料外洩｜宏利應用程式遭入侵 涉部分客戶及代理人資料",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sOU93ektlSHRxdzhwMTZMQW92Q3FsbERZRzhpMHhUZUdFMTUyeC1MQnBEVnBMblpRYi0wTDRXd3piNmJ5d01FemREamdET1hPYUxoZ0QySFJzdXQ3ZWFqVFRuSmRNQ080ajZ1Zlp2czQ0WFBQc2ZJ?oc=5"
+      },
+      {
+        "source": "信報網站",
+        "title": "資料外洩丨宏利有應用程式疑被駭 或涉逾7.5萬客戶及經紀",
+        "link": "https://news.google.com/rss/articles/CBMijgNBVV95cUxQT1dQLU9hVkFrN0xacWxQUE5NY3J1LW5POHd2TmJDc0tna1Fydjh1a1M2WXdZZDgzSF9GM01OOS0ySzZrb1htZHJiRDREaUp5MkxNZUNfNkZWWElBVV90OTlzLUpoUW1DOFVyYjVyQkZTWHZkV19uWnlCNkFPY0c5QWotR2RSVFkybzJiN01UTmgyODBraFVVTmlIc29qaU5FNGg3QTZXTE5waUFOeVJNWVlTbU1SRm9xQlYzYXJmTS05RjBsQXpuclE3REZZVHJLRW9GdlZCQk1aRHozSmQzTm1Ba29iOWlfbDVLOG90Vy00SHlZTUdFUWxuclV2NTZvVW0xNlRCZTZBck9wdTA1SGpiVVhMRjh2RUVmUld2WHYzdXp4bmF2d1VjUDZfakFaQ1pzVXhkX1Y2aHZPUXdITE9CTWRpbkVGT0dMVTRRaEJVSGM2ZnpoSHpzc1JtVTQwR3E5Wm9XQ2NYSnBKbFFkeHNKR0g3clRqb0paaHlnOE1HU0FyckFCQVBRel8yZw?oc=5"
+      },
+      {
+        "source": "堅料網",
+        "title": "宏利保險醫生交表程式疑遭黑客入侵 逾6.86萬客戶及6,500經紀資料恐外洩",
+        "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOcHVFODYxelVNV3VYYUplSTVaV3BLTzhEOTE0eEs1VUJ4eHhYQjNWa0M5SEI1WlBFeDJLX0VpX2t3TmlOZC0yZjJPeFRVTzd6WU1OTVBHdS1uT3ZmWVl0Z0hTT3c3c2g1Y29hV2FBVHVXME9ZTXpMeEl4WEh1YXdqSXpkQzdNUHdMQUFBbEFsNXlUUnNZUlcyYUFVdDZ5cHN4b1p1elJfQXZ0cjNUMVdqdi1YLWFBbFNvYWhkbkFqdlRRSXVVZlNHUWszUEkxNnUzTTZrMkJiOHhULTJlNF9qS05YSG1DXzVwTUlRQVRoVWUzVklVdzNYcTNETFphSExma0RBdXpWVnlyUjRPeGtTOXdjY0R0MEJsZEk0WkV6eEl0UzlXcW15azhHUXVXdUJUUzc4RHJSMFQyQkV1MWJKTFZ0SmM5a2cxVXdocGt3eGRSbXREUDVQY3hZbVoxZXVpMnNhYW9Sb3NjY0JnTS1RUDJnTllTOW9tVWg0YUNSalZJekE0TDh6VWpoc0JvSHpZcy1JMlpB?oc=5"
+      },
+      {
+        "source": "香港經濟日報HKET",
+        "title": "資料外洩｜宏利有應用程式疑被黑客入侵 私隱公署：涉近7萬名客戶資料",
+        "link": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxOdFQ5ZmdnNUhsRTltZkZESmlvbVBrMUVDRkNuX2ExVGxhOGhDVTl0OGQ0YU5MQW1uaG4yZW4yLVZYOTVWWTlHZzdQcU9ybTEyTW9Gd2dORXpVc3BKcUZtUFJlVzF6WG5ZOUFiaVhCSUlIN2dTX0lraldLX0NpUVJEZW1hc0g1cV9iZlZwVmc3VnNlX0hqSlJUeUVXY3lDVXEzTkF6ZTdvc2FVcS1IQnoxUW9aMW4wYkR2NEFSQnFIRXRzUnNuZF9WS0M2RzNJdUdrTVZ6eGgxY01yVlNvRkRoRFBndGpQOWZCcmota3JEN01pOEhTSkpCOS03YnV5OEY2b0w1Qkc1cUJURUwtMVZrd1g1UktIS0hYZk5tbVhQWldNeUZza3VsUkxuN2JRRDRHaGpoSXB6U1hDZVU5b3YyalhrdV9sT2pCd00tVGNpSzJQNG1OV3c2eC1LRHJsTVg0aGxPRFFWWmV6YVRBQzFOOUhOMkFnLVI4MkN6X2Mxc0pzZHpYOGtzWjFmekdNRU1YRHY0RlA1dzdBbHBIM2k0VWxtWm4xS25UNzZJTUszZVp1ZnA3T2JRUzhCbXZWVkhDNUdXMnQ0aS1HeW1vMkJTUg?oc=5"
+      },
+      {
+        "source": "香港文匯報",
+        "title": "資料外洩｜宏利應用程式遭入侵 私隱公署：涉近7萬名客戶資料",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SaXJRa0FnX05oVGtsUHV2QmNTRFozZTFtdEFHYldOX0NTU1N2SWdwUmhhSUFYRnNLRDZqRzZ1Q2ZXa2pDYnpBcG9WaU1aT0d3eUh6WExHcGlDOGdIandleTNCdktEZkw0d09NYnUtNUR1ckhILU9B?oc=5"
+      },
+      {
+        "source": "i-CABLE",
+        "title": "宏利應用程式疑遭黑客入侵 私隱公署：涉逾7.5萬客戶及經紀個人資料",
+        "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOaTdJTWJDaVZPb3h1NFJ1Rld3UkR0VGE4Mms4UHZxTkpOVTBQYmF5NXpiUlROcFFqMFBVaW9panVIcGRKOXM4bGs4aXA2LUwxbVFHamJRVzZiZEluVXF5dEYxNG5UOG5RSXRDRmNLTnRfcVlQQlVvd292RjFES21qZEpZdWk2UnhUM2tsbENoRF81UEN5eTM4akxPb20ydzhSRHRHV0dkaHFLblI1LUc2NzBjSGYyYXpqbG15SjhMRExZaEQtYVl3ZUFoU0pHMUFPMzljOE9Va3pTRDcwSVBDeWhwUXc1b3h5WE5kWkZnVUZEaWF3c3lXdEhaVm5ZYVNyNlNqMWQyMVJrbzlEQVhZLW5KZ2pqMTBHS2tLd0xSazc4OWdjdzU3cVJ5ZF9ndzZBVExCVjc1YmVPUnZ2TEVoVk12NHMwZkJJZzdIajVvWXIyWFhjeENBOHM0Z2ZhMC1oMEowag?oc=5"
+      },
+      {
+        "source": "www.hkcna.hk",
+        "title": "宏利應用程式疑遭黑客入侵 逾7.5萬港人資料或外洩",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42cHZwdFVjaV9OeFp5WjRGc1I1ejBzUk5mYWVZTjFETTk3RjI3MzFJdlM1WE9rYnVUcG1kbHlTX2dlWVNTSExuOWxkenRQWnJnOFB4MUh4WGNsNVFnUWtGa1lOYlFqaGNVRnB1OERUSQ?oc=5"
+      },
+      {
+        "source": "Now 新聞",
+        "title": "宏利應用程式疑遭入侵 逾7.5萬人資料外洩",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nWExwOWdHWUhETUN1QjBHYU5JZzJHb0twa3FZSUZsTkdQSS1sMjhIWE5fOVpaRkRaVGFyc3FmWVUtNFJYYmx5STMzQmhUVzdJc3BfWTlkZjVZT2hZdnU3Y0t3?oc=5"
+      },
+      {
+        "source": "Yahoo",
+        "title": "宏利應用程式疑遭入侵 逾7.5萬人資料外洩",
+        "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQMWhqa2E5MVE5MlNVZF9aT3hUUlZXQkdZU2xISWVRVnhVZ1J0UnFqWVVQZWxzVEhrMXY0X2RhZFg0NFdWWXFSZHJnSFY4cDJEcmY5R0R6and1MjZUX2FJdHJHcDd6cVVYbWhkdlZRckJTTzlKeEFSenpFX1VZaDVKcWtTZ3ZEejhiZTY0amdXMFpxUzYyemhIZ0t6NXNsSi1QM3F6YjFGaWpCSWZjcFdkUWVPa1V6T2liaHBFQ1RNZ205MXNEa2htdVRsRUNHeTZyWmQzSXB3UWh2OEo4WTNiOWJtQmNteFd0NV8tbVUxeXFXcnF1RXJOTGVUUGhXWU5ZOWpyQTNwQ1RxUWp2OE9oMVp3LVBjUk5kX1Awc0c2ZnJ2SW1I?oc=5"
+      },
+      {
+        "source": "(Re)in Asia",
+        "title": "Manulife becomes latest Hong Kong insurer hit by data breach involving personal information",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMEMtWEQwSkxiY0JheHpqR1RQRF9hN0ZZSndMUFlLVk0wdkxiSldjTUpsM3JJUjYtTFM3aHlpZlZJYzU0WERxVmZSYk8xczYxdlM1d1g1S2FnQ18zZlBJTXZ3UFBQSS1Obm9LQlh2WjV2VHZUWXkwUUJJNlA2TE8xd2dGVTZDYU5kWFBFNG44dkM3ZS1qem1TT01HNGQ5NDdQSWN6QkhiRERPNV82Yl8xcElBQQ?oc=5"
+      },
+      {
+        "source": "堅料網",
+        "title": "宏利保險醫生交表程式疑遭黑客入侵 逾6.86萬客戶及6,500經紀資料恐外洩",
+        "link": "https://news.google.com/rss/articles/CBMiiwRBVV95cUxPc1BjcURlMjdNMmdsUlFBSlI0YVF0TUJmalFLTmp3cmFQZWEwLXAtT2JydlJmaFpkY3I1MnozYVZtd1JoSTRBVHNsdmRpeWpoczdydGQ1MTdIbE9FQXhQcmlBaExJc2pGdFluaG5qN2tIeUc2eDdET2NkNlZ6U0NtQU9JRW9zM190bVR6RG5la0ZpT1A5SVZZOUdSRWxDaXpCWHpaT1I1U3dHN0VSY3d1SXhSZkluekI2QnpJQk5kaHc2QVRGNUFnVmVoaWJVbVNyQTNTU1pEWHllc1o5ZjQwS0RFTVlSczRXNXAtbzJDMWRPT19MMVpsaXJwbnREX2FLbkh6ZmdSOG1zc0RGZGhjaGxGcjJTOGJMZjc0T3RFZHlfTGx1clZBdFhXcFJBcHdjQURPMUlRdzJvUG1lN0FhRW94NXlUbzVZWURGMFJUc1dYZmxOWTl5SDMxTWRzUF93UWNRUDdhRkFZWEU1SWVfN01EMDdTbkxuWVZTbXFYU1BvVmZUUXNfOXB3NTItRkFVUVE1ODJyajhXT3pUZkVzUm1LZW92UGwxYmllb0VUWUVocjFwQ2RtOVhZano5dGdhX1Z3TGhLYll6RlVFaEdrcU00V3NXTTBmQmdLckJxN1dULUxKaHB4M3A4cTlzYmctS2QzNUxNTDdpajROXzRCbUtRVjhiQXVoRUlF?oc=5"
+      },
+      {
+        "source": "Now 新聞",
+        "title": "宏利資料外洩事故 私隱專員公署:涉約6578名經紀及68667名客戶個人資料",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VTFZwYmJDbmZDajFPdDdqdHo0WFFuU2liT2Z1bWhJdzA1VFVmS21NaktKZG1MalpxM3c5alB6eU50SUFqSFNFV3ZMekgzZmJXNk1NMHdzbzlhdW5l?oc=5"
+      },
+      {
+        "source": "香港經濟日報HKET",
+        "title": "【資料外洩】宏利香港應用程式遭未經授權存取 涉部分客戶及代理人資料、不含密碼",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVY1Zml3S21YM1JWbkNlMVBvRWx2WTVWeE81al95dkhTWUdxQzFPNDFfNFhRTjNZcjNIb1VNTnZyUW1zSTA5cUhudXZfZ3o5SVZxNTkycXdMTHlrVExYaFh4VlpFcjhZS2pRMjBSZWRPbmxtT0tLWmZLaVFtTThhbzJlVnM2c0FDS09CV2tEOUVEMTBrVTNicFJxWU1WRXd6VWhuU0pxb0ktdw?oc=5"
+      },
+      {
+        "source": "信報網站",
+        "title": "資料外洩丨宏利有應用程式疑被駭 或涉逾7.5萬客戶及經紀",
+        "link": "https://news.google.com/rss/articles/CBMiygRBVV95cUxOd3dac2V2NFROT3JFcjBkTGE1a2x0UUpXX2tOdEdKWHZfTGs3X0pBODNQSXZGbnJsUXlfazdyNVhEOGdjQVFMRHZEeUJ6V1JMNVBibU5iTWRvWlpEMVJRSUkyUS1ZUjM3ZlVBUlFaVmdJMi1VM1o3bHBvbUstdGVHeEh1UzNVN2ZpV0RmdjlBYzN0X3FIT3ZCRjdlNno0UVpTM1hkUUt3VHd2MGJwdTYybTZsX09KbUUtd2tubU9TYjNSWDRvcGJNUmt5cVhlQzZUQjZZWU5VRUpzam04TVBkZlVWV2MtbldoRGlqV0pGN0QzbTBwRGRHQW15b0x6MUQ2RXkxWlJweFc1WlBuX2lkaEJxRDFyTVdBR3czMlg5TG1nRzJZbWdzYXdCSFYxUEVfZVFSUVBoT05sRFBQVUdnNnIzdV96MmxHeG16aXBDRWhlNGJOaXdaSkotNExvREpOQ0tfd2g5cWhzclFJZS1xNGtPbGhBeFpKcGoyVm5PWjBIdnczbnA3bW53UnBqT0M1LWF5M3AxeWxhaU9GQWxWTVhlaHVlWi1pRFN1aTVod0RZM0J2Y1VvOVRsM0NWT0xMb1FpSGxBc2JoNzVpVEZEcUFXeXdsZFR6ejJMenpjXzg0a25FVWc5cTlFUDVZbzlGbElJckc2WlRmUWw3RDhTOFJKX2RNUTRSMW1QRk9QTjlCVjBLalBUd3RGNDlFVHFEUzVzR0lWRHJUb1d4Y2tNMkdhZzd2aDRac2pMaGlnNWdhamhMYllzbW93?oc=5"
+      },
+      {
+        "source": "香港經濟日報HKET",
+        "title": "資料外洩｜宏利有應用程式疑被黑客入侵 私隱公署：涉近7萬名客戶資料",
+        "link": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxOeDJobnlrTndDcTNBTTNDSlE2R0JUdHdxZjg5Z0NTWnFQZ01mRlRsSnczYzNiT1VObTZLN0FnLWk3cVVqWmFfSVVYcFNCdlQ5RXpweHBKU0lSaFBpUjBXOEQtSjYzZWZCS2s2eC13RDhFVS16bGphNG1IWUhpZXRDQ3YwMVotcno4VWFoUV9OdkJYM21xV3prdDk4QnpaMENsdkpoSmZiX0pfMUhMTXloQXdCclFuSVRnMngzdUFMU25aUnk2NVlRd3d5VUxCQU92cTItMThYTnNFMkpLd3pITnlQV0VOSTRCdENSMW1YSTdLMnRwbzVJVVYyV2p3dm1oMGdJVEh5S0xERElQNkNORm5Cc3N0ZmRpeGZLaW1IV2Y1ZzhOa2tqUnZLdlphNE5WQmhSMEVHU3dhMnJERzhtZUZzSmFjb3NURkoyd2JIczRQVktBYmU4VmZoRmhTbzlabllRczE3OWEySmN2TjlXZHVmMkw1aGJpV2FFUjVBRVVJSWRfeE9kZGhpNUtEYUt3NVhHZDVKbGwzY25CWXhMbFpiaDNfcEJvMDA3OWpCNmdpdFNnYV9JalpQbzlGcEo4M1d5aWhLUWNfSmVrQTVHZVpVTzItZGQ2OTZ0Y1V3?oc=5"
+      },
+      {
+        "source": "堅料網",
+        "title": "宏利保險醫生交表程式疑遭黑客入侵 逾6.86萬客戶及6,500經紀資料恐外洩",
+        "link": "https://news.google.com/rss/articles/CBMi0gNBVV95cUxONzNTaVU2R2VlMTRYVnIzNGlQOFg0SDBIR3F1T2dZdUFUcTFQaVpTVXdHbDFJWDBVWFNVR0tFY3FwUnFKZERYTDVUZ1ZPY1NJa3ctcnF3VVVtaTRfX3NRQXhLRG1IQjhUUEpFSUxUOC1lYkJmQVVFdHRTRldFODBTeGxVdklpVnN6MHF3a0loZDhKaVh6NlFaYkZxbUs5VWdaT1VKTzRkcUtnUHRybUc4X3UzVTlEVEZLZ2ZMSnlVbU1ZTm1xUDgxaUR2V2VEUFFMQmlobFA5YWlMeGNwdElkQmM0dnUwV2Z4NTg0OG11SFVlMkhOVVNvNjI3X1U5UThKcXlEUnJRWUdoQUNwMF9JVkRRZk5Ja0h2R1ZYZkhVLVFEdkdxVTFadVNZNTNWdGpiYXhMbFl1ZlA4YVN4WU5remRlUVA3MjY5dVNFLXVOZWt1OU5KWUdOSlVYdEpRd2RvYzJUa0V3blhmbGMwYWRNeFozazJud1MxZUU0YUhkWUpOUGo5dWtYblRrQjRJdzFFT25fQ0VKdDBqbHJwd1N5VUJnNW5jUHVhLVl3dkdELXdIYWhzTVJvNnBDZUNDMVUzSjVka3JqaUdHaTNXRnBaVDhn?oc=5"
+      },
+      {
+        "source": "信報網站",
+        "title": "資料外洩丨宏利有應用程式疑被駭 或涉逾7.5萬客戶及經紀",
+        "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQbjNVWHUzRWZfMGhvWGpzM2J0a1l0dTVMdWhDNFFOWjQ0NzlWRjJ2RXg3WjZEWlV1OHQ1d25MQnVzN0dpb0dSOGhxTXpRQldISWRYdUtxSkxNcU5scU9PSW1NOEcwTmxNdGxpWWVOTnk4VHdQY1YxUFRkc1ZvbXBUcWtxMFptR2E2RmV5T09KNEFISEZ2eTBGQ1RKVnNVVXJDMW9aMlE1VGRTZnNOMjVVaUZDdDU5bkJpNEotQ2tCR3lXa3NCSWFRVWxoOG1DVUlVUWZac3ZERHpMMC1BQmJuTkVZbmtUUUxVUUZHM2FhSzJ3WHpDZ0JSMVNfTFVscFhVN1d2MXBadHV5R3NuWGNKV0ZSWVRDTG5fS1J0cHNXalVmczhNNEhBcnBRVC1xaDFNQnZIWHNkVEI4Mm9IT05QemRHM1ZjYjBrS3k5TlpSelJvZTNIdkVRVnhKcWZ5YUxWWU02RGlfemZnUm1uQS1WVVdzT3JrczlqOTdmcFFDa3ctN210SkNF?oc=5"
+      }
+    ]
   },
   {
     "id": "bd04fd2a62f3",
