@@ -1,11 +1,187 @@
 [
   {
+    "id": "89db5b34eb03",
+    "publishedAt": "2026-12-11T14:19:20.000Z",
+    "firstSeenAt": "2026-12-11T14:46:14.856Z",
+    "title": "Wai Yuen Tong database hit by unauthorised access",
+    "link": "https://news.rthk.hk/rthk/en/component/k2/1881217-20261211.htm",
+    "source": "RTHK",
+    "summary": "Wai Yuen Tong Medicine Holdings said on Friday that its subsidiary identified unauthorised access by an external party to information in its membership database. Wai Yuen Tong Medicine Company (WYT) found out about the cyberattack on Wednesday through an internal security review. The database…",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Wai Yuen Tong database",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "9e93fd0ab668",
+    "publishedAt": "2026-12-11T13:47:54.000Z",
+    "firstSeenAt": "2026-12-11T14:46:14.856Z",
+    "title": "黑客入侵｜優化數碼轉型支援先導計劃提早上馬 數碼港今起收申請",
+    "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNeENIdFV2UkJMV0ZqMEc1VXc0ZlI5QXdDZk5VU3h6cm1EcUJ4Nmdodjc0Q2FKVWhld0lSVGJNbVdJa3FLQ042UlVKc1NkM2lyYlhqU0ZyaF9KdlJ4c1JOTFVpekhQODFsODBaN29KdGdJZ25kbFYzZmZVNHhWVDZvTkxkWVFEUV9LWmFGT2hYenFleGNKUWExZ1dpQUtaSWpfQi1zNmdjb1hpMjNJUzRpWS1UbGZWOThfUnVQYnhjUEVWdGRFSk50Y0FUUmRqd1kxS3FzTmRQZG5rakh1Z1djUG00Y1FDQnlvQlpQR0NmdGw3ZVNiYjlDdG9YQVA3WDhvN0EwcGZxZnpES0JycXlwVGs3ZFhwTVBuN3JNdFFQREo5OGR5TmxPaGZTR2RMSkZBMmlSR0RtQVE2UTJxSl9RdWZlWlRPQl9VdnlNYzJXdk51ZnJPMk5zX3RkLWYzUDhLOFdydUdwaVpKQm9JN3dVOVJra09ldzFQaHF3VnRQMUdVSHNTM3pjMkRJczJvY04tak96aUxGY1g5YnNqRDJkUUJaSmhNWm1ZZ056QW9sUWo3SllsRTYxcm5Ka1VvWm56eENWaHVxS1M?oc=5",
+    "source": "香港01",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "organisation": "數碼港",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
+    "id": "bc2e0374b680",
+    "publishedAt": "2026-12-11T13:30:33.000Z",
+    "firstSeenAt": "2026-12-11T14:46:14.856Z",
+    "title": "政府接逾500宗社區AI保安掃描申請 推出支援先導計劃2.0",
+    "link": "https://news.rthk.hk/rthk/ch/component/k2/1881219-20261211.htm",
+    "source": "香港電台",
+    "summary": "政府較早前公布18項強化措施，全面提升網絡安全防禦能力，當中包括由數字政策辦公室統籌香港網絡安全事故協調中心於本月一日推出「社區AI保安掃描計劃」，為合資格中小企業及非政府機構的高風險系統提供免費一次性人工智能保安掃描及整改後複檢。截至昨日已接獲超過500宗申請，並已陸續為獲批的申請機構安排AI保安掃描。 政府又宣布提前推出「優化數碼轉型支援先導計劃」 。數碼港即日起接受方案供應商提交方案，並會優先評估及審批適合中小企業的網絡安全方案。明年一月起，數碼港將優先邀請已完成保安掃描的中小企業提交資助申請，支援他們盡快採用現成的網絡安全方案，改善網絡防禦能力。…",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "severity": "Medium"
+  },
+  {
+    "id": "4126609b52f7",
+    "publishedAt": "2026-12-11T12:40:00.000Z",
+    "firstSeenAt": "2026-12-11T14:46:14.856Z",
+    "title": "加快推出數碼轉型支援先導計劃 支援加強網絡安全",
+    "link": "https://www.info.gov.hk/gia/general/202612/11/P2026121100719.htm",
+    "source": "政府新聞公報",
+    "summary": "為全面提升香港整體網絡安全防禦能力，政府較早前公布十八項強化措施，當中包括由數字政策辦公室（數字辦）統籌香港網絡安全事故協調中心於十二月一日推出「社區AI保安掃描計劃」。該計劃為合資格中小企業及非政府機構的高風險系統提供免費一次性人工智能（AI）保安掃描及整改後複檢。計劃反應踴躍，截至昨日（十二月十日）已接獲超過500宗申請，並已陸續為獲批的申請機構安排AI保安掃描。 鑑於業界對加強網絡防護有迫切需求，政府今日（十二月十一日）宣布提前推出「優化數碼轉型支援先導計劃」…",
+    "status": "Official",
+    "type": "Incident",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "severity": "Medium"
+  },
+  {
+    "id": "0baabe1110ad",
+    "publishedAt": "2026-12-11T12:08:24.000Z",
+    "firstSeenAt": "2026-12-11T14:46:14.856Z",
+    "title": "位元堂部分會員資料外洩 涉姓名、電話及地址",
+    "link": "https://hk.news.yahoo.com/%E4%BD%8D%E5%85%83%E5%A0%82%E9%83%A8%E5%88%86%E6%9C%83%E5%93%A1%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E6%B6%89%E5%A7%93%E5%90%8D-%E9%9B%BB%E8%A9%B1%E5%8F%8A%E5%9C%B0%E5%9D%80-120824032.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "位元堂部分會員資料外洩，正待核實資料外洩的具體範圍。 位元堂周三發現有會員的姓名、電話號碼、電郵及地址等個人資料遭外部人士未經授權存取，不涉及病人醫療紀錄、信用卡或付款資料，事件仍在調查中。 集團已進一步評估內部資訊安全，強化防火牆及實施額外網絡安全措施，並外聘網絡專家調查事件，已向警方及私隱專員公署通報。 #要聞",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "位元堂部分會員",
+    "sectorCategory": "Healthcare, Government & Public",
+    "industrySubCategory": "Health services, Government",
+    "breachType": "Data leak / exposure",
+    "compromisedData": "Names, Phone numbers, Email addresses, Addresses, Payment card data",
+    "severity": "High"
+  },
+  {
+    "id": "dc60ac054a0a",
+    "publishedAt": "2026-12-11T06:46:34.000Z",
+    "firstSeenAt": "2026-12-11T14:46:14.856Z",
+    "title": "Hong Kong Urgently Deploys 'AI Agents' to Combat AI-Powered Hacking",
+    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53Q3ZPTlktZ0MxNUZGTTVFcU50TVhod0xNQmVtbkdMMDNFcFlLREszd0lXdHZkMzQ1Z2l3R1FFYnlTMl96NlE5NlhidGdOQnR0eHlZLUpwUDZ3UTYwY0l0LVl3dHhKVndibXAxU2RR?oc=5",
+    "source": "news.sbs.co.kr",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "4f7a34fc1b16",
+    "publishedAt": "2026-12-11T04:10:39.000Z",
+    "firstSeenAt": "2026-12-11T14:46:14.856Z",
+    "title": "Hong Kong urged to speed up quantum-safe encryption after string of cyberattacks",
+    "link": "https://www.scmp.com/news/hong-kong/society/article/3377679/hong-kong-urged-speed-quantum-safe-encryption-after-string-cyberattacks",
+    "source": "SCMP (Hong Kong)",
+    "summary": "Hong Kong businesses and organisations should speed up the upgrade of their data encryption and transfer systems to post-quantum cryptography (PQC), a scholar has said, after a string of major cyberattacks across the city. Hui Kai-lung, associate provost and Elman Family Professor of Business at…",
+    "status": "Unverified",
+    "type": "Incident",
+    "severity": "Medium"
+  },
+  {
+    "id": "3bc5a6bbc93b",
+    "publishedAt": "2026-12-11T00:09:46.000Z",
+    "firstSeenAt": "2026-12-11T14:46:14.856Z",
+    "title": "美國網絡司令部兩個內網遭入侵 國防部隔離軟件開發系統",
+    "link": "https://hk.news.yahoo.com/%E7%BE%8E%E5%9C%8B%E7%B6%B2%E7%B5%A1%E5%8F%B8%E4%BB%A4%E9%83%A8%E5%85%A9%E5%80%8B%E5%85%A7%E7%B6%B2%E9%81%AD%E5%85%A5%E4%BE%B5-%E5%9C%8B%E9%98%B2%E9%83%A8%E9%9A%94%E9%9B%A2%E8%BB%9F%E4%BB%B6%E9%96%8B%E7%99%BC%E7%B3%BB%E7%B5%B1-000946660.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "美國網絡司令部兩個內部網絡近期遭「外國對手」入侵，消息於香港時間 12 月 11 日凌晨曝光。兩名熟悉事件的消息人士向傳媒披露上述消息。網絡司令部負責防衛美軍電腦網絡及執行網上作戰，與國家安全局共用馬裡蘭州米德堡的校園。 掃描時發現，損害未明 消息指，五角大樓在一次網絡防禦掃描中發現網絡司令部的入侵事件，暫時未清楚事件有否造成損害。同一批消息人士稱，黑客亦嘗試入侵五角大樓的軟件平台；有關系統用於開發及分發軍方軟件。消息所述的平台入侵仍屬嘗試，並未指出黑客已成功攻破平台。 國防部關閉軟件開發作業 消息指，國防部上週五下令即時關閉並隔離其軟件開發...",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "美國網絡司令部兩個內網",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "NewMobileLife",
+        "title": "美國網絡司令部兩個內網遭入侵 國防部隔離軟件開發系統",
+        "link": "https://www.newmobilelife.com/2026/12/11/us-cyber-command-breach/"
+      }
+    ]
+  },
+  {
+    "id": "d8370eca3b4e",
+    "publishedAt": "2026-12-10T23:35:00.000Z",
+    "firstSeenAt": "2026-12-11T14:46:14.856Z",
+    "title": "Hong Kong receives around 500 applications for free AI security scans amid wave of cyberattacks",
+    "link": "https://hongkongfp.com/2026/12/11/hong-kong-receives-around-500-applications-for-free-ai-security-scans-amid-wave-of-cyberattacks/",
+    "source": "Hong Kong Free Press",
+    "summary": "The Hong Kong government has received around 500 applications for free AI-powered security scans after the city suffered a wave of cyberattacks over the past month. Sun Dong, secretary for innovation, technology and industry, told the press on Thursday that Hong Kong had seen a “fierce” wave of…",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "severity": "Medium"
+  },
+  {
     "id": "5f6d7443bdd0",
     "publishedAt": "2026-12-10T11:20:00.000Z",
     "firstSeenAt": "2026-12-10T14:10:44.617Z",
     "title": "HKMA said measures will be taken after suspected bank cyberattacks",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVm1XdVluX252NTI3RFQ1YlpQLVVSZmM3VG5sd3lEcFlnZTZzSGkxcUYyZ1R6RjRLQU5rY2ZvRUgzY3JSWTZvTGV1RnVCNnltVURSazhrYWFqc0NJVURGS2JIbUk4YWpib29RalRkMmp3OVZXWVV2dEFUV3BEMTdFaGg3Uy13TXVkUGRVQnVBeUN3Tnc?oc=5",
     "source": "TVB",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "severity": "Medium"
+  },
+  {
+    "id": "4ca24d50bf28",
+    "publishedAt": "2026-12-10T10:10:13.000Z",
+    "firstSeenAt": "2026-12-11T14:46:14.856Z",
+    "title": "香港盈立證券資料外洩 或逾3.1萬人受影響｜資安新聞",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBReVpRNlBvVEs4ZzN2Q3VibmhPcVFwdU5fZWJoU09pamRXdXlucmtNejJQakY3Ynd4a1pabUpsYjR2Mm1OSTl3SjhjaTU3T2N5N0ZrejlTSWo2QlpxbnA5dWx4QnRjYkFFOVBkNTgzNEMtVzdo?oc=5",
+    "source": "Techritual",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "香港盈立證券",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Data leak / exposure",
+    "estimatedAffectedCount": 31000,
+    "severity": "High"
+  },
+  {
+    "id": "2d9238543977",
+    "publishedAt": "2026-12-10T09:55:41.000Z",
+    "firstSeenAt": "2026-12-11T14:46:14.856Z",
+    "title": "香港・台灣・全球資料外洩資安事故資料庫｜2026年香港51宗・約651.7萬人",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9KT0JyOF8tLWxlZHVGVWR2QjgzLXFmc0twTWpvWmFtLWRxTFBsMGpuRG9pNFhxYjRSZFdqY0JVWThXVE5CYS05M1BGaDg?oc=5",
+    "source": "Techritual",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "香港・台灣・全球",
+    "breachType": "Data leak / exposure",
+    "estimatedAffectedCount": 6517000,
+    "severity": "High"
+  },
+  {
+    "id": "ec0de06f0090",
+    "publishedAt": "2026-12-10T09:42:59.000Z",
+    "firstSeenAt": "2026-12-11T14:46:14.856Z",
+    "title": "Standard Chartered's and HSBC's recent incidents not cyberattacks or data breaches: HKMA chief executive",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOYk1WakphV0gtWGFMbVdKZFZaRWNZMkJRcFRGdXBTNVJNNUFHeGpBNkxENGxjdnJfZkd6WlR3MlFTcmFRai00LThZZFdpTVlaSi1VTm0zVkl1Z1hyZ2F2VkhvTV9MdTIwR24xZnhtUWUwOGtYT19CRTZHVzFLb2NnaVMyMWhSZnp2ZmhUS1FDei1YbjZuYkRSYWNLMmQtOENMT21ncU8zOUxjZXV1WVFweWpHa2FCbWxubENIOTlrZllVRjdFSVRrTzZ1TktBZ2wyZGUyQ3BjRzhzeWVEUGF4WDJ4ZHpQRWN6Q3VZ?oc=5",
+    "source": "The Standard (HK)",
     "status": "Unverified",
     "type": "Incident",
     "sectorCategory": "Finance & Insurance",
@@ -31,6 +207,11 @@
         "source": "香港電台新聞網",
         "title": "HKMA 'highly concerned' about AI-driven cyberattacks",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDl6MVZtY2piUnpoRmp4ZC1Ec3hhYU0wVnl4WUFucHN2bXN0WGpIV01NeXNocEgzcjNKYlMwWHR2M2twVW1zdDJUMFctbTFQMFhYVjFRbEs0WEpSV1h4MEtOWWJNZFNnVkVqVUNjcVNCazdMLXdXTkQweFQ4dzdCSFNxQmFrdFU?oc=5"
+      },
+      {
+        "source": "香港電台新聞網",
+        "title": "HKMA 'highly concerned' about AI-driven cyberattacks",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54SzBfZlc4YXprLTg1VXZvWG9hTEdDQ2F2aXk3Y1lZbU1JSndyWEN1VVZ5WmhzMGV4SUUtdmJWcEIyRnYzTnVneDI3QUgxM3J6RDF4bkx2ODRsMVdrallNQUtVZy1adHVscWRJNVBGYw?oc=5"
       }
     ]
   },
@@ -86,7 +267,14 @@
     "type": "Incident",
     "sectorCategory": "Finance & Insurance",
     "industrySubCategory": "Banking",
-    "severity": "Medium"
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "South China Morning Post",
+        "title": "Unauthorised UK ATM withdrawals from Hong Kong accounts not cyberattacks: HKMA",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPS0JydW45ZTIxNUVsTDFXSmh5VndsbzNqcG1YVzVPWHUtV0pSdHVrZGRPd25LZExFRUVETjdwWEtNSXByOWh2eTlKSGoxb3dFOE9mZG1qM3g4Q0ZHNDYzMFNTMXFmeWtWdEtTOVF2c2U4Wk91M2V3TzIyd2Y0NmxEOV9YaW1ZcmNkRGRzSVhuU0dxS2tyQklBbWV2TWpDbmN1dWNXcXhIMlQ5YjJqS3kzalcyb3dna3FsbTNJbkVUWkl1U1IxR1JqbVQxY0d0eUw1c2Q4d0hB0gHWAUFVX3lxTE56bmVzeFdZdVM2MU5tQmpNekJtZDFZWERDaDRhQWpLazZfcXdqYkxtYmZPVUxKamlqNktjelhLWEZReUFNYmVJRlN5bzZwUkJobUZZcnRFRXFKendpWk9Cc3N5NmkyUGwyTk9oRmlSd3M1WjBxYVdYMFZiSGh6bWEyeXo5V2RSUnpFQzQtMTJ1MmdwSmNtNHN5RGZkTG1RVXlyZzYxMUFnLW1DRmtxSUM2M2RIeVc4Mm1QX3d6dU4xdmVrMVdSWlpMeS0tV29TSzVHZWZZMUE?oc=5"
+      }
+    ]
   },
   {
     "id": "8510fda90b9a",
@@ -103,6 +291,31 @@
     "breachType": "Data leak / exposure",
     "estimatedAffectedCount": 125000,
     "severity": "High"
+  },
+  {
+    "id": "a4bf4ff2b80f",
+    "publishedAt": "2026-12-10T00:06:06.000Z",
+    "firstSeenAt": "2026-12-11T14:46:14.856Z",
+    "title": "2026 香港資料外洩時間線：45 宗事件、逾 474 萬人次受影響",
+    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE84WGptSlNRWlFfNHRCUnMyTTFRTlNNNTdUUF81S1g1Q0szcGwzMGtHbl9PX1V6MVFIREczVHdoc1draGlFMGEtaUVmWHJTNW8?oc=5",
+    "source": "unwire",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Data leak / exposure",
+    "estimatedAffectedCount": 4740000,
+    "severity": "High"
+  },
+  {
+    "id": "82dfcb8021a3",
+    "publishedAt": "2026-12-09T23:52:00.000Z",
+    "firstSeenAt": "2026-12-11T14:46:14.856Z",
+    "title": "香港推進數碼轉型支援計劃以加強防禦 AI 網絡攻擊｜資安新聞",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1BSnNxeXVWWngxenM2UzVOTFVCV2tYZXNxTDN4WDBrWWNVcjRXTnA5NHdXLVlXQ2NEOU5NV2l1RXoybGdma0d1eDNQamxwckl2Zlp3bUlDdi0wNkM5UEVZMkU0N0M?oc=5",
+    "source": "Techritual",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
   },
   {
     "id": "ed28218f7d25",
@@ -349,7 +562,14 @@
     "sectorCategory": "Finance & Insurance",
     "industrySubCategory": "Banking",
     "breachType": "Phishing / Scam",
-    "severity": "Low"
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "政府新聞公報",
+        "title": "香港銀行同業結算有限公司提醒公眾慎防偽冒網站",
+        "link": "https://www.info.gov.hk/gia/general/202612/11/P2026121100502.htm"
+      }
+    ]
   },
   {
     "id": "e8a9a1509838",
@@ -375,6 +595,11 @@
         "source": "HK Government Press Releases",
         "title": "Scam alert related to banks",
         "link": "https://www.info.gov.hk/gia/general/202612/10/P2026121000471.htm"
+      },
+      {
+        "source": "HK Government Press Releases",
+        "title": "Scam alert related to banks",
+        "link": "https://www.info.gov.hk/gia/general/202612/11/P2026121100520.htm"
       }
     ]
   },
@@ -513,6 +738,11 @@
         "source": "Caixin Global",
         "title": "Standard Chartered Hit by Cyberattack Across Five Markets",
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcGpxUGxwUmxpT0M0T1ctMzFTM2pZNThadUp1WTBBS091aFlhZlhuNllsYW1NLUpCV0tFLUFGM1Z0Szg1OGNiSVFfX3hmR25KR3czb2NaTHI5bGxuOXI0MWdzdHkwa0VVanRWUkN5QlB0dGFTSUE2T2JMQWNLTWZPTWJTUVlaVVEyWFVucEFXM2dNcldjWE9QZkRXanVNUXZvVkZQMmhsNkNIZEtfV0J6bjNB?oc=5"
+      },
+      {
+        "source": "Now 新聞",
+        "title": "【網銀「死機」】渣打指已恢復正常 彭博爆遭黑客攻擊",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1a3R2YmlwaWVvRWJIVzNQRmhCZTlsbEhhRnU5VVhPcGxIZFEtTlhLNlVzRDc5aEtCbzlYY3k5bFRjTy1iU3dOSHZqRTZMRUF5aTVNX0ZSVGtjRzktZ1d1dWNfVW1VWUk?oc=5"
       }
     ]
   },
@@ -762,6 +992,11 @@
         "source": "shattered.io",
         "title": "Hong Kong Baptist Hospital Data Breach: 5 New Safeguards",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOU3g5cnkyaUlabFNyME9KNTFaVFRvZTBiaVNsVEk0Z2lTQmFGY0x6VmZaZWZaWG1lQXAzQzh0cFdEVk1sQVBERlgyLUwtWWhUZnJEQWh4bWNXNWVsUlppckRmUVp3bWlxTUQ0WEF3cnIxamtEc3g0VG5fRTYtXy1WZ3ZFcklrM0JrcXFRdGtNSFU1dzl3ai15bU50ZWI5bkN2aFRySA?oc=5"
+      },
+      {
+        "source": "Healthcare Asia Magazine",
+        "title": "Hong Kong health department probes hospital data breach",
+        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZGtfdDV5aWY5YTNGbUVucEh4eEpkQlNscy13S051TUpPRDZXSjdyaGRfREpObGV4VTJqbDF5R281eWtHcnV2ZWp6cWtkeUFZMWowYUF0U09KZ1VDWGpfSDFIR2tHdlN5M1ltQnJxdjUzd3NsWWM1V3pMTjByYnJlaFpaeGJ6NUFhVEphSDhPUTRLMVE2dkZjNDM0SlVBcUJ5bWNYSEI0aTVndw?oc=5"
       }
     ]
   },
@@ -848,6 +1083,11 @@
         "source": "singtao.ca",
         "title": "個人資料外洩︱私隱專員：新加坡遭網絡攻擊個案升三倍 黑客藉AI全天候掃漏洞",
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNWxOLVppZUVLbGRYRU93QWVFRk82SWNjTEVLejJhMnBEOGJrdkVHLUd5QmdrOGVwZTZuRDNoWURWTUE4N0FjYWNCOU5ydUphY0dlbWliS3FnOUxpZ2U3Z2x1M1M0NzBWR1p0VjZQZVdFY1M2cFM5ejg3T2o1cGhXajcyWl8ySzFjaUHSAYoBQVVfeXFMTTVsTi1aaWVFS2xkWEVPd0FlRUZPNkljY0xFS3oyYTJwRDhia3ZFRy1HeUJnazhlcGU2bkQzaFlEVk1BODdBY2FjQjlOcnVKYWNHZW1pYktxZzlMaWdlN2dsdTNTNDcwVkdadFY2UGVXRWNTNnBTOXo4N09qNXBoV2o3MlpfMksxY2lB?oc=5"
+      },
+      {
+        "source": "singtao.ca",
+        "title": "個人資料外洩︱私隱專員：新加坡遭網絡攻擊個案升三倍 黑客藉AI全天候掃漏洞",
+        "link": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxNTkVIQ1RpQXlrbzk2dVloX2dzXzJZYW92aXFfbVFHYXhnenZYWFo4SU14cUo5Y3FjVnF2V0xCOVN5OFkxc05xNFpLZDZ0VFdsOXFUMzA2QXVaSmZLeWxBWXhKdTBSb0w0UjlvQ2ZRQllvUXljUHQ2elhCczRaSWdTUm5neXU2NnIwLWhlNlRNR1pQRnRNUHpPVXF1dW5TSXBXVm9qd2dFcXZ1WEYyUFlXTlBGWS1YSEJNbW1zOUpsNjA2U1BpeGYwYjNVaTh4VHk2aVhFblVEUWVuOWd3U0k2dU0wRFVNNEJUcktFSlFYWV9qZExtamxSXzJJck1LcUZxUXluZ2FUMU9Uc250SUNkNkRHcm9JaHhBU0h0UDVEVXg0YlZCRHVNbE5FM1FKX2NVaTg3YnpENW9XQkVsSjZ6RWtyUkplY1JzTmRJZVJTY0ZvWUJrc0FDa0pNT1dHd3YySlpoZFpVcnFxUGQ3N2t4b1hpMUNtT01VNFE1VTYzY0JPY0xUcGY5R1EzT0stYVBRWmx1bjRiUmNZUWI1X3p2akNSQk9ETXR1Yl9GdFRJc0I0MGF1SE43XzN2cEhoVGFwa2VIZUxTc01YZnRMY3VVQXY4aGR0bHRFbVJlbWJiRUdKSy11YmZCUmdPRkxWSlowOFNzR3NKUGx5dmJwdnMw0gGKAUFVX3lxTE01bE4tWmllRUtsZFhFT3dBZUVGTzZJY2NMRUt6MmEycEQ4Ymt2RUctR3lCZ2s4ZXBlNm5EM2hZRFZNQTg3QWNhY0I5TnJ1SmFjR2VtaWJLcWc5TGlnZTdnbHUzUzQ3MFZHWnRWNlBlV0VjUzZwUzl6ODdPajVwaFdqNzJaXzJLMWNpQQ?oc=5"
       }
     ]
   },
