@@ -1,5 +1,328 @@
 [
   {
+    "id": "3ebd04fe9b12",
+    "publishedAt": "2026-12-12T11:54:10.000Z",
+    "firstSeenAt": "2026-12-12T14:34:36.857Z",
+    "title": "許正宇稱政府高度重視網絡安全 監管部門已提醒做好恆常系統維護",
+    "link": "https://news.rthk.hk/rthk/ch/component/k2/1881297-20261212.htm",
+    "source": "香港電台",
+    "summary": "財經事務及庫務局局長許正宇表示，政府高度重視網絡安全問題，有金融機構及企業發生資料外洩事件後，監管部門已即時要求跟進，提醒做好恆常系統維護工作。 另外，許正宇表示，香港黃金中央清算及結算系統的試營運暢順，有信心系統於明年第一季正式啓用，並實現由純粹黃金「貨物結算」拓展至「貨銀對付」。 編輯：譚佩貞",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
+    "id": "5bf261429a51",
+    "publishedAt": "2026-12-12T11:52:11.000Z",
+    "firstSeenAt": "2026-12-12T14:34:36.857Z",
+    "title": "菲臘牙科網上預約系統資料外洩 或影響約3.2萬人",
+    "link": "https://news.rthk.hk/rthk/ch/component/k2/1881296-20261212.htm",
+    "source": "香港電台",
+    "summary": "個人資料私隱專員公署表示，本月8日接獲菲臘牙科醫院的資料外洩事故通報。初步資料顯示，其「網上預約系統」遭未經授權存取，可能影響約32000多名人士的個人資料，當中包括2萬多病人的姓名、出生日期、身份證明文件號碼的首五個字符、電話號碼、電郵地址，以及超過1萬名緊急聯絡人的姓名和電話號碼。 公署表示，相關機構已通知受影響人士並採取補救措施，包括暫停病人網上預約系統，以防止進一步的未經授權存取，並聯同系統供應商調查事故成因、影響範圍及涉及的個人資料，同時將加強系統監察及保安措施。 公署已根據既定機制就事故展開循規審查。 編輯：汪溟曦",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Healthcare",
+    "industrySubCategory": "Hospital / clinic",
+    "breachType": "Data leak / exposure",
+    "compromisedData": "HKID numbers, Names, Phone numbers, Email addresses, Addresses, Dates of birth",
+    "estimatedAffectedCount": 32000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "Unwire.hk",
+        "title": "菲臘牙科醫院預約系統資料外洩 初步涉約 3.2 萬人",
+        "link": "https://unwire.hk/2026/12/12/prince-philip-dental-hospital-booking-data-breach/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=prince-philip-dental-hospital-booking-data-breach"
+      }
+    ]
+  },
+  {
+    "id": "5e9bc3bf0be2",
+    "publishedAt": "2026-12-12T11:15:41.000Z",
+    "firstSeenAt": "2026-12-12T14:34:36.857Z",
+    "title": "Pricerite and AXA hit in latest data-breach attacks",
+    "link": "https://news.rthk.hk/rthk/en/component/k2/1881283-20261212.htm",
+    "source": "RTHK",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Pricerite and AXA hit in",
+    "severity": "Medium"
+  },
+  {
+    "id": "06b3632790ed",
+    "publishedAt": "2026-12-12T10:44:46.000Z",
+    "firstSeenAt": "2026-12-12T14:34:36.857Z",
+    "title": "港大菲臘牙科醫院系統爆資料外洩 涉2萬名預約病人身份證號碼等",
+    "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPVTN0a1cwQUdNVXMyZGR5Q3ZIRVlKV3VsQ3o0aDNUelNJYS03M2R2QUJiUThwcU0yTEtqaDIwR05QTmE1bjNwNDFTR3IxSHI0SnB3czhXbHM2aW5yME1kb1BQX05UWkFNQ3hPX1JjcTZhZVp5WkZLcUo4MFFhcmoyNnR5M2pycGI3ZjZ5TlR5Q2JiWGVDYnJ1dDA3bEZCNGo4U0NKTG5jNXZYVHJ1MmdGSGllUHJLT09OUUlMaTRzck5ySGJDSXgwck5FX3VFUzl5R05wLVFXTkxVaFlLZzVOUDBhalN2OWJTalNrcjhwelotcnRhdGhneHlpX3J2VlZBTVlWNTI3YkJrLUJuck55UkIyZHhrXzhqODN0Zy1MMFAwZzY0WVJsYVhmOHRMSXcxaWt6Q3FaODBHcmRPVmIyLWpBNFRuWmFOS3BsUkhrU1FPaXlUblZBVkFLWnhwamVLQWJ4YXpudFdNWjMwNGxVMnFmMlZQRmlwVXRDOTZ6c0s5NVZtaUY1a01JTGVEOXJQbTFvUzRoYXRDU0pUaVhRRHNUZW9jODVWVGNCV2hrdDF1bnpmNjExNFR6NXZtSEY1akEtbzFZcWg?oc=5",
+    "source": "香港01",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "港大菲臘牙科醫院系統爆",
+    "sectorCategory": "Healthcare, Education",
+    "industrySubCategory": "Hospital / clinic, Higher education",
+    "breachType": "Data leak / exposure",
+    "compromisedData": "HKID numbers",
+    "estimatedAffectedCount": 20000,
+    "severity": "High"
+  },
+  {
+    "id": "22214e2369ed",
+    "publishedAt": "2026-12-12T09:08:26.000Z",
+    "firstSeenAt": "2026-12-12T14:34:36.857Z",
+    "title": "實惠資料外洩 私隱署稱或涉近134萬會員資料",
+    "link": "https://hk.news.yahoo.com/%E5%AF%A6%E6%83%A0%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E7%A7%81%E9%9A%B1%E7%BD%B2%E7%A8%B1%E6%88%96%E6%B6%89%E8%BF%91134%E8%90%AC%E6%9C%83%E5%93%A1%E8%B3%87%E6%96%99-090826935.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "實惠發生資料外洩事故，私隱專員公署稱或涉近134萬會員資料。 私隱專員公署上月9日接獲實惠通報資料外洩，受影響的會員資料可能包括姓名、電話號碼、地址及購物金額等。另於上月18日接獲實惠通報疑遭黑客入侵，更改會員帳戶資料，公署正調查兩宗事故。 而AXA安盛發聲明稱發現有非客戶直接使用系統，部分客戶及相關理財顧問的部分個人資料被查閱，現已暫停受影響功能的運作，並通報監管機構。 #要聞",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "實惠",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "compromisedData": "Names, Phone numbers, Addresses",
+    "estimatedAffectedCount": 1340000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "巴士的報",
+        "title": "實惠疑遭黑客入侵 私隱公署：近134 萬會員資料或受影響",
+        "link": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQTm1ta0QyVjFvdUo2WGdtZ2JOUWlIRk1WNGZzaTdXODVkNmNneU9tc0xQRFliTU1XNC1KbXBIMEtRUjZFcS1heEp3UmxEMU43ZHFmckJXa1EwWVBrMlVwMUpMRmI5TktzdUQ0TFBHX1lhZ3FDOVRTdTJDTktWM3d1eXhmakZ0bW9JQXR4b2wxRjlXOUFCWTF3N2h0VHJET19iXzdhU0QtSXV2UU5mSWxhdjBKU1o3Vm5Fd2d0V2dOdzFOUFZiM3h6WEFHTUVKZC1oRFMtTGw2VEtJSmpGSi0tR21vcEVQTE5heTg4ak9ZblBhX3dTZjh1YmRsdFBYdFo2Z1V6OVEyRjRQblZVVFVUNmdSeHZOOUJyV0ozRDVLOFY3cGV3cHFOVVg4S2FvcklSZWxlNURlSUpmcTc2MTc3bDRpd21NOFU4RDhNYzZZU0VnTG1sZWpoVFNpZ3pBWFRtam51UGItSQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "bca841ccb1ec",
+    "publishedAt": "2026-12-12T08:59:56.000Z",
+    "firstSeenAt": "2026-12-12T14:34:36.857Z",
+    "title": "Hong Kong retailer Pricerite hit by data breach affecting 1.3 million members",
+    "link": "https://www.scmp.com/news/hong-kong/society/article/3377831/hong-kong-retailer-pricerite-hit-data-breach-affecting-13-million-members",
+    "source": "SCMP (Hong Kong)",
+    "summary": "Hong Kong household goods and furniture retailer Pricerite has been hacked, potentially exposing the data of more than 1.3 million members amid a recent wave of cybersecurity breaches across the city. The privacy watchdog said on Saturday that it had received a data breach report from Pricerite on…",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Retail & Consumer",
+    "industrySubCategory": "Retail / e-commerce",
+    "breachType": "Hacking / unauthorised access",
+    "estimatedAffectedCount": 1300000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "South China Morning Post",
+        "title": "Hong Kong retailer Pricerite hit by data breach affecting 1.3 million members",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMnZueUlGTzRDbGpjdlV3dE9PamlkOUJfSGdRd054eXhXWWQtcWpqTkVpcVNidzBFY3FocnJlcmdkc08tZEdTekJUWjFLVFE3T2VqZTZoa3djZ1pxbTB1eU45WDhfRzEtZmlTWTlMRmZiN3lId2Q5VHRsWk9DZGtFbC1SNTl4ZUlUbHhUcUhxZ18yb3J2dVlITVlBeXYwU0pzOWJfbVZUbF80MGFXSVZlZE81b0gtTjNSWTJ3ODRvZ0hOVzZud1BTVkdkNE1YZ9IBzgFBVV95cUxPVEpZY3BFV3FhUDVONDhyclNma0ZIcmhsSmVKYU9saFI5UEJndk41VUhJckJ1c2dMeEhidndzUWVMdmVkenQzbldmMVNXQS1CdGYyRDhUUmVyTXhGdC1ETTkwckN3MXZZQkd5SWdEMHBqcDZZaFdXVFBDSktESFA0VmttYWpXNHFHUmZ5OTl1dkpZOGZZeVV1MlVFWHQ2SUNNZFpWX0xPUlQtY1c4M00wbjJza2Ffa01yT25MYjUwZERJSGlSLUxwYVJqYXFSQQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "f3e3eae81eee",
+    "publishedAt": "2026-12-12T08:59:00.000Z",
+    "firstSeenAt": "2026-12-12T14:34:36.857Z",
+    "title": "私隱公署接獲實惠通報疑遭黑客入侵 初步涉約134萬會員資料",
+    "link": "https://news.rthk.hk/rthk/ch/component/k2/1881284-20261212.htm",
+    "source": "香港電台",
+    "summary": "個人資料私隱專員公署表示，上月18日接獲實惠集團有限公司通報，表示於11月9日發現懷疑遭黑客入侵，會員帳戶資料在未授權下被更改。初步資料顯示，事故可能影響接近134萬名會員的個人資料，會員姓名、電郵地址及會員編號可能受影響，有18名會員的電話號碼及地址亦可能受影響。機構已通知所有受影響人士並採取補救措施，停止所有API服務並關閉相關平台。…",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "實惠通報",
+    "breachType": "Hacking / unauthorised access",
+    "compromisedData": "Names, Phone numbers, Email addresses, Addresses",
+    "estimatedAffectedCount": 1340000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "香港電台新聞網",
+        "title": "私隱公署接獲實惠通報疑遭黑客入侵 初步涉約134萬會員資料",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE04aGVnZGdTZHN6T09oMTFKWWdGOXVZMF9ySWo4aG1kZ1g5Q0NCMXhsSTBybUhndEh6ZDl1eDhObkZsb2JkaElKa1RLNlhwV0lHVkQzdlViYkt0dGY4ak1nSEFQZWhtaU9LSjB1bnFXWQ?oc=5"
+      },
+      {
+        "source": "橙新聞",
+        "title": "私隱公署接獲實惠通報疑遭黑客入侵 初步涉逾134萬會員資料",
+        "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNUVlxRGlBYldLdGhHczdGdUxOank3akRRNDFxMzY5LUx1TlY5UmU1TkxpVnVFNzhhWllRaUtBTjVsM0dPelhtREFDVTFFNVQ0a0dOZlN1WC1meVJFZnZGblV6ZVZkUGZiSHltR0Rjdi1YN1B4ZnJIUS1zcU1hdUtJY2daZkFPbllzMGN1SnU3c0t2alFpM25nUnY4RUc3aDI2aEdsTXl6TFhzcXZERGhFNWhHNmhOYVdsZ3p6bnVNYzFMc3hBTXFyZEktSUFsWGxZWkhOaDZ5YTFUNjEzRWZmQk5YTWtaUmtOMkNGRlJyZ093MUJna2FPS0V5SkdqTjJJNnNBRWJRU0V4T2hxUHNJYUhKb29JQ0ZlMzFEWmY4emJUSENvQ1M5R3haZk5wQWxtVXdsQy1sZnZDZFdqb29WaEktN2VIa1FCNl9lazVRYVB0TUpxR3NjTUdzUWlWSUlqTHI1LXlPSnh4Rk5FYjRpSnVUMElCLVBNR29RZ2JmMnhENW1ZQ2lhdGZSUmVmVHc?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "b0ed82471001",
+    "publishedAt": "2026-12-12T08:13:23.000Z",
+    "firstSeenAt": "2026-12-12T14:34:36.857Z",
+    "title": "實惠第三方系統遭黑客入侵 約130萬會員資料可能外洩",
+    "link": "https://hk.news.yahoo.com/%E5%AF%A6%E6%83%A0%E7%AC%AC%E4%B8%89%E6%96%B9%E7%B3%BB%E7%B5%B1%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E7%B4%84130%E8%90%AC%E6%9C%83%E5%93%A1%E8%B3%87%E6%96%99%E5%8F%AF%E8%83%BD%E5%A4%96%E6%B4%A9-090350986.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "連鎖家品店「實惠集團有限公司」公布，於11月發現第三方供應商提供的平台疑遭黑客入侵，導致系統遭未經授權人士存取部分資料，包括會員姓名、編號、電郵地址資料，但不涉任何銀行帳戶或信用卡資料。實惠表示已即時通報當局和報警跟進，並通知可能受影響帳戶重設密碼等。私隱專員公署：受影響人數仍有待確定私隱專員公署回覆傳媒表示，於2026年11月9日接獲「Pricerite Home Limited」的資料外洩事故通報。署方指受影響人數仍有待確定，但初步資料顯示，受影響的個人資料可能包括姓名、電話號碼、地址、購物日期、購買貨品詳情及購物金額。有關事故起因...",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "實惠第三方",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "compromisedData": "Names, Phone numbers, Email addresses, Addresses",
+    "estimatedAffectedCount": 1340000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "Yahoo 新聞 (香港)",
+        "title": "實惠第三方平台疑遭黑客入侵 私隱公署指約 133.9 萬名會員資料或受影響",
+        "link": "https://hk.news.yahoo.com/%E5%AF%A6%E6%83%A0%E7%AC%AC%E4%B8%89%E6%96%B9%E5%B9%B3%E5%8F%B0%E7%96%91%E9%81%AD%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5-%E7%A7%81%E9%9A%B1%E5%85%AC%E7%BD%B2%E6%8C%87%E7%B4%84-133-9-%E8%90%AC%E5%90%8D%E6%9C%83%E5%93%A1%E8%B3%87%E6%96%99%E6%88%96%E5%8F%97%E5%BD%B1%E9%9F%BF-131533177.html"
+      },
+      {
+        "source": "NewMobileLife",
+        "title": "實惠第三方平台疑遭黑客入侵 私隱公署指約 133.9 萬名會員資料或受影響",
+        "link": "https://www.newmobilelife.com/2026/12/12/pricerite-member-data-breach/"
+      },
+      {
+        "source": "明報新聞網",
+        "title": "實惠第三方平台疑遭黑客入侵 私隱公署：可能影響約134萬名會員資料 (16:13) - 20261212 - 港聞",
+        "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxQeFBFY2dNMkIzb3MtLWRYc0hHSEZzVWJYZ0FuMDVFTkpxR1pwVVRGZk1rbWNBbzJxa2xvNUhzMk9ySWJSTXBBMkNVclVGY1gyZ3AzSVp1NEtEcnFWMXVhb0NCbzBDdHJqbXlkeEZMSlVRWkZ2dlA5RGR2alloWWxMLVdLNDNGQWRQSGl2aU05Y3B3S2dGUEk4VExaUmdoVGxsUGhZN1FkVkE1MnpidXdxR3BvYTRKVVBOVmlFdFl6WW5TVU5BWGVLZm9qbHdHMlhYeGktNnBXcXNHNUt4SXZOcU0zT2dyRnlrS3BidXllcFpUelU5LXFic1IyQ2liZE1SbU5tSEJUb19zVlR4UzZqX2JfeWZlZ285cjNCUDN0UDBwZ2JoTG9XTVJGcGhWeEYxX2liOUZ3eXZCYkhZdWRvdVkxUUg0QmJoWUU2MjRHR016TTVwVkhwT0xvVGFFZFl5Ni1kM1VIWUFYZ1ViREphUnY0S2tsMjV5dzFNNjEzblZxTkFxT0s4TndTMTRMT2ppMVJHN1Z1akhPdFRfQTdiSnpOV0tqLXhZOWdrX04zeHU0bVZjbzhhS1Y2SEJDbGh5UktGN2hNSTJLYVRWUndnalNGR0wzcHMwOEUxTzFCc2p5ZlVaNWc?oc=5"
+      },
+      {
+        "source": "星島頭條",
+        "title": "實惠第三方系統疑遭黑客入侵 私隱公署：約130萬會員資料可能外洩",
+        "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOOHR4dmtpaXdNYklRdHIxOWVUenpkV0JjT1cwTk5HSDdYdFI1ZEFaR1dDdWlEc0VwNDhlbXZucnN0SEhMOGxlNWZRdU9JczdDRXVaUTdsZjhORTlEWm5xQ2VhalNFY2g5YUhQQW96b2kxal84YkN1V2wydkc3MlVQeS1kd3RMekZvTlk5azBFbERVVkhXd0ppRXdRbDduOHhnTDU5RUhDNC1Gc0dfd3lDN0drbXRNZTZ6WHRpYmJXMXJjT0hqOUFCVzlFNkRhczFnYzRNQVlNLXp5b1I5ZTBheUhlYVNnU1p0eUdnemtZWWVfSloyUWFQUWxfeTFOMUNNeUxIb2J0aDhsWl8wdU1NaDdCdDhZbm9jRW81Ymd3QXNnQkdsZHRHemJ3LXlDNVA4cjJXVkt1S1NFUkxoMTQtX0pqdDFyTUd0VjhWSnNtMWZPZnRUS2pDc1Zqd1MwdnlBWjktaDhGWExxTFFUenhUbnlvLV96QzBXOWFYZlE3d1lKOHI4VThweW1yMm1lSmRPX2xIMUU5anhMcXllcmRJ?oc=5"
+      },
+      {
+        "source": "singtao.ca",
+        "title": "實惠第三方系統疑遭黑客入侵 私隱公署：約130萬會員資料可能外洩",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbktPZkI3bDdPYkJLOXIwT0hMRjVodEVLbnd1b0drX2hUSGZHNVNzYTRVTXptUkdEaDMxQUdRbjBBOHdqcTczNmtIbTItUF81TWhhZnppa1pwWGtFbU9tNDJuZ05hZ0VqNWVneTVNem9KeExlcUFBV0toWV96b2hSTmZWTzU2UjlfNVHSAYoBQVVfeXFMUG5LT2ZCN2w3T2JCSzlyME9ITEY1aHRFS253dW9Ha19oVEhmRzVTc2E0VU16bVJHRGgzMUFHUW4wQTh3anE3MzZrSG0yLVBfNU1oYWZ6aWtacFhrRW1PbTQybmdOYWdFajVlZ3k1TXpvSnhMZXFBQVdLaFlfem9oUk5mVk81NlI5XzVR?oc=5"
+      },
+      {
+        "source": "Yahoo",
+        "title": "實惠第三方平台疑遭黑客入侵 私隱公署指約 133.9 萬名會員資料或受影響",
+        "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxORUJHU0RDc3J5Mjl6TDl5VWNxMW5oSUZkV0Y5b0tYeHBmSUw3ZERWZDhkamZDQkEwZmFvbDZ4NHFwYlA0bmtnal8taVlPNV95cG9KUlVFUjdoTkpod2ZkV21maFFQMTJoSmVpVFItZHZ2OUVFNFAtdzZHWmk2OFplVnUwSmxwd21nUmNjbzRrdFRvRnZZUEZHbDJlc2VLekNfcmRIXzZXX2tjRUtPZmR3azBncV9GdmpTOFh5UjV0QWtJcHBsdGRWMEdUS05CT2JETmV6V0NxV0o4NnB6Q0g5d2NfYy05RHRGVTBER0FqamZ3dW4wUXlETElXWEw5dUVieE9pYU8ybjZmZnUxVlEtX090SW1qWnBOSERwbXVxRWRjanppU2lhcUN4TERKSkhaSENHMGFJd0p1OXhkMlVaN1l1NWZIM3pId3U5dVN6LVREVnQyZGJIQnVreUg0cUROOTZsUTg1cmdzUm13WVVjeWl3dWd1YVBkTXBaTFEtWFlmYTdTZDllOVZ2clp6OFg2V3RXSWozUTZYN3B5cHNEakxsRjlJQlJzTmFTdTRaem53algtMTFuMlhB?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "ab2ebf60e191",
+    "publishedAt": "2026-12-12T06:32:54.000Z",
+    "firstSeenAt": "2026-12-12T14:34:36.857Z",
+    "title": "香港資料外洩累計逾 500 萬人次 除了叫市民小心，還可以做甚麼",
+    "link": "https://unwire.hk/2026/12/12/hong-kong-data-breach-2026-prevention-commentary/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hong-kong-data-breach-2026-prevention-commentary",
+    "source": "Unwire.hk",
+    "summary": "當初我們決定在 unwire 製作一個香港資料外洩事件時間線，方便讀者查閱近期有哪些機構出事，自己有沒有受到影 […]",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Data leak / exposure",
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "unwire",
+        "title": "香港資料外洩累計逾 500 萬人次 除了叫市民小心，還可以做甚麼",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLXBXTGh5Yi10M09lZkRNcXNraEE1eEdkQmdsakI1aWRKX1JwVWtvZGNIeUdvZmFWdnM1UWtLSnFsb1E4WXF4Nkl6WFpkTlZYYlBQaXFPcGFZZVhmeV9DZnlHVFlRSVEyQnVlVmJmanVNMk9pRDM4cnB3Z3kxQW03VlAwTmc0eDB4Z1otbHBOOXo2SjFp?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "4a5635a44250",
+    "publishedAt": "2026-12-12T02:22:41.000Z",
+    "firstSeenAt": "2026-12-12T14:34:36.857Z",
+    "title": "香港電腦學會回應近期網絡安全事故 倡積極應對AI時代網絡安全「新常態」",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qWUNPRHRQWE1YSWxlVUh2cFVSMzM0bnpWSjBDSzRiQXh6WElkb0tTay0tQ1ppb0tpTFRwWklLWnZXcnltRGlCclZEdFJkQ1dkRHc?oc=5",
+    "source": "Capital 資本平台",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Professional bodies & NGOs",
+    "industrySubCategory": "Professional body",
+    "severity": "Medium"
+  },
+  {
+    "id": "c6c7aeae8d06",
+    "publishedAt": "2026-12-12T00:21:40.000Z",
+    "firstSeenAt": "2026-12-12T14:34:36.857Z",
+    "title": "香港資料外洩人次累計超過 500 萬 企業應加強個人資料保護措施｜資安新聞",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1iN1REcGpCWm40NXZ4V2YwdTB3OGhMdFFMelM5clVBV1JGYkNCRkV2RlRTM0w1TU5uaDAzQWhxMERrc3VyNzBGRkRjZVhIZDBsNHNnVXZjSzVQZklJMUx4LV9FbGtQWnhwZ3E5NmtGN2pGYkRS?oc=5",
+    "source": "Techritual",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
+    "id": "0d5e63f9166e",
+    "publishedAt": "2026-12-11T16:26:40.000Z",
+    "firstSeenAt": "2026-12-12T14:34:36.857Z",
+    "title": "Data of 427,000 people could be exposed in Wai Yuen Tong Medicine cyberattack",
+    "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377803/data-427000-people-could-be-exposed-wai-yuen-tong-medicine-cyberattack",
+    "source": "SCMP (Hong Kong)",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "estimatedAffectedCount": 427000,
+    "severity": "High"
+  },
+  {
+    "id": "e824ccf9be3a",
+    "publishedAt": "2026-12-11T15:23:14.000Z",
+    "firstSeenAt": "2026-12-12T14:34:36.857Z",
+    "title": "位元堂會員資料外洩事故 私隱公署指或影響逾42 萬人",
+    "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOaV9LU3lUQ1NCQkt1cnhhaVBMZExTQlRydFlWU2NLSVM2eTlSWjNsY3Fac3V6NGk5azdWUVVMcldaUHpkWkRNT3g5d1pUM1NfdHpkNGhLa25Hb2JjWDVxTFZTWklJVXFpVnhmMWE5VUZXd3V5RDYtS0pqX0VtNC1Kc3Z0T3BGWl9jV3ZzdFhhc2kyTkVibDBET05PdnVYQzYzY0RwNWFPRHJkd29Ea3FZREF1SHV6VGtGc1gxNlJfOGhNd19HakRuWDg0Q0l5Ykc0WWpodTg5QzFkbTU1UW9kNXVTQ0VNVVF6YjZpOTN5d0hBdmFrVTVEN1E4VnU0cVoxV18xV2RKWGZ4V3ZYMU5FbXFDUU1xbXY4U2dveFRpMF9QVUJuTVlXREFWMjhuVnhZbURjNElXMXZSY0ZWUHVESDgwWnRqMzRKbUF3X1FDRWVKd3JiVWxwMU5tT05pUVpKQnBtX1hR?oc=5",
+    "source": "巴士的報",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "位元堂會員",
+    "breachType": "Data leak / exposure",
+    "estimatedAffectedCount": 420000,
+    "severity": "High"
+  },
+  {
+    "id": "7f3a2d134d79",
+    "publishedAt": "2026-12-11T15:11:37.000Z",
+    "firstSeenAt": "2026-12-12T14:34:36.857Z",
+    "title": "Bitontang data breach may affect over 427,000 members, Hong Kong privacy watchdog says",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQemJ6NlpOTWJjUmE0VHoyci1EOHZkZzA2aGFFTEJuQkdFek5vVXlKOENJNl9FaEhIcXVOVlFnVXhNU0NCdTlzdWZ2RGFIU3hBY1dvVmxVY0NSWmhXYVl4dFNlR2tWa1laWEF1cU8wX2RwNmVIUVhXM28yRGVqTVVMNV9ObGlQOGVLNl9EWGNMRWsxVVNvbmEzeXZzc1NQWXZM?oc=5",
+    "source": "China Labour Bulletin",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Bitontang",
+    "estimatedAffectedCount": 427000,
+    "severity": "High"
+  },
+  {
+    "id": "e279d5959e30",
+    "publishedAt": "2026-12-11T15:11:00.000Z",
+    "firstSeenAt": "2026-12-12T14:34:36.857Z",
+    "title": "私隱專員公署：位元堂資料外洩涉42.7萬人個人資料",
+    "link": "https://hk.news.yahoo.com/%E7%A7%81%E9%9A%B1%E5%B0%88%E5%93%A1%E5%85%AC%E7%BD%B2-%E4%BD%8D%E5%85%83%E5%A0%82%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E6%B6%8942-7%E8%90%AC%E4%BA%BA%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99-153824017.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "位元堂部分會員資料外洩，涉及逾42.7萬人的資料。 私隱專員公署周五接獲位元堂通報，稱周三發現有會員的姓名、電話號碼、電郵及地址等個人資料遭外部人士未經授權存取，不涉及病人醫療紀錄、信用卡或付款資料，初步資料顯示可能是中介軟體漏洞。集團已進一步評估內部資訊安全，強化防火牆及實施額外網絡安全措施，並外聘網絡專家調查事件。 #要聞",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Healthcare",
+    "industrySubCategory": "Health services",
+    "breachType": "Data leak / exposure",
+    "compromisedData": "Names, Phone numbers, Email addresses, Addresses, Payment card data",
+    "estimatedAffectedCount": 427000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "香港電台新聞網",
+        "title": "私隱專員公署：位元堂個人資料外洩事故或影響逾42萬人",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9COUhMdzNQc3B2SHNFNmpweFNtUFFrS0Q2RlRPQld4TWNiMTF2dzdRZFhJdTctNDI2SGxjc09mXzFqZUFGV0RUNUFJWk9CejdiM3hXSWNpeF82VWxkWFYya0lYRHA0SDBHRkVxN1Z6dw?oc=5"
+      },
+      {
+        "source": "Now 新聞",
+        "title": "私隱專員公署：位元堂資料外洩涉42.7萬人個人資料",
+        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKcFFKMUtSUmgxTThINXNRamh1bnR5cmM0MVlCUlpPODVpTnZiTUV0VVoxSUFHN2dNbFktUjZMZ0EtcS12Q3dVa1AzMms4b0FxX01sUlFzbGszQklOcGMtcE5n?oc=5"
+      },
+      {
+        "source": "AAstocks",
+        "title": "私隱專員公署:位元堂個人資料外洩或影響逾42萬人財經新聞Financial News",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaFV2cndPaW9LZ2RGSmR0VURyaXRycXRqQkdzMnk5SlBfbFp1TVV3ZkprT3QzM3czakVNNFZPbDRmT1k3VWgxMEs4Z1NvNFpJbU9zbVI3TnJUZXhOOEdtUTB0cTFCbnhlX3NuTmtWZjFFQ1hvMl9oWWF3ek9CSm43UjNad085bk1H?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "a8c187118858",
+    "publishedAt": "2026-12-11T14:54:00.000Z",
+    "firstSeenAt": "2026-12-12T14:34:36.857Z",
+    "title": "位元堂發生會員資料外洩事故 私隱專員公署指約42.7萬人或受影響",
+    "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxONkQ3NUhSSHZGUzZLdkxMV1dhWTZWMVJoYy1XRlVQWnV4OGlGcTQ0UTZiSUhoLXlOVk04VnhaNUhlNnI5Rmg1eEt1V1RTX093b2ZEUXBxcTF5Tk1vTFpfTWhDZUZZUFJfSjVvLTBxQzlVeW52akZFejRaR0t2X3JDclRHRHR0RjRVY29weG55MFJ6Ny1nSXlMTzY0ZXZEZ0NyV2pmLVRqTm40OFN4WFJWZEhNU3J5OWxFbldsQXVKZ1pSbzJxVUFCY3VjRjd0NTNmRUtocmlPeVU1QzZHWjhhWURkRnZnc3VoSEF1Ni15bHpwejZSWFc2cE85OVRzT3laZ1VaaDNPZU1ISEVVOWpCS1hNUkFhZTZzM1FuZVlqSGwtNmJOMUh5U01wYVJ5X1licldERXo3V2hJdTVHaG5NQ2RtVVcxYnBhOEpzN2w4SjFfWWVqbG1hNVN1bGhMYkVGU3BSU1g0ajhSNUUyc1AwTGxuTWFyWHRyRUdrd25taEMzVndUZW80dnNxTF9pRHM?oc=5",
+    "source": "TVB",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
     "id": "89db5b34eb03",
     "publishedAt": "2026-12-11T14:19:20.000Z",
     "firstSeenAt": "2026-12-11T14:46:14.856Z",
@@ -143,7 +466,14 @@
     "type": "Incident",
     "sectorCategory": "Finance & Insurance",
     "industrySubCategory": "Banking",
-    "severity": "Medium"
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "TVB",
+        "title": "HKMA said measures will be taken after suspected bank cyberattacks",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaWlEUEJDTWpFRHM5UkktRG5Sa3Z5WWlhZkJ3Q1lyOG5pU1U1V0RiVW9EZ25YYnhTaTg4QU1xYUZJVHdYQlM3YjJSNWVxMkRzNGFHNTBpTmxJWWZKZVdNMWVWdzZOaDJEOTRpejNKNU1ZejJwNjI3Nk9MenU4VHNSVllYaGoydUxiNFVybXpTRW9CTEU?oc=5"
+      }
+    ]
   },
   {
     "id": "4ca24d50bf28",
@@ -504,6 +834,18 @@
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcEQtX2NFNVdZZ2hxNVNUbHE3Smc4czkzV2Y0YnBHNl9MdkNsUkRSU2ZyS2NUSk5IY0RrM252NERUc1A5dlVwNFEzU0hmMksxcEpyY2c1bUZYcFRIcHVvd1NyYWlhdVVhSE5VZFV4RGdoTzMxQVRjamE2Z3dOcERKYUxJUVZEc2E5X0V5MA?oc=5"
       }
     ]
+  },
+  {
+    "id": "0597bf8a086e",
+    "publishedAt": "2026-12-08T12:47:50.000Z",
+    "firstSeenAt": "2026-12-12T14:34:36.857Z",
+    "title": "HKCERT：網絡攻擊速度已改變 AI正以機器速度尋找系統弱點",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9aWWtwY2hCU1I0TV9OQW9QX3JCM3pKRWxFUnFoanFTMTgtVXplNTl6aC1NVmx0RThRWkR5OGpUTHJuRU01ekRsb2lOemhkWmxLYU9PLTFzUHVJQVFLVE9vLXA1dnNvdWZ2dXA5WjI3d0dKWUVQMmlF?oc=5",
+    "source": "香港文匯報",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
   },
   {
     "id": "9cf5ba2ff7da",
