@@ -1,5 +1,164 @@
 [
   {
+    "id": "ac8729f8910c",
+    "publishedAt": "2026-12-13T10:51:55.000Z",
+    "firstSeenAt": "2026-12-13T13:02:21.335Z",
+    "title": "孫東：各政策局和部門須逐步建立「加密資產清單」",
+    "link": "https://news.rthk.hk/rthk/ch/component/k2/1881361-20261213.htm",
+    "source": "香港電台",
+    "summary": "創新科技及工業局局長孫東表示，香港互聯網註冊管理有限公司即將推出計劃，當檢測到有本地域名的企業，可能成為黑客攻擊目標的話，會及早預警。 孫東又說，政府系統目前安全可控，但預計未來黑客會用量子電腦攻破密碼系統，已要求各政策局和部門，為各自系統逐步建立「加密資產清單」。 編輯：劉景輝",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
+    "id": "1519fc07853b",
+    "publishedAt": "2026-12-13T09:15:32.000Z",
+    "firstSeenAt": "2026-12-13T13:02:21.335Z",
+    "title": "Hong Kong turns to AI scans and post-quantum planning after a wave of breaches",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeGVOVlBXTDJxdFd3bGxnQnlvUFRELTE3c3pUZVF3ODhIUTZGWHpGWmpFNDlJYlItazFSU29pcGh0bjBIWktxOW5JTl84eVpRV25OZDFPaGdRbi1jVEI3WjVtT3FjMmpXdnY2YmhmanZ3SnRRNTlLcmZIdVNRZll0ajlXSC05U3ZoXzF0S2VnRVBUQXpNMFV1dHRxeThQSVI1Tm9GY25TOEpiekFrY0hMRGV1c3ZpckFW?oc=5",
+    "source": "Business Upturn",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "severity": "Low"
+  },
+  {
+    "id": "3938e0ab7ab6",
+    "publishedAt": "2026-12-13T05:27:32.000Z",
+    "firstSeenAt": "2026-12-13T13:02:21.335Z",
+    "title": "Why Hong Kong Firms Stay Quiet About Data Breach Victims",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE95bGJtLTF5NC00QXMzLThhek5oS2RFMVBsUEJqVTlmVlNRZS1GNm1xa2Vwb3hXenNDek5GRktNZk1RS2FPNEJFZGszdVE4UXhiWHo0dUh3R1RxMlozUWFmeUZjLVgxcUVnWFM3djFMekYwWkxDU3hsbDBEOA?oc=5",
+    "source": "ИФЗ РАН",
+    "status": "Unverified",
+    "type": "Incident",
+    "severity": "Medium"
+  },
+  {
+    "id": "d31049239e92",
+    "publishedAt": "2026-12-13T05:03:38.000Z",
+    "firstSeenAt": "2026-12-13T13:02:21.335Z",
+    "title": "香港約600企申AI保安掃描 HKIRC將推黑客預警｜資安新聞",
+    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWbk9XbWNzaEpXLU1WcnF2QkNZU2N4WURSLW42Rk13OXdSY3A4SlJBQ08tcnZ6OE9VemRQTVY3R3JZYVg1X2swbDdCQ2FrM0xZUk5YMkNfaldPQkxBTWJUd3dBQi1pblhpNmk4?oc=5",
+    "source": "Techritual",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
+    "id": "c8d413814658",
+    "publishedAt": "2026-12-13T04:45:10.000Z",
+    "firstSeenAt": "2026-12-13T13:02:21.335Z",
+    "title": "AXA's Hong Kong and Macau unit discloses unauthorized access to client and adviser data",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdVNPNFJMQm8wQzZmZXpWcEZoR3J5QUt3S0NwSnZfQzJlRWhVeTBqQWJBR1MzbVZVdVdicVhWRHJzQ252Z0RMN0JOdjY1WmZCdXIzSkFDQzRfUHJkZGVhZVlpTWxUeUtuMS1lMUY0SnhGaDlQeGZ4bTF1elluNFdZX1JneGhnOVM4WERZdklZSlB1aWc5YzItLXhQbXBFWUtqLUE?oc=5",
+    "source": "CEO Economy",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "AXA's Hong Kong and Macau unit",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "8eb9d2a55ee8",
+    "publishedAt": "2026-12-13T04:18:37.000Z",
+    "firstSeenAt": "2026-12-13T13:02:21.335Z",
+    "title": "HKIRC to launch real-time cyber threat alerts",
+    "link": "https://news.rthk.hk/rthk/en/component/k2/1881334-20261213.htm",
+    "source": "RTHK",
+    "summary": "Secretary for Innovation, Technology and Industry Sun Dong on Sunday said the Hong Kong Internet Registration Corporation (HKIRC) would launch a new initiative in the coming weeks to spot hackers in real time and warn targeted businesses early. Sun's comments came as a number of organisations and…",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
+    "id": "6620b3f7c795",
+    "publishedAt": "2026-12-13T04:00:15.000Z",
+    "firstSeenAt": "2026-12-13T13:02:21.335Z",
+    "title": "How many victims? Most Hong Kong firms that report data breaches won’t tell",
+    "link": "https://www.scmp.com/news/hong-kong/society/article/3377851/how-many-victims-most-hong-kong-firms-report-data-breaches-wont-tell",
+    "source": "SCMP (Hong Kong)",
+    "summary": "About 70 per cent of organisations that disclosed data breaches in Hong Kong this year did not say how many people were affected, with many also not mentioning what information was compromised, the South China Morning Post has found. The findings prompted cybersecurity specialists to warn that…",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "d6877141c841",
+    "publishedAt": "2026-12-13T04:00:00.000Z",
+    "firstSeenAt": "2026-12-13T13:02:21.335Z",
+    "title": "孫東：免費AI保安掃描接600申請 量子破解仍處理論層面毋須恐慌",
+    "link": "https://hk.news.yahoo.com/%E5%AD%AB%E6%9D%B1-%E5%85%8D%E8%B2%BBai%E4%BF%9D%E5%AE%89%E6%8E%83%E6%8F%8F%E6%8E%A5600%E7%94%B3%E8%AB%8B-%E9%87%8F%E5%AD%90%E7%A0%B4%E8%A7%A3%E4%BB%8D%E8%99%95%E7%90%86%E8%AB%96%E5%B1%A4%E9%9D%A2%E6%AF%8B%E9%A0%88%E6%81%90%E6%85%8C-040000890.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "創新科技及工業局局長孫東今日（13日）在電台節目表示，政府早前從四個方向推出的18項網絡安全應對措施，過去一星期已加緊落實，當中為中小企及非政府機構提供的一次性AI保安掃描，截至昨日已接獲600間企業申請。孫東指出，當局在面對全球網絡安全事故時反應迅速，已透過香港網絡安全協調中心發布《網絡保安快速指南》，持續更新攻擊趨勢、技術指引及自我檢查清單，並向市民提供相關風險評估及技術指引。 HKIRC擬一至兩周推域名預警在支援業界方面，孫東稱當局已緊急提前推出「數碼轉型支援先導計劃 2.0」，為在保安掃描中發現漏洞並需進行技術升級的企業提供及時...",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "severity": "Medium"
+  },
+  {
+    "id": "8b24629b9fca",
+    "publishedAt": "2026-12-13T03:12:23.000Z",
+    "firstSeenAt": "2026-12-13T13:02:21.335Z",
+    "title": "孫東：政府受網絡攻擊狀況還算安全可控 會要求部門為各自系統建加密資產清單",
+    "link": "https://hk.news.yahoo.com/%E5%AD%AB%E6%9D%B1-%E6%94%BF%E5%BA%9C%E5%8F%97%E7%B6%B2%E7%B5%A1%E6%94%BB%E6%93%8A%E7%8B%80%E6%B3%81%E9%82%84%E7%AE%97%E5%AE%89%E5%85%A8%E5%8F%AF%E6%8E%A7-%E6%9C%83%E8%A6%81%E6%B1%82%E9%83%A8%E9%96%80%E7%82%BA%E5%90%84%E8%87%AA%E7%B3%BB%E7%B5%B1%E5%BB%BA%E5%8A%A0%E5%AF%86%E8%B3%87%E7%94%A2%E6%B8%85%E5%96%AE-%E9%84%94%E5%8D%93%E7%84%B6%E5%A0%B1%E9%81%93-031223439.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "網絡安全事故不斷，創新科技及工業局局長孫東表示，政府反應算迅速，會繼續推出新措施，協助社會應對，又提到目前政府受攻擊的狀況還算安全可控，但不可大意，會要求各部門為各自系統建立加密資產清單應對。 政府推出多項措施應對網絡安全事故，包括為中小企提供一次免費人工智能網絡保安掃描服務。 創新科技及工業局局長孫東稱，截至周六，已接獲約600宗申請，未來一兩周亦會推出新措施，透過管理「.hk」網域的香港互聯網註冊管理公司實時檢測黑客攻擊訊息，及早發現目標，再通知受影響企業，又提到政府到目前未有失守。 創新科技及工業局局長孫東：「特區政府在全世界來看...",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "68cdc1210822",
+    "publishedAt": "2026-12-13T00:00:43.000Z",
+    "firstSeenAt": "2026-12-13T13:02:21.335Z",
+    "title": "圖解DATA︱香港資料外洩影響逾百萬人次 「黑色十月」席捲全球 FBI同告失守",
+    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3d1V3YW94anhmdEs0MGptdHVsdEVrTjBDOGhBVTN6dl9LYnRWLWZrRkp3OVhBZHQ1R3UwVld0MTNEaWpCcjlVMWtqTkRVN0pUMXVj?oc=5",
+    "source": "追光者 Pulse HK News",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium"
+  },
+  {
+    "id": "5664ad90693e",
+    "publishedAt": "2026-12-12T15:28:32.000Z",
+    "firstSeenAt": "2026-12-13T13:02:21.335Z",
+    "title": "香港實惠約134萬會員資料外洩 涉姓名電郵｜資安新聞",
+    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE02Y1RHZlJvRWc4TXlSaVlNN0gxYmQ4X0h2dDhJZU1RZ0hneU5Rd2JlcEtnY3ZCV2VoYmFKMEdfZDRrTGNWREpvZGZGZE5tVkdhVHRxUzlHM1pyd2lPTGVKV2hPM0JWMkdaZkc0SzhZMjBaQnBY?oc=5",
+    "source": "Techritual",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "香港實惠",
+    "breachType": "Data leak / exposure",
+    "compromisedData": "Names, Email addresses",
+    "estimatedAffectedCount": 1340000,
+    "severity": "High"
+  },
+  {
+    "id": "3b67bb388195",
+    "publishedAt": "2026-12-12T15:17:00.000Z",
+    "firstSeenAt": "2026-12-13T13:02:21.335Z",
+    "title": "HKU's dental hospital data hack affects 32k; AXA & Pricerite breaches",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTF8zTGJrajhNeTdnd1BTcGFRTnpia3R0SjVMYWc1enBuVWNIS0RTSlBkaDFaSGhXR2R2a2ZLQ055RDUxYWw4ZlNpN3FiUHBjVzhiNDIyak50Z2o1VjF1Q2lBQjcwd29TcTlnNW9wdFQ2VnFhbGNQLTJuRFFoTlE3SGpDdGFib1hjMmZpNVJ3cVhnZw?oc=5",
+    "source": "TVB",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "HKU's dental hospital data",
+    "sectorCategory": "Healthcare, Education",
+    "industrySubCategory": "Hospital / clinic, Higher education",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
     "id": "3ebd04fe9b12",
     "publishedAt": "2026-12-12T11:54:10.000Z",
     "firstSeenAt": "2026-12-12T14:34:36.857Z",
@@ -35,6 +194,11 @@
         "source": "Unwire.hk",
         "title": "菲臘牙科醫院預約系統資料外洩 初步涉約 3.2 萬人",
         "link": "https://unwire.hk/2026/12/12/prince-philip-dental-hospital-booking-data-breach/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=prince-philip-dental-hospital-booking-data-breach"
+      },
+      {
+        "source": "Yahoo 新聞 (香港)",
+        "title": "菲臘牙科網上預約系統資料外洩 或影響約3.2萬人",
+        "link": "https://hk.news.yahoo.com/%E8%8F%B2%E8%87%98%E7%89%99%E7%A7%91%E7%B6%B2%E4%B8%8A%E9%A0%90%E7%B4%84%E7%B3%BB%E7%B5%B1%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E6%88%96%E5%BD%B1%E9%9F%BF%E7%B4%843-2%E8%90%AC%E4%BA%BA-133423508.html"
       }
     ]
   },
@@ -66,6 +230,18 @@
     "compromisedData": "HKID numbers",
     "estimatedAffectedCount": 20000,
     "severity": "High"
+  },
+  {
+    "id": "6911828bd708",
+    "publishedAt": "2026-12-12T09:57:12.000Z",
+    "firstSeenAt": "2026-12-13T13:02:21.335Z",
+    "title": "AXA Hong Kong unit reports data breach affecting customer info",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQzA1VHJKM0IzWTF5aFlfX0ZSMmhMVlg2QzVpUXNOZ3JLNnB5d3A3dlcwMzktaXpyQmRibEN6bVpDZ3ktT3RMU1k4bktHNVZYZGtyOGhOUDVXSmdqclRtdHljeXV6emxZQmNSZEg4dVdJLWpVMnZyV3p0LXlnWUEzclJUWG9ZRDZNREdNTTdsbW1HeUN0b3hfMk5zMjVPRGdY?oc=5",
+    "source": "China Labour Bulletin",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "AXA Hong Kong unit",
+    "severity": "Medium"
   },
   {
     "id": "22214e2369ed",
@@ -138,6 +314,11 @@
         "source": "橙新聞",
         "title": "私隱公署接獲實惠通報疑遭黑客入侵 初步涉逾134萬會員資料",
         "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxNUVlxRGlBYldLdGhHczdGdUxOank3akRRNDFxMzY5LUx1TlY5UmU1TkxpVnVFNzhhWllRaUtBTjVsM0dPelhtREFDVTFFNVQ0a0dOZlN1WC1meVJFZnZGblV6ZVZkUGZiSHltR0Rjdi1YN1B4ZnJIUS1zcU1hdUtJY2daZkFPbllzMGN1SnU3c0t2alFpM25nUnY4RUc3aDI2aEdsTXl6TFhzcXZERGhFNWhHNmhOYVdsZ3p6bnVNYzFMc3hBTXFyZEktSUFsWGxZWkhOaDZ5YTFUNjEzRWZmQk5YTWtaUmtOMkNGRlJyZ093MUJna2FPS0V5SkdqTjJJNnNBRWJRU0V4T2hxUHNJYUhKb29JQ0ZlMzFEWmY4emJUSENvQ1M5R3haZk5wQWxtVXdsQy1sZnZDZFdqb29WaEktN2VIa1FCNl9lazVRYVB0TUpxR3NjTUdzUWlWSUlqTHI1LXlPSnh4Rk5FYjRpSnVUMElCLVBNR29RZ2JmMnhENW1ZQ2lhdGZSUmVmVHc?oc=5"
+      },
+      {
+        "source": "AAstocks",
+        "title": "私隱公署接獲實惠通報疑遭黑客入侵 初步涉約134萬會員資料",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNVDlUWGtuSE9zVG5LQUF3TWN3S1hHNkVtbkNLc2VaR0dpcFJTRlFzMGp2Y2QtVWN2dUtuSmpuMngtVFcycllEU3F2QnVLMy11NnhscGJwSmtXcWlObGFMaE9mT29ucmd4bTk0TGV3TTAwdjZJbENxVmxqWHlkMDBwNkpIMVhBdw?oc=5"
       }
     ]
   },
@@ -188,6 +369,11 @@
         "source": "Yahoo",
         "title": "實惠第三方平台疑遭黑客入侵 私隱公署指約 133.9 萬名會員資料或受影響",
         "link": "https://news.google.com/rss/articles/CBMiugNBVV95cUxORUJHU0RDc3J5Mjl6TDl5VWNxMW5oSUZkV0Y5b0tYeHBmSUw3ZERWZDhkamZDQkEwZmFvbDZ4NHFwYlA0bmtnal8taVlPNV95cG9KUlVFUjdoTkpod2ZkV21maFFQMTJoSmVpVFItZHZ2OUVFNFAtdzZHWmk2OFplVnUwSmxwd21nUmNjbzRrdFRvRnZZUEZHbDJlc2VLekNfcmRIXzZXX2tjRUtPZmR3azBncV9GdmpTOFh5UjV0QWtJcHBsdGRWMEdUS05CT2JETmV6V0NxV0o4NnB6Q0g5d2NfYy05RHRGVTBER0FqamZ3dW4wUXlETElXWEw5dUVieE9pYU8ybjZmZnUxVlEtX090SW1qWnBOSERwbXVxRWRjanppU2lhcUN4TERKSkhaSENHMGFJd0p1OXhkMlVaN1l1NWZIM3pId3U5dVN6LVREVnQyZGJIQnVreUg0cUROOTZsUTg1cmdzUm13WVVjeWl3dWd1YVBkTXBaTFEtWFlmYTdTZDllOVZ2clp6OFg2V3RXSWozUTZYN3B5cHNEakxsRjlJQlJzTmFTdTRaem53algtMTFuMlhB?oc=5"
+      },
+      {
+        "source": "dotdotnews",
+        "title": "實惠第三方平台疑遭黑客入侵私隱公署：約134萬會員或受影響- 港聞",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0Ympsb1llYV9DVWpmR0pENGJVRGp1SE5uTS1hbktuMkMtYjlyYjBXT2tQTklUMVdSa3plaTMxcjlLRVR0ZGRvT1oyaGJkRjdQaUNTcnNqRmV2M1lvMGZucHhkYlh3NUM1VEVXQmlISnVncjBBT3p6X3R3?oc=5"
       }
     ]
   },
@@ -222,7 +408,14 @@
     "type": "Incident",
     "sectorCategory": "Professional bodies & NGOs",
     "industrySubCategory": "Professional body",
-    "severity": "Medium"
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "Capital 資本平台",
+        "title": "香港電腦學會回應近期網絡安全事故 倡積極應對AI時代網絡安全「新常態」",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2R0lfbXBGUGd5VllUekF2QkRHZGU5dFR3bXNFWmlfZTJWZi1LOFpDNlFiRklLUDI5ZkVjNXpUWng0QWZCbml0TEJhaTVUTWVjVkowYlczc01ERG8?oc=5"
+      }
+    ]
   },
   {
     "id": "c6c7aeae8d06",
@@ -273,8 +466,15 @@
     "status": "Unverified",
     "type": "Incident",
     "organisation": "Bitontang",
-    "estimatedAffectedCount": 427000,
-    "severity": "High"
+    "estimatedAffectedCount": 1340000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "China Labour Bulletin",
+        "title": "Hong Kong privacy watchdog says Pricerite data breach may affect 1.34 million members",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFVwX0tIMW9MQmZlanJ0ZVBsaHBUXzFHQUJwUFJUY25Rd1RUZWdXOHprZ2JzNlQtc1VKSWlvdzdlSVZyalJIMjRfMXNGSVJZS2lrY2E2NE4tbk5KamRELVNzOE0tU1llTHBtZlY2U2l1bVc5ZUotNF9URkpweDY1QzdlT0JLdUdKeFZvZWRzSFY4VUd5QnlLeTlGSUlHRm5m?oc=5"
+      }
+    ]
   },
   {
     "id": "e279d5959e30",
@@ -307,6 +507,11 @@
         "source": "AAstocks",
         "title": "私隱專員公署:位元堂個人資料外洩或影響逾42萬人財經新聞Financial News",
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaFV2cndPaW9LZ2RGSmR0VURyaXRycXRqQkdzMnk5SlBfbFp1TVV3ZkprT3QzM3czakVNNFZPbDRmT1k3VWgxMEs4Z1NvNFpJbU9zbVI3TnJUZXhOOEdtUTB0cTFCbnhlX3NuTmtWZjFFQ1hvMl9oWWF3ek9CSm43UjNad085bk1H?oc=5"
+      },
+      {
+        "source": "Yahoo",
+        "title": "私隱專員公署：位元堂資料外洩涉42.7萬人個人資料",
+        "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNN0wwdnJuWnpHQTVVUTZ4U2R0TGV0cGFGRFVkQVpNbFdfMm90RXphXzFzTS1sSzJZWGpha3ktSi1LdjVlT1lRQzdFbGNOUVVqejlVWTYyY3hldTl2VmZxaFdueDNFNGNTWXJWZ3BDTWVKeWFyVFRpVnlDVkZUc1BtSkl2dDYwUk80bnUxUFFsUzJQc05IdVZfM3VuUHFmTkdOZGt0V1J0UWR4SWVsTEVaVW9YSEdWcl95ekowdTVWMVRGOGwzVFdXbFptcXRyZGdFX0RLM3llelprME5iYVNzaFYwckEtV2dGQlFCclpQeXhIV2FPZDBGWEwtdkxiX0pFZmpjUk1oczhYdy1lMlEzdWYxQ1duTHpWU0VHYk9vT19sZldkVHktdGY3MWc5NXRVVVNoLXVyam5zVHk3UzNjMExBV0cwbGVzMVE?oc=5"
       }
     ]
   },
@@ -1881,6 +2086,11 @@
         "source": "信報網站",
         "title": "資料外洩丨宏利有應用程式疑被駭 或涉逾7.5萬客戶及經紀",
         "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxQbjNVWHUzRWZfMGhvWGpzM2J0a1l0dTVMdWhDNFFOWjQ0NzlWRjJ2RXg3WjZEWlV1OHQ1d25MQnVzN0dpb0dSOGhxTXpRQldISWRYdUtxSkxNcU5scU9PSW1NOEcwTmxNdGxpWWVOTnk4VHdQY1YxUFRkc1ZvbXBUcWtxMFptR2E2RmV5T09KNEFISEZ2eTBGQ1RKVnNVVXJDMW9aMlE1VGRTZnNOMjVVaUZDdDU5bkJpNEotQ2tCR3lXa3NCSWFRVWxoOG1DVUlVUWZac3ZERHpMMC1BQmJuTkVZbmtUUUxVUUZHM2FhSzJ3WHpDZ0JSMVNfTFVscFhVN1d2MXBadHV5R3NuWGNKV0ZSWVRDTG5fS1J0cHNXalVmczhNNEhBcnBRVC1xaDFNQnZIWHNkVEI4Mm9IT05QemRHM1ZjYjBrS3k5TlpSelJvZTNIdkVRVnhKcWZ5YUxWWU02RGlfemZnUm1uQS1WVVdzT3JrczlqOTdmcFFDa3ctN210SkNF?oc=5"
+      },
+      {
+        "source": "香港文匯報",
+        "title": "資料外洩｜宏利應用程式遭入侵 私隱公署：涉近7萬名客戶資料",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyUEdINFVRanhweXp2QVNBbUxhTmxCUGdKU3hCeHpyZE9OU1ZvYUtKNm4tRGhhOTBlUlJ4SmxGdzZDanZZVnVjTnBPaGNkdkg0QXg3MDlxdXVxSjZRTkRERlZXQlVUUFZBN2k3RUFEd1NrVEVZcktB?oc=5"
       }
     ]
   },
