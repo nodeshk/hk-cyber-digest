@@ -1,5 +1,63 @@
 [
   {
+    "id": "f02887cb70a1",
+    "publishedAt": "2026-12-14T08:42:00.000Z",
+    "firstSeenAt": "2026-12-14T13:43:39.180Z",
+    "title": "Cover Story: Hong Kong Cyberattacks Show How AI Has Lowered the Bar for Hackers",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNU19ybzBZa1Z5YmVHUTc3QkJYeTNJUUpJSGV2b3Z2WU8yM2xNNDY4OFJtSGJFMVdoeDNCQXBqUm8xSU11b2hPS1otdWZncC1BU1ptRmNzNVRZZG5VODQ3ZE9TNzdCNEJJXzA0Z19VcjZILUh6R3lNNXg0aTZYYm9hN0pVUi1EQWVnMEI3NTF0VjA5YmJycVJid1dnVGFieUdja2dZWlJ1YUVLWUNkb1RnZmtreHlIMFhvRFRZOVBmdkZocmJzeHUwNmNCaDBMUQ?oc=5",
+    "source": "Caixin Global",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "d60f7c1de9b4",
+    "publishedAt": "2026-12-14T08:33:17.000Z",
+    "firstSeenAt": "2026-12-14T13:43:39.180Z",
+    "title": "Changi Airport data breach is the latest of several in Singapore and Hong Kong",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ2QzeFhiR2xjSE5OcUhtZ3hIR0NtNHZtemdad3NnbTBPZ0FmNHI2LVN2bmFxU1NGUWlORUZyR2pZWG9lbjFUNjFPWXRBcGQ3aF9TZFQyVUdsc3pLcEg4VFd0bmlQREQycXFwYWtMYzh6OTBOOUlkTE15cS1yOE4yNEdlLUtQZXc?oc=5",
+    "source": "Tech Wire Asia",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Changi Airport data breach is",
+    "sectorCategory": "Transport & Logistics",
+    "industrySubCategory": "Transport",
+    "severity": "Medium"
+  },
+  {
+    "id": "907e27df3820",
+    "publishedAt": "2026-12-14T01:05:38.000Z",
+    "firstSeenAt": "2026-12-14T13:43:39.180Z",
+    "title": "Data of Zurich Insurance customers in Hong Kong allegedly offered for US$600 on dark web",
+    "link": "https://www.scmp.com/news/hong-kong/society/article/3377926/data-5-million-zurich-insurance-customers-hong-kong-being-sold-dark-web",
+    "source": "SCMP (Hong Kong)",
+    "summary": "The personal data of Zurich Insurance customers in Hong Kong – including names, phone numbers and billing details – has been put up for sale for US$600 on the dark web, a cybersecurity expert has found, amid a surge in AI-powered automated attacks in the city. The case followed other similar sales…",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Insurance",
+    "breachType": "Data leak / exposure",
+    "compromisedData": "Names, Phone numbers",
+    "severity": "High"
+  },
+  {
+    "id": "c69d0f75fe11",
+    "publishedAt": "2026-12-13T15:53:42.000Z",
+    "firstSeenAt": "2026-12-14T13:43:39.180Z",
+    "title": "資料外洩｜蘇黎世保險500萬項客戶資料疑遭「暗網」兜售 專家指兜售個資情況趨普遍",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yX2tSN0NDNHg0a1F1aXh2Rkt1MUhKMGZPaXdjTVNhLXlEMGotbno0d0JBazBuWXd5eFZKSkFteVZQNERtc2lkQkQySXJsWFJXVzBPSWdFRWF1SDJsWTNfam5nZGtZel8tcFpxSkt1X2ZDMFVVaC1R?oc=5",
+    "source": "香港文匯報",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "蘇黎世保險",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Insurance",
+    "breachType": "Data leak / exposure",
+    "estimatedAffectedCount": 5000000,
+    "severity": "High"
+  },
+  {
     "id": "ac8729f8910c",
     "publishedAt": "2026-12-13T10:51:55.000Z",
     "firstSeenAt": "2026-12-13T13:02:21.335Z",
@@ -115,6 +173,21 @@
     "industrySubCategory": "Government",
     "breachType": "Hacking / unauthorised access",
     "severity": "Medium"
+  },
+  {
+    "id": "60e69c013b91",
+    "publishedAt": "2026-12-13T01:20:23.000Z",
+    "firstSeenAt": "2026-12-14T13:43:39.180Z",
+    "title": "港大視障生鄭資：以讀屏軟件寫代碼 國際黑客松奪獎",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBXMUV3cU5HVEVMOW1qRmlPYzRJdzBIZjc3azRlaGhHNkhJMlZDRXhYTlk3cGJwX0xvTjZ4OHg1UmpWNG9DT1dvaTRVcjdxelZJU3E2VlRYcm5Jb3dMbDkwRUlSZTdvZmFEVGNXM1RuZU5vTmRFX0NN?oc=5",
+    "source": "香港文匯報",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "organisation": "港大",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Higher education",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
   },
   {
     "id": "68cdc1210822",
@@ -453,8 +526,15 @@
     "type": "Incident",
     "organisation": "位元堂會員",
     "breachType": "Data leak / exposure",
-    "estimatedAffectedCount": 420000,
-    "severity": "High"
+    "estimatedAffectedCount": 427000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "大紀元時報香港",
+        "title": "位元堂疑會員資料外洩 私隱公署指或涉42.7萬人",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXTVRaeHdMQXIyVTcxSmJjQUhYanNudENEc1JDamw4NnFmbU1CSVhCbmM3allSMDVQdWpFbmtTd3NFZDhEX0VPcGxiTnQtVEZuekwwaHlfdUE2M3d4MHU0?oc=5"
+      }
+    ]
   },
   {
     "id": "7f3a2d134d79",
@@ -697,6 +777,20 @@
     "severity": "High"
   },
   {
+    "id": "50843add3a84",
+    "publishedAt": "2026-12-10T09:58:00.000Z",
+    "firstSeenAt": "2026-12-14T13:43:39.180Z",
+    "title": "金管局將成立後量子密碼學專家小組 助銀行業界防範網絡攻擊",
+    "link": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPUW5ub19yUjVFT2lXVU91QlE0LUgtTkxXLTVrV1hNcFBtVVBwOWxtb0JKX2N0NXd5cGszNDR5OFlKU3p0UEdZV3A2aV8ycGc0bEtWYm5jZ1M0ZGV0VDcyZXRCWFprQ3F5MXBJUDVlazJZNUU1YjkwUjdvTWNJZWx5TFdRUGxaaTJfelByU2VxMHpSb0kwM0FGNWdyR010UjZaSTRRRUNpajBZYTRyXzA3UTlhZFRlUmdzWWluNWhRcVNiZjNHQmxwMW9hMTBCYWxaV2htQldVVXR6eF9VaFJxRGFlbWhqbWZTMTZ0ZGl5enpnZlRlazlCU09EOHhvZU5kblExY19QcHFBVDBsenJ3ZjBPN0RCamw4NU1NRDRDa2NPTmtjcVJYX3MyR3IyNUJxVlk4MG1yekRJQlNHblVxUnF5am9kWW05MEwyMm54T1V4TG0ySDRCcmh2NWZpakV3RjdRb0FOZGRNOGNHYXdyVXhDU3VwVmRiRTFERGluUjdnbmxjSm5hX3VmSQ?oc=5",
+    "source": "TVB",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
     "id": "2d9238543977",
     "publishedAt": "2026-12-10T09:55:41.000Z",
     "firstSeenAt": "2026-12-11T14:46:14.856Z",
@@ -825,7 +919,14 @@
     "industrySubCategory": "Higher education",
     "breachType": "Data leak / exposure",
     "estimatedAffectedCount": 125000,
-    "severity": "High"
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "wepro180",
+        "title": "連環外洩｜盈立證券中招逾3萬人受影響 五大學府及中大圖書館同告失守",
+        "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQUjR3ZnRoSEIxWWJ5ek1wcnFiNTA3LU9JZHotOU5RaWJqZUxtd2lJeHhfWVBHLWpGMTFwb2ZtUEw3ZE5wNmxwekpZcXVQaEd6WkZ6RnNGOHZXU01nLTBvcmFLSm5BV1RuckR6NjJYSjI4dlRsZHh1TGV3UmFmSmZ5SFQwOWFtdXNCT09hUzFmbE1hbFo5N0dCNlRqd0Z5MVoyYXZrenhOSGJuWlZGSWtqZzVJZmJSRExZcllGRDV0cmtkSVlwbXhRUE13VFdmMVFBSnhRb3ZwZ1N0aktlM2E1OU8tZmZhbGIyQVczN29kYUctZnNwOXVtRThGdkVsN2VIcnVPcTlEU1JuRDRLN0xaemxNcjI5NFRMTWVwUjM0VkN0cDE3aGxmeHNBMmRpR3JTVzM4aU1wQ1dsc1VpTkU2cGQwNkNsN3hZ?oc=5"
+      }
+    ]
   },
   {
     "id": "a4bf4ff2b80f",
@@ -1163,7 +1264,14 @@
     "sectorCategory": "Hospitality & Leisure",
     "industrySubCategory": "Hospitality / travel",
     "breachType": "Data leak / exposure",
-    "severity": "Low"
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "Hong Kong Free Press HKFP",
+        "title": "Hong Kong privacy watchdog updates social media guidelines amid wave of data breaches",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUHNXM29WWjZyRlJFOTVSQmFxc0R4YmJuMGVEaThEblR3aXlkRmVuZkpLVTc2b2w3YXpKZjFkM3ljek1nR3FfTFc3aXhDdFNJN09iWlJHNUF4QWFyTTA4OGo1V1NocGJSSEktSzdfM3ZQTnlUb2RTWTdhTUxXSkRGNEstLVpLWV9YQW4wa0RxNmVyYnpZUEtOaWs0X0NFcUhCbW1ackJaal90RnM1Yzhid0FjVWJYT2R6dnVEOQ?oc=5"
+      }
+    ]
   },
   {
     "id": "d77502338e01",
@@ -1290,6 +1398,11 @@
         "source": "Now 新聞",
         "title": "【網銀「死機」】渣打指已恢復正常 彭博爆遭黑客攻擊",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1a3R2YmlwaWVvRWJIVzNQRmhCZTlsbEhhRnU5VVhPcGxIZFEtTlhLNlVzRDc5aEtCbzlYY3k5bFRjTy1iU3dOSHZqRTZMRUF5aTVNX0ZSVGtjRzktZ1d1dWNfVW1VWUk?oc=5"
+      },
+      {
+        "source": "Now 新聞",
+        "title": "【網銀「死機」】渣打指已恢復正常 彭博爆遭黑客攻擊",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rTFQtbW84LWZmZTRUYjNKVUlxYW45Q3RBdTJEWXhzOTQ4c2ExY0YxNmQ5REFOUE1HSmcyd25pWlJFV25mTG9OUXo2N0VqZFRrTjhfdEpqaFgzVnRCN0MzN3dwUnI?oc=5"
       }
     ]
   },
