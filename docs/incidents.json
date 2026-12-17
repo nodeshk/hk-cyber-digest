@@ -1,5 +1,194 @@
 [
   {
+    "id": "dac1f07667e6",
+    "publishedAt": "2026-12-17T03:36:30.000Z",
+    "firstSeenAt": "2026-12-17T05:33:17.986Z",
+    "title": "樹仁大學逾 7,700 帳戶資料外洩 涉姓名電話及地址",
+    "link": "https://unwire.hk/2026/12/17/hong-kong-shue-yan-eform-data-breach/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hong-kong-shue-yan-eform-data-breach",
+    "source": "Unwire.hk",
+    "summary": "香港樹仁大學的網上表格系統（eForm）發生網絡安全事故，逾 7,700 個帳戶的個人資料外洩。校方表示，受影 […]",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "樹仁大學",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Higher education",
+    "breachType": "Data leak / exposure",
+    "compromisedData": "Names, Phone numbers, Addresses",
+    "estimatedAffectedCount": 7700,
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "香港電台",
+        "title": "樹仁大學網上表格系統外洩職員及學生與家長等個人資料",
+        "link": "https://news.rthk.hk/rthk/ch/component/k2/1881874-20261217.htm"
+      },
+      {
+        "source": "unwire",
+        "title": "樹仁大學逾 7,700 帳戶資料外洩 涉姓名電話及地址",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHdiODU0RTNIRWNWOG9jZmtvWW5BSlBjSktyREF0X1dRU1lZbXZqdjlobVZjUEd1bnJrN09oeTUySFp1eDRGajFGZFFFak5ab1l5dzJRR3FTVXFmMS1acWlETkZJTVZaRGJBZV9ER253bnBoWmQyeE1LTzJ5OXFSLTk0MTk?oc=5"
+      },
+      {
+        "source": "香港01",
+        "title": "樹仁大學網上表格系統資料外泄 涉逾7700帳戶姓名地址電話等資料",
+        "link": "https://news.google.com/rss/articles/CBMiwANBVV95cUxPZUpMWUlfNVN2b3hIWFBFNlhnV1gwZFFiV0p5WnM2YnFLem92LUttR3VOR2cwNXIzOFRjendiVU5zczFUWDV1SVpkWnRSOTQtR3ZhRXlJY09Nc1VTNURCRGRNYUF2Qy1NMzdES0tmSk12eXJxeWg1SE45SE1faVlKRW02b3lqX2NJdlotQW81amJzZkp2T3F5UXRtR05yZnhQRzZuandRbTU4YlZWRzd0MUxEWHZXaFJpYndQc0FoNmVvOERnZnpnYjlSUnJ1aGtPbDh6M2ZMVTVMc0hHM0EzVkNESV84ZDNvVElqTjRJMEVfb0RHMkJiSC01NjRMb09ITUxRaVlCb1JaRzF6aWdLRFVDeE1sTmJjdlpEWG1Jd3ZBOEl5UDhCbmRvdlZqOVJtejZpM2pzLVY4LXFzZUt0SmU4Nk1tOFR3TFZHZ0x5UlF4UlRvZUlQU2hpYkRScmdMQ1ZrVnAwWlhCMkdrNGNUYTJMNHlmY1o3S3h0Z05ieHN4R1U4U2dCQlI0a2dZUTVzWnRxNG1XdUFLbFlGVEY0UENJYUFSNURMbGpZUDZhRnRyMDRidld6UXhVRC02dEJw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "7284236431fd",
+    "publishedAt": "2026-12-17T03:20:00.000Z",
+    "firstSeenAt": "2026-12-17T05:33:17.986Z",
+    "title": "樹仁大學網上表格系統資料外洩 涉約7700個帳戶",
+    "link": "https://hk.news.yahoo.com/%E6%A8%B9%E4%BB%81%E5%A4%A7%E5%AD%B8%E7%B6%B2%E4%B8%8A%E8%A1%A8%E6%A0%BC%E7%B3%BB%E7%B5%B1%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E6%B6%89%E7%B4%847700%E5%80%8B%E5%B8%B3%E6%88%B6-040735815.html",
+    "source": "Yahoo 新聞 (香港)",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "樹仁大學網上表格",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Higher education",
+    "breachType": "Data leak / exposure",
+    "estimatedAffectedCount": 7700,
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "TVB",
+        "title": "樹仁大學再有資料外洩 涉網上表格系統逾7700個帳戶",
+        "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQVXo1eDkwU2tkMVFQS0ZHYVNjMlRReExmOUVTdGVEaXNIUjhiemtzZW9QODJFbllDbG51VmVkdHc0VmFQVXVudHZfT05RdUNRSWl2ZTlyWUhKZXhzNlFxeDNibGdPS0JOVEVhR25HS1NJbUxxb3NMMHZFdDhqMWFjWWdzSUJvWmUzRW9HYlpsb2RxS0M2Q2kxVDVVODd0VWRwNWh2ZTRrbzZUQWJVQUFEaXhrMFdQU0gxRnZDUUI1eDFTRXFBemIwVEc2cllyWEJfSzFDU0hKZkROdnRpdER4Smg3UE9zTDB2REdPckhiMFV1YW9KVlk4QVRZN2xaZXZBUHJlNU5tNEJHOXlGQkVyam9TOUNKVkRvY1JYUEdnR3pxNXdrRkkzTzhLMEl2NDJwWVBZTDhQc2lwT0pvQnhuY0dRWkFXNDNz?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "a80c09ea532e",
+    "publishedAt": "2026-12-17T02:45:52.000Z",
+    "firstSeenAt": "2026-12-17T05:33:17.986Z",
+    "title": "Hong Kong's Main School Platform Goes Offline After Cyberattack, With Data Accessed at Roughly 50 Schools",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOFllaWV2aE9CVkVjU0VyOVVQQjEyVG1ESUd0TkV1SGVOZV9mSjlFdlRCM0VZc2VrZlRxU2EzV0pNV1FNdGVJYWNyMzVLX2xQTGROUUlOZ1NVRU9FMWNpVWJPWHB1amp6Tlp2U0R5U1liN1Z0aVFfeW05MjNIMUxuR0lzT0p3VHJwV0w4X1FuMnplVnNMSm56dw?oc=5",
+    "source": "Latin Times",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Schools",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "a8b39d2d0779",
+    "publishedAt": "2026-12-17T02:07:58.000Z",
+    "firstSeenAt": "2026-12-17T05:33:17.986Z",
+    "title": "孫東： 為機構免費提供一次AI保安掃描 至今逾700宗申請",
+    "link": "https://news.rthk.hk/rthk/ch/component/k2/1881858-20261217.htm",
+    "source": "香港電台",
+    "summary": "因應近期多宗黑客網絡攻擊，政府本月起推出「社區AI保安掃描計劃」，為合資格機構的高風險系統免費提供一次 AI保安掃描。創新科技及工業局局長孫東表示，目前已收到超過700宗申請，並陸續為機構安排 AI保安掃描，為了令完成 AI保安掃描的中小企盡快加強應對網絡威脅的能力，當局亦優化「數碼轉型支援先導計劃」，幫助企業採用現成的網絡安全方案，並會安排受影響機構及所有政府資訊科技承辦商，參加香網絡安全攻防演練，並將承辦商的表現納入日後資訊科技甄選和評審要求，強化防禦黑客攻擊及加強應變能力。…",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Government & Public, Telecom & Technology",
+    "industrySubCategory": "Government, Telecom / IT",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
+    "id": "ae16c71ce5c9",
+    "publishedAt": "2026-12-17T00:30:08.000Z",
+    "firstSeenAt": "2026-12-17T05:33:17.986Z",
+    "title": "Can Hong Kong firms flag data breaches within 48 hours and avoid HK$8m penalties?",
+    "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378371/can-hong-kong-firms-flag-data-breaches-within-48-hours-and-avoid-hk8m-penalties",
+    "source": "SCMP (Hong Kong)",
+    "summary": "Hong Kong companies have warned that a proposed 48-hour deadline for reporting data breaches, backed by fines of up to HK$8 million, will impose new financial and practical burdens, particularly on small firms, even as business leaders accept the need to strengthen cybersecurity. Chamber and…",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Financial services",
+    "severity": "Medium"
+  },
+  {
+    "id": "0a04fdf41413",
+    "publishedAt": "2026-12-17T00:28:36.000Z",
+    "firstSeenAt": "2026-12-17T05:33:17.986Z",
+    "title": "Hong Kong Proposes 48-Hour Data Breach Reporting Rule, Fines Up to HK$8 Million: how 9 outlets framed it",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQd1oxLUx4U3JZdk9oTzlyM1hiTlh0WUtSN2s4SWRGMTZtUkJWN1FnMndycTZxOVFmZVFFSDJMWmtsODFKWHYwYmMxWkpZNmRyc3NvM0hVM2I1aUo3RTJJRzJ6X2F0dWNLaWFWYkxHXzEyYmhPSmVsNVczLTQwNFZQT2M4Ym1wNHhoazZ4YmNraFlPSkZjcWJZX3dvT0FWS3NnWFlNVTdNbW5tZ2R3ek5FREJMYk9DcUlDTVJrSXZzT0dCLUowdTNHdWdkbkUtTS1kNUtr?oc=5",
+    "source": "NewsCord",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "organisation": "Hong Kong Proposes 48-Hour",
+    "severity": "Low"
+  },
+  {
+    "id": "b986a48cab4e",
+    "publishedAt": "2026-12-17T00:06:13.000Z",
+    "firstSeenAt": "2026-12-17T05:33:17.986Z",
+    "title": "私隱條例修訂：外洩48小時內要報外判商同受規管- 香港",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1DbDVMUnFCM2l5X09pMG1MYl9EWUxocElBYXZ4NVhJQjBrX214QVlSSGl1M1laTVJHTThBMVlETkZGM1ZuR1dXdTJGcEstMm5mRGUxRGtjVDF4Skl5N3ROdnl2dV9IMVVxNVJ6OXBoZUtnNG1GWFpZ?oc=5",
+    "source": "香港文匯報",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
+    "id": "ea0c1c709a66",
+    "publishedAt": "2026-12-16T20:00:00.000Z",
+    "firstSeenAt": "2026-12-17T05:33:17.986Z",
+    "title": "CMA Testing遭網絡入侵 部分客戶資料或外洩",
+    "link": "https://hk.news.yahoo.com/cma-testing%E9%81%AD%E7%B6%B2%E7%B5%A1%E5%85%A5%E4%BE%B5-%E9%83%A8%E5%88%86%E5%AE%A2%E6%88%B6%E8%B3%87%E6%96%99%E6%88%96%E5%A4%96%E6%B4%A9-200000975.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "香港中華廠商聯合會工業發展基金有限公司(CMA Testing)發生網絡安全事故，電腦系統遭未經授權存取，部分客戶資料可能外洩。公司表示，發現事故後已立即採取措施遏止入侵，並通報相關監管機構，同時委託3間外部網絡安全公司檢查系統安全。技術團隊正努力恢復系統全面運作，所有可能受影響客戶正陸續獲通知。公司提醒客戶提防詐騙，強調不會透過未經核實渠道要求更改銀行帳戶或付款指示，並就事件致歉。",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "165412f01438",
+    "publishedAt": "2026-12-16T12:48:18.000Z",
+    "firstSeenAt": "2026-12-17T05:33:17.986Z",
+    "title": "Evening News on TV32 - Dec 16",
+    "link": "https://news.rthk.hk/rthk/en/component/k2/1881788-20261216.htm",
+    "source": "RTHK",
+    "summary": "Top stories for Wednesday, Dec 16, 2026 - President Xi Jinping hails 2026 as a \"historic and landmark year\" in China-US relations. - Online school platform eClass says it will resume services on Friday after a cyberattack that affected dozens of schools. - Russia and Ukraine have exchanged 1,000…",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Schools",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
+    "id": "b7a55f0691b7",
+    "publishedAt": "2026-12-16T11:06:00.000Z",
+    "firstSeenAt": "2026-12-17T05:33:17.986Z",
+    "title": "擬修訂私隱條例 資料外洩須48小時內通報 違規最高罰800萬或本地營業額一成",
+    "link": "https://hk.news.yahoo.com/%E6%93%AC%E4%BF%AE%E8%A8%82%E7%A7%81%E9%9A%B1%E6%A2%9D%E4%BE%8B-%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E9%A0%8848%E5%B0%8F%E6%99%82%E5%85%A7%E9%80%9A%E5%A0%B1-%E9%81%95%E8%A6%8F%E6%9C%80%E9%AB%98%E7%BD%B0800%E8%90%AC%E6%88%96%E6%9C%AC%E5%9C%B0%E7%87%9F%E6%A5%AD%E9%A1%8D-%E6%88%90-200000970.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "本港近月接連發生個人資料外洩事故。政府建議修訂《個人資料(私隱)條例》，引入強制通報機制，規定企業及機構須在察覺資料外洩後48小時內通報，違規最高可罰款800萬元；若機構上一財政年度本地營業額超過8,000萬元，最高罰款為營業額一成。修例亦涵蓋人工智能(AI)自動化決策及資料處理外判商的規管。政制及內地事務局與個人資料私隱專員公署向立法會提交文件透露，截至11月底，私隱專員公署接獲345宗資料外洩事故通報，按年增加53%。單是10月至11月已有128宗，佔全年約37%。部分事故涉及數十萬甚至逾百萬人，亦有個案引發詐騙，10月發生的一宗資料外洩事故更引發55宗刑事報案...",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "breachType": "Data leak / exposure",
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "ezone.hk",
+        "title": "本港個資外泄飆升五成！政府擬修私隱條例：外泄48 小時要通報、違規最高罰800 萬或營業額10%",
+        "link": "https://news.google.com/rss/articles/CBMi9ANBVV95cUxQbUx1SEZIdnlFelExOTZCd0doNVRYM2RRcXk1QUdvcUg1Nmk2Z05qTzVsMS02UXNlaDdSMEoyTkl4cTZkOVBybkhQbkFoX2ZMelEteXlzNFhSTm80TTdkM0d2R1ZyNXMwSkJxdGY2UlpvNFpIMFlId1NxbFVRYnBWMkJLZFBxejctT3lmODREX0VMdnpXdFU3LV9MbVIzaFlFNGNSLTZkMnBwRXpDV0RWc1NxMUxHRmtuMjlTSldXUzVnZTgtMnJzQVNkM0V0QVFMV2F6ZWJtd1ZsTlJqU0lhVjRwcVRRZHBMUzZ6bTQwQ0h5b1YyQndOejRJM0E1SHNueUJYdGJURjFWbjJSS2RuYThIeWM4Q1E5WjJtbERZdjFtU0twMXFYQjhsVVhiRWFiYzc2OVFRODE3V01RVTYyX0pXMWIwLVZCbUpmejdjR3Eza29kNEF0cGtIR3VpYjEwV0c0MzdUQjR6YmtGOHAyOTNyOE4zTkdMaWc0TlRtb1lvckxka0tsMWpjMm5XU1R3cTNoSGJEdFlMd0RlbnFfck1pS0lLbnR6YkFHejJROW5lN0xmdFVOSm9CQnFKZUdfUWhHUHJmSTk5M21OaGxrQVBlRl9UdUxzbXhrNU4yVXVvOE9GdWIyYTNFc05Wa0xhZlZWWQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "58c07cf6e033",
+    "publishedAt": "2026-12-16T10:16:00.000Z",
+    "firstSeenAt": "2026-12-17T05:33:17.986Z",
+    "title": "Hong Kong Presses Brokers to Guard Client Data as Leak Reports Jump 51%",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbW5GQ1dkRGhvWmFzYVc4T1ZjRnVCUEpVdWZvdURheHVHcmVOME0xdXBTQTg5dVZ3R2RXVUlqLXBTR1c1TFJ0ZTZ2eS1RLVRnSGhuUjNGTldKSmlhazVJQ2c0V194cEpxQVpjNW5wR2ozQU1uVkYxeXhVLVo3Q1NzTGFUbm9jWFJsZGFJd1RXUW9BZEQ0LUZRMHNFam5Tbld5MVNzN1ZlVXd2WmcwNUdqRWZEa0UwaVAwUDlrSkxCZlhGd1EwSGJGZW82OGVVNVhIdXc?oc=5",
+    "source": "TradingView",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
     "id": "59bf9da454f2",
     "publishedAt": "2026-12-16T10:15:00.000Z",
     "firstSeenAt": "2026-12-16T11:37:44.357Z",
@@ -27,6 +216,26 @@
     "industrySubCategory": "Schools",
     "breachType": "Phishing / Scam, Hacking / unauthorised access",
     "compromisedData": "Phone numbers, Email addresses, Credentials",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "China Labour Bulletin",
+        "title": "eClass cyberattack hits about 50 Hong Kong schools, including St Paul's Co-educational College",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVjMzbDcwTWtPYUluUmhGTkpnMjBlaDJaWmhLdGpwc05DdGdWZE8zclBvMmRjX090aThaRk9SWlgzOHNxek04OVdJY3NGdFlLWDg4djY5Rm1vazZtQjFFUkdBT2xtZ3JTRU9QRDlCbXJCUUpVZm54YU1QbFdJck0wejM3REhjWHJMLW53dnFaS203TEMwSlA2NDFDSXhhVWkw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "c91fc3d48a09",
+    "publishedAt": "2026-12-16T09:50:00.000Z",
+    "firstSeenAt": "2026-12-17T05:33:17.986Z",
+    "title": "香港擬修例設立強制性個人資料外洩通報機制",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03Ul9tMjU3UWo3OHQ2ZUhwa0hHRHo1aFBuS2NFeGFCbDFaWFFoMWU3b09lX0hqdjNpQU1FMVEyQllIS0hFZ1A1b2lVRktQY0t0UXFNaFFJa2x2RlFWWm4zQkptU3J6dktUS0FmSFN1bw?oc=5",
+    "source": "www.hkcna.hk",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "香港擬修例設立強制性",
+    "breachType": "Data leak / exposure",
     "severity": "Medium"
   },
   {
@@ -43,6 +252,19 @@
     "sectorCategory": "Education",
     "industrySubCategory": "Schools",
     "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "267d066b0bc7",
+    "publishedAt": "2026-12-16T09:15:00.000Z",
+    "firstSeenAt": "2026-12-17T05:33:17.986Z",
+    "title": "香港擬規定個人資料外泄48小時內通報｜eClass有望周五恢復服務 12月16日",
+    "link": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPZkpZdzRQWE9ValZmZGxQbFJCbVBtenB2a084cWRnZVpaanFzR2RJMmZHSnpiXzg0eTVubDB3VElodjFlZDREZTdxcEg3d0hxd0N4WG1Ea3pTc3hnci1BbGN2XzdOS0wxU2g1Qldhbmt1SEF0ZjlaM2VUZm94U0xSYVluVWtwNThmNmJlYmNSTWlyd1VyRTBGVS1LSW13Mk00emc4d3pENWZGT3ZUWnlOMXk5amItRE1oblREMkRIY0o5RW9TemdoN3V0OWs4a0hicTVWcjNLYUdhTElEaWdBb1FUTTRiVmhWMDk4NENOQ2tiT0ZMRnRWVUoxSlRxb2dpczh5NE1maTQwM3prSUQycW9kallXRWM5cUlxVVVicVExbUZ4QjZQWXhjUzY4T2JUVEZTcGtOMVBLUWh6M1JBWVp6OWl1dUlIQjlaQzZjWEh1Z05ONnh5RnhqNURPaDMyMllzYUQ2T0pDVVVId3U1eGZZOHZfMm5RZVJOV3g2U24teUlXTG1VZUZLZDRZZmhPb0toWktfSENZUmNVX0ZraFVPU2QtZw?oc=5",
+    "source": "堅料網",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "香港擬規定",
+    "breachType": "Data leak / exposure",
     "severity": "Medium"
   },
   {
@@ -197,12 +419,15 @@
     "id": "e62969e615e7",
     "publishedAt": "2026-12-16T04:55:12.000Z",
     "firstSeenAt": "2026-12-16T11:37:44.357Z",
-    "title": "Hong Kong proposes 48-hour data breach notification rule with fines up to HK$8m",
-    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTTBqekFqNzN2eG9LVWtBekpDQUtMcXRoeTVKS2swUHJ6VkNEaUh6cldBaFpITmJfeUNxckpHc1VfazZSY0ZyV0pzY092Uy1Uakg4cnVhbVk3TUFfOFV2MlI3QVhhb2otUmNUbDFiOEM2ZUpjaEx2T0pGTElWNDFOZGdIdHM5SDFGLWZNWFlMYVI0S0MyZ2ZhX2dUcGhfVWZxbkNfa0EwWG1INlFwbENkdWMxdlNPNmdBMUtMcXB2SlhReXZybGpLN2NCWGMwZ9IBzgFBVV95cUxQTTBqekFqNzN2eG9LVWtBekpDQUtMcXRoeTVKS2swUHJ6VkNEaUh6cldBaFpITmJfeUNxckpHc1VfazZSY0ZyV0pzY092Uy1Uakg4cnVhbVk3TUFfOFV2MlI3QVhhb2otUmNUbDFiOEM2ZUpjaEx2T0pGTElWNDFOZGdIdHM5SDFGLWZNWFlMYVI0S0MyZ2ZhX2dUcGhfVWZxbkNfa0EwWG1INlFwbENkdWMxdlNPNmdBMUtMcXB2SlhReXZybGpLN2NCWGMwZw?oc=5",
-    "source": "South China Morning Post",
+    "title": "Hong Kong mulls mandatory 48-hour data breach reporting rule with large fines, amid surge in cyberattacks",
+    "link": "https://hongkongfp.com/2026/12/17/hong-kong-mulls-mandatory-48-hour-data-breach-reporting-rule-fines-up-to-hk8m-amid-surge-in-cyberattacks/",
+    "source": "Hong Kong Free Press",
+    "summary": "Hong Kong authorities have proposed a mandatory data breach reporting rule with a maximum fine of HK$8 million, or 10 per cent of annual local revenue for companies making more than HK$80 million a year, following a surge in breaches since October. The government is planning to amend the Personal…",
     "status": "Unverified",
     "type": "Policy / News",
-    "organisation": "Hong Kong proposes 48-hour",
+    "organisation": "Hong Kong mulls mandatory 48-hour",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
     "severity": "Low",
     "relatedLinks": [
       {
@@ -219,6 +444,16 @@
         "source": "Latest news from Azerbaijan",
         "title": "Hong Kong proposes new data breach reporting rule amid cyberattacks",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYUpKcDhXd1BfNXQ2Y1B4ZlBqUk9jNGhPblh6Z1VMV2NVYzd2aTU3REU2WU9hdWNLc1htYUNGb0xFTWNIZjNoQkVrc0liaGZKNFRlMzQtM2lHdi10T2JEWHdhVE9TR2tBQ3pmamh5d3lCdFU5YXBDbDhxczFQMHNRcUdQZ0l4VEc0Q28ybFVkYzJjZw?oc=5"
+      },
+      {
+        "source": "South China Morning Post",
+        "title": "Hong Kong proposes 48-hour data breach notification rule with fines up to HK$8m",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTTBqekFqNzN2eG9LVWtBekpDQUtMcXRoeTVKS2swUHJ6VkNEaUh6cldBaFpITmJfeUNxckpHc1VfazZSY0ZyV0pzY092Uy1Uakg4cnVhbVk3TUFfOFV2MlI3QVhhb2otUmNUbDFiOEM2ZUpjaEx2T0pGTElWNDFOZGdIdHM5SDFGLWZNWFlMYVI0S0MyZ2ZhX2dUcGhfVWZxbkNfa0EwWG1INlFwbENkdWMxdlNPNmdBMUtMcXB2SlhReXZybGpLN2NCWGMwZ9IBzgFBVV95cUxQTTBqekFqNzN2eG9LVWtBekpDQUtMcXRoeTVKS2swUHJ6VkNEaUh6cldBaFpITmJfeUNxckpHc1VfazZSY0ZyV0pzY092Uy1Uakg4cnVhbVk3TUFfOFV2MlI3QVhhb2otUmNUbDFiOEM2ZUpjaEx2T0pGTElWNDFOZGdIdHM5SDFGLWZNWFlMYVI0S0MyZ2ZhX2dUcGhfVWZxbkNfa0EwWG1INlFwbENkdWMxdlNPNmdBMUtMcXB2SlhReXZybGpLN2NCWGMwZw?oc=5"
+      },
+      {
+        "source": "Hong Kong Free Press HKFP",
+        "title": "Hong Kong mulls mandatory 48-hour data breach reporting rule with large fines, amid surge in cyberattacks",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbUd2N2R5cXB3ZmFFcnVDd1M4c0l1NENaaW9vT185dTdHc0J3Tm5KdXZIeG1zZDM5SVpBN1FHQnVHeFVaNmR6SE5oQXEzTkJPdW9MTThUUi1Bb01wOVUzRlpLX0lWVzBUZnVYUDRkeDNnR2RqMnFIUzBzT05xSm1QSVdjd1E5TTdXb01Pc0wzRVNMY2ZEVnl3VnFGVFNiWjNxNFFWZUdTQ1dmRjNBVGJ3WDJMd1BQUHhLSmIyUjdITE9uajNXTC1nSGxSdFNPQ0M5VFh3dGd3?oc=5"
       }
     ]
   },
@@ -234,7 +469,14 @@
     "type": "Incident",
     "sectorCategory": "Government & Public",
     "industrySubCategory": "Government",
-    "severity": "Medium"
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "South China Morning Post",
+        "title": "Hong Kong firms must report data breaches within 48 hours or face hefty fines",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbV9xUkx3MXkySDJ1NDF0RXJ5aVBjM1l2WFk0WmJRZGF6ZjZkcVo4bzAyeGtNUTlIempjQTF5VXR2WU9NX2plQTBHaWVCUXRRR2l6V015Q3I5VjBZdnJoVEZmeEk2Y28xWFltVWxUMmE1ZHltM19RWEFBM2ZxU0xFOUd0YndacnI2MFpKZzVLdkRldWMtMUhYQWNkQVd6bUp6VWFLSEtJUVFzdFFueV91ZzhtcGsyTy1TY0dhYktBVGd1NFNOM3pJQzlQS0xnd9IBzgFBVV95cUxQTTBqekFqNzN2eG9LVWtBekpDQUtMcXRoeTVKS2swUHJ6VkNEaUh6cldBaFpITmJfeUNxckpHc1VfazZSY0ZyV0pzY092Uy1Uakg4cnVhbVk3TUFfOFV2MlI3QVhhb2otUmNUbDFiOEM2ZUpjaEx2T0pGTElWNDFOZGdIdHM5SDFGLWZNWFlMYVI0S0MyZ2ZhX2dUcGhfVWZxbkNfa0EwWG1INlFwbENkdWMxdlNPNmdBMUtMcXB2SlhReXZybGpLN2NCWGMwZw?oc=5"
+      }
+    ]
   },
   {
     "id": "6e4b195034c1",
@@ -393,6 +635,11 @@
         "source": "堅料網",
         "title": "香港作曲家及作詞家協會遭黑客勒索 私隱公署指涉逾4900人會員資料",
         "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxPOUMxakxWT3d5WXlfSDdlc1AtTFNmelpVclVSX3ZaWFZLTnVPWVg0YnFpR2h4MnFfNURiQ1ZONVRtYUdqZE10dDhvRy1LYVJscFRRMGJxbG9McDZMOWx1WGdRa3kyYlp2dkJFd2JxNnFCUlA4VFo5VlEzLVZDQjdvcEZ2V0pGdTFsZWtETnF2LTJ6TzlkeTFpZ0dSUmNmcU1LMnRvSXFwVzRNdXowX0lqengtV3UyWk5hWi1fZWt5RHFUaGdNS2lIREh2RlJfbnZkb1pmOVcwbGlTV1F5UkZqNWVYeDFLRWJGOTZLNmtuLWVOaHo4RnBzT0xRdEtfRGxGOW9lZlhqZGk3X01naW5zNk91TTlXQml3ckNnX1JjTHhhb3pPQTFyRERuTlFMUU10QU1maGJzMHBJZnZwYVhtYnZFUndXQk1DUkhOUWRfcjZ2dElmNzhfVnJla1h5eE1RWEJzWVExMWRFN29RS3YyZWp5Q3FyOHFDRWFOY1RBc095R0Q0NGp5R3lnbzZMYXhFSHdwRWoxU3Nncy14eDJNb3hvV01aVVVBMW5GWWthVnpOMU9UNGUtbFAwYnBhbEdmX2F5QlNIcUw?oc=5"
+      },
+      {
+        "source": "堅料網",
+        "title": "香港作曲家及作詞家協會遭黑客勒索 私隱公署指涉逾4900人會員資料",
+        "link": "https://news.google.com/rss/articles/CBMi-wRBVV95cUxQZG81UnZhdTlsWUp5ZV82OEpDNFQ2VXVLWFJPTnJXWGxlSXFXNUozb0ZXTFU0VVVCOFNNek1Cc0pUX1IxWHhCU2tHUWJYSTVNeDNPbzctYm16azFGR2Z6SEJ2WVRua1BJLXFGTzJlOWFZNGJOeno4WnlZc1k4OG95R1hjMWxfY3hHSGZxTzQ1OHQ3d0R3SU9WWVZ6Skg4UldiUUc4eHVhN2Nyb0NSdkc5OV83QnFxTlRfajE3QUxDZ0ZqZ3hTbXVlR00yRnRXVThJZ3gydHpRZ2dIOUFOUlYzM0lEaURtRFlsMUMyejdfTG40dll4U2I1NHc2YWd5R1c5MkRWc3dFVWJ3N0ZVNHdBc2hrVHRQYUlYTlJxNXJRUGU3MkdXV3B2RDc2S1JYSkhjNTMxc0Uzc2tmQjJNWDloMVF1b1Y0ZWRzQlJnZ05OdW9IcDF6bVJhQTdSbFNNcWUyc0cxczRScER1UWJUbEZ5Yko1ZnM1UTFpTDlNa25YdWVEVHQ4Qkx6Ym95MUUzb1k0cktsU0FsbmQyTElkRUFHcEVubmxBVzU5aVFrUjkzblIyVjJ6U2RCS2FVdjhnTmFDSUhBcDBjZXJzUVV0QWJpNFg2U2U2dTE4Uy12bXJjZDUyQW05X2NqalhMdVJhYndyckNLM3pHNzExNDhMZUMzU3dqRWZHT0hqenpYRnB3MlM3X1NKTFhYdXFXR19VU0wzcGxyNkw4NUNXMXFxV2ZHWU10VGdFbXdhUDdjTmxpeDlKRjNBVlVxT1BOQlhWUk1JS3pzNEpzbDMyYWdwTUFRejdSV3M2MkNPU2Q2Q1ZCSEpJOTdfVHdvSDJGSQ?oc=5"
       }
     ]
   },
@@ -477,7 +724,14 @@
     "status": "Unverified",
     "type": "Policy / News",
     "breachType": "Data leak / exposure",
-    "severity": "Low"
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "TVB",
+        "title": "香港首11月有約167萬項網絡威脅情報 接獲345宗資料外洩事故通報",
+        "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxQMWt4cXpOSWJOeFZlUE9mbE9PNC1FOVNMMzFyTW0yVlZTVC1JbUloalRBbFktbklPamMyN1RKZ2JzTjAyNVJ5cjlGUm9TcjFBMFpRRXNPc2hBUlNVTjB2OWJQRXUxUFVmUGIySExDcVVRNlI4dlFrTmJBLTY0SGlzR1VJOFNtd01uVk9lcV9DS0oySm5Wb045ci1lTHM5b1BTNVF6UHktZ2dRMlpKcVdOcnNURmhqdUk0cHNjN1FHU3V3SmJVRURKX0VqN21jTzZZNWtNUmpHcWFlZHhhd0RITUdVeHZrdnNBUlI5Z084WFhpSlplWV9uYjVrVDh3RkdLYl9KRm5tT2dTMzVfcDNlRUlhOFdqNEl2WnkyTTdCaldBTm5PX2xOZ3dfVzdLcWRPYlIyUGNiSVVXTFprS0F0Rl9oZGRjSy11dEJRVER0X3kzUlVqRWlsUDBXckt1ZzJyejlveVZ2Vi0yOFpxOElOMnI4WkN5a2I1NEtMczR3?oc=5"
+      }
+    ]
   },
   {
     "id": "578f2d19eb60",
@@ -1276,6 +1530,11 @@
         "source": "AAstocks",
         "title": "私隱專員公署:位元堂個人資料外洩或影響逾42萬人",
         "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZmFEdjlGc3RQSjJjeDdIQnhwNHFLYnY2Y3dsaFVIUWVFcTZ2NGRBLUlZTWpSdGRNTXU2el9VTloxOWtjcFYyVEVpNjY0a0daRHFFRGEtTkphVU1hOUstRERmby1WMmlPX2k0QnpfREJ4ODlzUmFmZVk1ck5TSkFIczh6eUpfdzA?oc=5"
+      },
+      {
+        "source": "信報網站",
+        "title": "私隱公署:位元堂個人資料外洩或影響逾42萬人",
+        "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxQczFzYzMwSEJGeVgwbjVPUWVIUlVNTi1wZ3RiUk5BYUZsVmg3bUREblpZQ1BfMXUwTVB4M0dPZjkwbS00MDNhWm9jUEFCLTgzMFVWWEtGXzY1czhVUkFnalJ6WmZKeWhUQWxiRkE0UTNJd2VTeGl3OFNOVWE0TmptOU5lVHZYbkdiamhCeDFnZ1dISElwbGk5cVFxdWxUUnRDWERCbUhLOXI4X0xFcTlBbXg5YmhtMFVSbUhLRlZXb0s0V1BXeGdFNUJXajMxTFJ6U182VWlYdlhWaGhzcXE0dkV2bVpXRm1BWmJ4WlphcDV1QkVXRkdpZVFiUVg1MUlQWFdqM1pGXzhUR2RMMDNuS0NfX2tPZFh3U1pKck13OFQ2NmdUdFhMVEhnaFNyNUUzWDVGRVF5ZzIzVlNqOGdGd1oxYkNTcmszcDNGYWFxR3ZNZw?oc=5"
       }
     ]
   },
@@ -1353,7 +1612,14 @@
     "status": "Unverified",
     "type": "Policy / News",
     "breachType": "Data leak / exposure",
-    "severity": "Low"
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "TVB",
+        "title": "位元堂發生會員資料外洩事故 私隱專員公署指約42.7萬人或受影響",
+        "link": "https://news.google.com/rss/articles/CBMijwNBVV95cUxObC0xM09MRVRQVlFKSGVFMEFCazhjVklSLXlkTHpNTlhqTjdCekJUOUI1NTRvUnRvU0JKMzBOa1NVbkJBamtEU0NUdGZXNWpBaUgycnBHdXhDVURyYTVjYmNTUWs1ODVQbEIxVzlFSXBNdXJ0Si15b3AtazA3VkZoT0ZoT3NxeUpKaHFQY3BXU0J0a25JUnFoTW91UDZ5NDBUdTFZaXhyQzlSc0o2QnkwNDdjUnVvTXNwRkZRNEg3M0MtcUhBcHJXbTRMZ2JOME5ZSnM1cnZHOWhHX01MZ0R3VVNXN3ZCUmZtVzgxQTVXa2dFSzhUMzBid1JiM1N6ZHl0bldyazJCWDREQXhiR0NubG4xWXBkZDhybDh3OTNVd3VLTVZyS2JlUmdZY2pXOE5mbFhUeG1WMkhUNm9PdHV1WlkwQUFoZGRXenN5S2U0VXMxcFpZTTU4MjBvNEprZkExeVU2cmxOdjY0SEt2SjZhbEg0OEZSMWwtQzUydVZSR01laTd3VnpMM3M3ZG9CeW8?oc=5"
+      }
+    ]
   },
   {
     "id": "89db5b34eb03",
@@ -1650,6 +1916,11 @@
         "source": "South China Morning Post",
         "title": "Unauthorised UK ATM withdrawals from Hong Kong accounts not cyberattacks: HKMA",
         "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPS0JydW45ZTIxNUVsTDFXSmh5VndsbzNqcG1YVzVPWHUtV0pSdHVrZGRPd25LZExFRUVETjdwWEtNSXByOWh2eTlKSGoxb3dFOE9mZG1qM3g4Q0ZHNDYzMFNTMXFmeWtWdEtTOVF2c2U4Wk91M2V3TzIyd2Y0NmxEOV9YaW1ZcmNkRGRzSVhuU0dxS2tyQklBbWV2TWpDbmN1dWNXcXhIMlQ5YjJqS3kzalcyb3dna3FsbTNJbkVUWkl1U1IxR1JqbVQxY0d0eUw1c2Q4d0hB0gHWAUFVX3lxTE56bmVzeFdZdVM2MU5tQmpNekJtZDFZWERDaDRhQWpLazZfcXdqYkxtYmZPVUxKamlqNktjelhLWEZReUFNYmVJRlN5bzZwUkJobUZZcnRFRXFKendpWk9Cc3N5NmkyUGwyTk9oRmlSd3M1WjBxYVdYMFZiSGh6bWEyeXo5V2RSUnpFQzQtMTJ1MmdwSmNtNHN5RGZkTG1RVXlyZzYxMUFnLW1DRmtxSUM2M2RIeVc4Mm1QX3d6dU4xdmVrMVdSWlpMeS0tV29TSzVHZWZZMUE?oc=5"
+      },
+      {
+        "source": "The Star",
+        "title": "Unauthorised UK ATM withdrawals from Hong Kong accounts not cyberattacks, HKMA says",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTVozeEJwVDg0V3hFalFGS1dueFZYclBFTXZPN1JLSUcxQ3pkOWZqQUhjM2VrVjZ2SjFXVXZuVnJCWnA1T3VyOHpFUEFlOTd5YjVhRENiQU5OZ1NRTHBFMmdGMWZLd1c4M0VwN1FhQWxiODVlTkItM1NnYVk1Q0d0Z2tmNXdBT2x2Mms1THNHN3J3OXBCeVZOWFNrX3kzaHB2QVN3V0RCU2hXQWh4bERGazhoaWdNY2tiQnEzQ3NHMEJWVUExQ1djNC1LLW9XZlk?oc=5"
       }
     ]
   },
