@@ -1,5 +1,174 @@
 [
   {
+    "id": "fbdeda5a0b94",
+    "publishedAt": "2026-12-18T01:13:59.000Z",
+    "firstSeenAt": "2026-12-18T04:57:58.328Z",
+    "title": "Hong Kong insurer Blue Cross halts online, app services after detecting cyberattack",
+    "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378539/hong-kong-insurer-blue-cross-halts-online-app-services-after-detecting-cyberattack",
+    "source": "SCMP (Hong Kong)",
+    "summary": "A popular Hong Kong insurer has suspended all online and app services as a precautionary measure after discovering a cyberattack on its computer systems, while noting that no unauthorised access to client information has been detected. “We take this incident very seriously and have taken immediate…",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Hong Kong insurer",
+    "sectorCategory": "Finance & Insurance, Telecom & Technology",
+    "industrySubCategory": "Insurance, Telecom / IT",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "South China Morning Post",
+        "title": "Hong Kong insurer suspends online, app services after detecting cyberattack",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNlZiRTFBdzJSa1hmbTRvRTJaaUYwZ2h6Umg3ZlNNZlN4a1NpWDBzanc5Q2pqa21rRGN3d19BZnJzcEt3ejB4Z3VoR3FLYVFtVFNTcVZDRkotalBBODYybFYyWUdhTzJPT0FmMTV0N0hpWTRRNTdoWUdLOVdtWDVyUnUwVmZRQWJQNS1nRWY4bDJGVHlYWWRxTnlJTmtwZm0zR0FLTXhWY1RsWlNqSG8td0gxMzFObWw4QmUzRTgzLUs4cEozUVhGRlEtc01PTUlNWDZKNXJCczFLUUUzMEt0VW1n0gHiAUFVX3lxTFBscG1ldTc1UFVDU2tZbUZhWjV5Mmx1Nkw2a3dyYWk0MmVTTkNKMW1xQm5XVEt5SXJxQm5JYkkwZjVUREVkVkwyLXhxOWotTTlrWV9oR0M2UDNLOWFpejY3aUFJdncxZFZfeXQ0U1Q3ZWNWeEVlWkM5T2J4aFIwSGtUeDBHZkY5WlZ4dmtFS2NFdGV1b2tBQVB2c3BGeUdoemRHZTJrLXd1bGJZeExERnVZWUEwaDdNLS1URWZRTEVCZXBPVXdmSFFVSFQwV2Jjb1plSnZjcDRCRG9sWlVwLXFUM3c?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "615f56f04de0",
+    "publishedAt": "2026-12-18T00:30:08.000Z",
+    "firstSeenAt": "2026-12-18T04:57:58.328Z",
+    "title": "Keep calm and verify: how to guard against scammers after wave of data leaks",
+    "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378528/keep-calm-and-verify-how-guard-against-scammers-after-wave-data-leaks",
+    "source": "SCMP (Hong Kong)",
+    "summary": "Scammers are already using freshly stolen personal data to craft more convincing, targeted swindles, experts have warned after a spate of cyberattacks, urging Hong Kong residents to pause and verify callers’ identities before responding. Their warnings follow a fresh wave of online complaints from…",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "severity": "Low"
+  },
+  {
+    "id": "5d05d47a6660",
+    "publishedAt": "2026-12-17T22:20:08.000Z",
+    "firstSeenAt": "2026-12-18T04:57:58.328Z",
+    "title": "Hong Kong WEEE·PARK Donation System Hacked, Involving Data of About 6,700 People",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zZ0V5cm00SS1QTXlfUkZHSDd3NTA3VlpEM1h1ZnNuRFNOMHB4bHNWcmY1Z05oMXFOQkxoaFBFV3d2VEl1bzNRaUs2eENlcW5yNEoxRDVCR0ZBSXhWWmpia2U4RmFsbGFo?oc=5",
+    "source": "TechRitual",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Hong Kong WEEE·PARK Donation System",
+    "breachType": "Hacking / unauthorised access",
+    "estimatedAffectedCount": 6700,
+    "severity": "Medium"
+  },
+  {
+    "id": "d06e08407857",
+    "publishedAt": "2026-12-17T14:57:34.000Z",
+    "firstSeenAt": "2026-12-18T04:57:58.328Z",
+    "title": "藍十字保險遭網絡攻擊 電子平台及 App 全停",
+    "link": "https://unwire.hk/2026/12/17/blue-cross-insurance-cyberattack-online-services-suspended/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=blue-cross-insurance-cyberattack-online-services-suspended",
+    "source": "Unwire.hk",
+    "summary": "友邦保險旗下藍十字（亞太）保險有限公司公布，電腦系統遭受網絡攻擊，所有電子平台及應用程式已暫停服務。公司稱暫未 […]",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "藍十字保險",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Insurance",
+    "breachType": "Hacking / unauthorised access, Data leak / exposure",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "香港電台",
+        "title": "藍十字保險稱電腦系統遭受網絡攻擊 電子平台及應用程式暫停服務",
+        "link": "https://news.rthk.hk/rthk/ch/component/k2/1881954-20261218.htm"
+      },
+      {
+        "source": "香港文匯報",
+        "title": "藍十字保險電腦系統遭受網絡攻擊暫無資料外洩暫停電子平台服務至確認安全- 香港",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05ZEhCYV9ucDZGZ3k0Zl80anhUUXliaElDYzhUZGwwLU9yWUl0UkJOTzVXVXB1dUdPYXZadkhPc09HQVBROXNQVnR6TVFJYmVDRERlTmljcDU1LWNjMVUwYkJ1M3NUWWhRNjZPalVlYzQ2YWgyVTdJ?oc=5"
+      },
+      {
+        "source": "香港文匯報",
+        "title": "藍十字保險遭網絡攻擊│方保僑：保險業是今波攻擊的重災區- 香港",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oNTJKdVJPdlB1d01EeVZqaWhrd3l5cTgtUnMzM0UwdnZQR2VlNHR5TUx2U3QzNHJ1VnVaN0NyLUxNQzNUQXc1cm16Q29xZE1kOFFKd3hKcUdsdDA1TFE4VFl2VnlfS0IwbF9BdXU2YnJoSjhGdl9R?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "7dd4e4825662",
+    "publishedAt": "2026-12-17T14:04:48.000Z",
+    "firstSeenAt": "2026-12-18T04:57:58.328Z",
+    "title": "Hong Kong urges stronger collaboration as cyberattacks surge, breaches rise 76%",
+    "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378521/hong-kong-urges-stronger-collaboration-cyberattacks-surge-breaches-rise-76",
+    "source": "SCMP (Hong Kong)",
+    "summary": "Hong Kong’s innovation minister has called for stronger collaboration to fight off an unprecedented wave of cyberattacks heavily targeting the financial hub, with the privacy watchdog revealing a 76 per cent year-on-year rise in data breaches. Amid those rising figures, Ikea said on Thursday it was…",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Financial services",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "South China Morning Post",
+        "title": "Hong Kong urges stronger collaboration as cyberattacks surge, breaches rise 76%",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTXFhNW05QUxlcTFhTFZoMFVndExoODNzZGhHRTg2aTE1N2ViUGwyVDJtZkdRSldsaVM0MVg4WWNXb1hiS29YYWNpZExHZ3Q1SngxX3FOeUV0RmN0Zmp0dDFKc1RfX1J5VTJVbzc2bW1aaGtxWVlTcWt6YmEzY1lWamh1UHBXM285Wk5TbW5ram16eWU3VkJzd2NKaTBHbXNUN2NyeUU4ekQyaEFYQUtQaFR1M2F3NE9qcEIxZ1pPQXFCcGdvbkZUZWo3X3dQMG1UMkVTNU5XY9IB1wFBVV95cUxQdTg4Q1pjQXg2UGxiemRBNFlqYzMzMDZYR2RDWlZlNFllRlpWVnJTb2JFajhQb3JZWFItcVZCR2xrS01na00taE1kdHdPeERZa1pKbWxZLXlzdVJDNmt2Wm0xc3huejg0b3NKbElTT01Wbm83Vkk2cThPRWUtcm5BWVc5UnBoLWRENTAzUkhKXzNxOTMzSEtHRjNOUlF0Z3daSld0SUdkTFRkYmluR0pSWUlaa0x5M1V6ZVJBVnRkYkZrbHZzdnZUTGdfRy1PYkVFSnFjelZITQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "a0a5015c8ac6",
+    "publishedAt": "2026-12-17T12:21:45.000Z",
+    "firstSeenAt": "2026-12-18T04:57:58.328Z",
+    "title": "海馬牌系統疑遭入侵約1.8萬張訂單資料外洩- 香港",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB5N3M4SWhIaVRCN3B5UXJkTzNaRVhYS2wwTHdUa0JQbk5OYmozVHBudkNnRWdlWjh1Y010b05Ebkdkd19aRnpTaklqSzhYOTZTcTlwWmRqVTFBWXVPaHI3THdqcDMxZEVVS1dxUmQzSEhFa05aMl9Z?oc=5",
+    "source": "香港文匯報",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "海馬牌",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "巴士的報",
+        "title": "海馬牌網站系統疑遭黑客入侵 私隱公署循規審查涉1.8 萬張訂單",
+        "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQRmdpQVdERTNBTmNVMVhQQ2NLWG5Bb3hwTHZrYmtTSUV3NldDVmctRzlidTVYVUNCTUxMRlZjYmp1cWRzT2NvcEVXSTRuajJPeXFaUUgwaTBPY2lOX0dlaDJsRTlEc2ZFc0tsOVNRYTRQWVVKS0NsaExKZkQ0SkZhMzNROWY4QXJaSWI2N0EwejVxdlUtMDVyRzM2VnRma1FieDgzdDBOalV3MldxYnljVFVUeF90aXZHd1FxQjhEb1hRUXZqV05uT190a0tMak1YUTJHaENsRzc2VlFQcFA1NnBMV0F4LUI3RE81YmM1WVdlc29YMVh3NDBTMjdia05kTE1qdkJyNmszSTdIM0FGdWdyWVBGRno3eW02NlJfdU14ZzlvV1FXdnUzUVZHaE9sWC1LWTNuX0NLQUw2RV85Vm1LTGRkbXdabzNYMkNJaW9hQlNIaGZNR1hWZGdncHpiR2dMeXZKaENuT3BabTFpdQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "2c742dedaaec",
+    "publishedAt": "2026-12-17T10:32:36.000Z",
+    "firstSeenAt": "2026-12-18T04:57:58.328Z",
+    "title": "科大發表網絡安全韌性行動方案 倡AI強化網絡攻擊防禦",
+    "link": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxPM0RkZ0lFdXJDUnoyQXcxMk9lRVVwcE5lVUtDdGdtZ0JCSVJ2c2pXRjIyZFpaZWRNOFlfTHFuWmJWbmJ1R2FDNWk0aV9mREUxLUh5enFKeTNldTZfbFhTTjN4RmVoNzlnb2E2TjZUZE5YeHJIS2QtaVo0WFAwT3Z1Z3pXOE03bXJwVjN1dUxkWExCbEZYLVhPeDhJRTF3SW1UT3BvWGE2MUdIRUVBenBVRmw1c0VLQjlYV2tOeW80a2Jsc0hLLXUzVXF0WTFFdlF2UEpiMkw0THpSVHUwWHY1R29mZXRwOGRSM0VaZHJpOGRJbUFYWHZwOEpqN3R5OE1GRXRuNFlfRDZyeGRHZGlRVnV0OTJrSDRVVDFURjBfanFHaDZxaTh6bjZhblQ1SGJxYzBwR2VFZ2dYbXlsOHhueFd1cWVLY19GakpoSlB0c0ktVFdkUlZma1lGV0JMVDBJZVctcHV0SzBMZnZTM1B0TERCb0RjSVBXLXc?oc=5",
+    "source": "信報網站",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "organisation": "科大",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Higher education",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
+    "id": "a6860f63baf6",
+    "publishedAt": "2026-12-17T08:48:01.000Z",
+    "firstSeenAt": "2026-12-18T04:57:58.328Z",
+    "title": "St Paul's reports eClass breach amid Shue Yan hack",
+    "link": "https://news.rthk.hk/rthk/en/component/k2/1881897-20261217.htm",
+    "source": "RTHK",
+    "summary": "The Office of the Privacy Commissioner for Personal Data said on Thursday that the personal data of around 2,800 people at St Paul's Co-educational College was affected in a cyberattack on online school platform eClass. The city’s privacy watchdog said it was informed of the data breach on…",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Higher education",
+    "breachType": "Hacking / unauthorised access",
+    "estimatedAffectedCount": 2800,
+    "severity": "Medium"
+  },
+  {
+    "id": "e6f460c76568",
+    "publishedAt": "2026-12-17T07:14:14.000Z",
+    "firstSeenAt": "2026-12-18T04:57:58.328Z",
+    "title": "‘It felt like genuine customer service’: Ikea scam calls spark data leak fears",
+    "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378446/it-felt-genuine-customer-service-ikea-scam-calls-spark-data-leak-fears",
+    "source": "SCMP (Hong Kong)",
+    "summary": "Ikea customers in Hong Kong have complained of apparently tailored scams in which callers accurately cited their order and delivery details, fuelling fears that the retailer’s customer data has been leaked. Residents flocked to social media platform Threads on Thursday to share their experiences of…",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Retail & Consumer",
+    "industrySubCategory": "Retail / e-commerce",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium"
+  },
+  {
     "id": "dac1f07667e6",
     "publishedAt": "2026-12-17T03:36:30.000Z",
     "firstSeenAt": "2026-12-17T05:33:17.986Z",
@@ -12,7 +181,7 @@
     "organisation": "樹仁大學",
     "sectorCategory": "Education",
     "industrySubCategory": "Higher education",
-    "breachType": "Data leak / exposure",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
     "compromisedData": "Names, Phone numbers, Addresses",
     "estimatedAffectedCount": 7700,
     "severity": "Medium",
@@ -31,6 +200,41 @@
         "source": "香港01",
         "title": "樹仁大學網上表格系統資料外泄 涉逾7700帳戶姓名地址電話等資料",
         "link": "https://news.google.com/rss/articles/CBMiwANBVV95cUxPZUpMWUlfNVN2b3hIWFBFNlhnV1gwZFFiV0p5WnM2YnFLem92LUttR3VOR2cwNXIzOFRjendiVU5zczFUWDV1SVpkWnRSOTQtR3ZhRXlJY09Nc1VTNURCRGRNYUF2Qy1NMzdES0tmSk12eXJxeWg1SE45SE1faVlKRW02b3lqX2NJdlotQW81amJzZkp2T3F5UXRtR05yZnhQRzZuandRbTU4YlZWRzd0MUxEWHZXaFJpYndQc0FoNmVvOERnZnpnYjlSUnJ1aGtPbDh6M2ZMVTVMc0hHM0EzVkNESV84ZDNvVElqTjRJMEVfb0RHMkJiSC01NjRMb09ITUxRaVlCb1JaRzF6aWdLRFVDeE1sTmJjdlpEWG1Jd3ZBOEl5UDhCbmRvdlZqOVJtejZpM2pzLVY4LXFzZUt0SmU4Nk1tOFR3TFZHZ0x5UlF4UlRvZUlQU2hpYkRScmdMQ1ZrVnAwWlhCMkdrNGNUYTJMNHlmY1o3S3h0Z05ieHN4R1U4U2dCQlI0a2dZUTVzWnRxNG1XdUFLbFlGVEY0UENJYUFSNURMbGpZUDZhRnRyMDRidld6UXhVRC02dEJw?oc=5"
+      },
+      {
+        "source": "Hong Kong Free Press",
+        "title": "Personal data from over 7,700 accounts leaked in Hong Kong Shue Yan University cyberattack",
+        "link": "https://hongkongfp.com/2026/12/17/personal-data-from-over-7700-accounts-leaked-in-hong-kong-shue-yan-university-cyberattack/"
+      },
+      {
+        "source": "星島頭條",
+        "title": "樹仁大學「eForm」系統資料外洩涉逾7,700個帳戶 校方已通報私隱公署及報警",
+        "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxON2dRbDlMaThXQnA4dGFfd2pvbU92ME55T2ZLNTZheUpSZ0JzajBTcmJQMEQ4M09rV3Z4WHgzbzJYRmJmeVhiMGVXT3M0MEN3d0FSLW5LdWJLY3B2d0p3YW4waDRfN0F2UmIzeFEwd0hXSHJjZURKc29PVW41MUxkVzlMSm0tUGF3ODRkdVBuaDJ5NHgyd24zTnlPUWxMQTZWbDFCSTVwaXBnQ0w0RG1NLTZEb0pyVFlYckNpZkJTV05IX2lfTXpNcXVzR2ZrbDdJQU1uLXN1Z3hiUVZPZlJNakJuc3ByOHpOeGdHUi1FVk9CUkVZUHVFR0NqTE9EWDlfdUlJYlBBSFdZdTJlQjF0UFFqYTdtcEhMbmdZRkxFTU1TdmVWM0Z6eUxueGYzdmVrODRkTTJyXzRSQ0VTeDZDOVNWQ2xjWVlJYTZ2UDdRU1F0WktrODI1MHJZYkVLQ3p6bjUxZGNGRlF3OXZvWFJLek9yRmVhLWZJUkEzdGhyVGtXVTl4NlhXX2l0emQza21MSWJuZ2pnLThFZGdyT1JXemlOQjZJMkxqbTluaEdB?oc=5"
+      },
+      {
+        "source": "Hong Kong Free Press HKFP",
+        "title": "Personal data from over 7,700 accounts leaked in Hong Kong Shue Yan University cyberattack",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUmRLVjRZRE9LbXNIYXl0d0Z0c0l0WmpKZEJuLUZMNDE5dENTQXVndU95eVZRcTI1eUlCOTlNN014ZV9TZkxfdTZEOXFIRTZlb2NqMlNPTXhJckdWejBmbVlvdTdHLUFSSEx6czJPaUtmWGlpbzR3d2dDMVZ0SmtOV0J3Uk9MMmh5c1FuU2puOE9sOFBYSVdaY0taN2liQlhyaUhONENfVG5SZ1ByNHdzc2Jmb2VyUmJTaXNKVWJwWkNEdw?oc=5"
+      },
+      {
+        "source": "wepro180",
+        "title": "月內第二宗｜樹仁大學又資料外洩 eForm逾7,700帳戶受影響",
+        "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOQ3gwRkswaE4tY0FseWN3bTBLUjdyTHZjWHJSeGhfSXI3bXk0c3hyTFRvbkxaWHU1MFRCZlhLeE9UcXpPVUpQS041V1YxdE5ZM0JKYk1YaW9ibTZhaEltVWd2UDlLY3BmblVyZTJMY3VDSDQ5eFQ4bkIwYUJXSmR2dkFUcTNQbmg4QmxidHZtd2RaeThOS1ZLSW5uZXZXVWNSdXEwei1kWnlXSUJRVlRfTmlPaWg3STZuQzV6dUh0M3RYcVFKMkNwcno3UGp6MUNqalloMmhjSXpyUHJFTlZjSXZUc281dnNkZGRCV0RFVTJ3WHBpNkV4MW5tRWEtZDc0a1RxQ0ZqWjdaRHhXcnlqMFh0VzBKSTZoMDFGQlpGUmRWZW0yOGt6Rk5maWVyWGVCeVlCUEdNeGVsME5LZGRROUtqVTFNSTg?oc=5"
+      },
+      {
+        "source": "香港文匯報",
+        "title": "(有片) 樹仁大學網上表格系統外洩職員及學生與家長等資料涉逾7700個賬戶- 香港",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fQXRUY1dULVZfVmRhYjBaTGhwUEZTZFdRLW05Ui1zLXJtUU5IZHJXeGU0bTBDTC0xLWYyUmdvdVNwNTFXZ1pFc29RTDE1Q3liVXl5WnBjUFFYUkRHMkxLOTEzX2VWZkZDY0lqYjNMbTBTYXBMTUhj?oc=5"
+      },
+      {
+        "source": "Dimsum Daily",
+        "title": "Personal data of over 7,700 accounts leaked in Hong Kong Shue Yan University eForm cyberattack",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY2FJNkRDVHhVa3dhT2R2ODNVVmRjZkk4Q3c4azRQaEMtZkVVX0xRSXZOM0NYRHJnbk1kU2Rnd1g2QlVPZldhY055WU9hbk9MdUlCZF9td0NYWlQyR1lsV1NrczREc1dSeWJ4TjBmdDBZZjZYOGlZYzlwelh2bURWVjBOVGE3ckF0YWpqeFlscDl4aXUta192UTFLdlhGWnZkNlZRT213bHdqNlAybVItYjZSdDdIay00SEswS01R?oc=5"
+      },
+      {
+        "source": "香港文匯報",
+        "title": "仁大聖保羅男女中學逾萬師生資料外洩- 香港",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1NnEyYWFXVVpya2NnUG5zdENtcWwwMDFYRnE3X1dscjRNVktCbHIyQTNnTXlpTGlWN3B6d1RRU2duaURVbTJqM3docWVaWHJTY2puRFBMRjlMd0QxWGtJZk9jY1RPNF9GS0p1RHFxdVEtY3dEeWNR?oc=5"
       }
     ]
   },
@@ -69,6 +273,18 @@
     "sectorCategory": "Education",
     "industrySubCategory": "Schools",
     "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "428e24dda8ed",
+    "publishedAt": "2026-12-17T02:38:34.000Z",
+    "firstSeenAt": "2026-12-18T04:57:58.328Z",
+    "title": "假客服騙走香港網紅150萬 IKEA香港未提客戶資料外洩- 香港",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByMjl0Z3FlVWZBRklQdFpFLWpGajlRTVJDTlQxcVZ2UHF4YTVra05jRmNwNy1rRFhMZHlucTEyT1FaMm9KWDUzcUFma0xULXlvamluTFlMV1ZrTlBxX2FFdEVNLVRTdUJieldUYmd1ajhUc1pSel9Z?oc=5",
+    "source": "香港文匯報",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Data leak / exposure",
     "severity": "Medium"
   },
   {
@@ -152,7 +368,14 @@
     "sectorCategory": "Education",
     "industrySubCategory": "Schools",
     "breachType": "Hacking / unauthorised access",
-    "severity": "Low"
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "RTHK",
+        "title": "Evening News on TV32 - Dec 17",
+        "link": "https://news.rthk.hk/rthk/en/component/k2/1881936-20261217.htm"
+      }
+    ]
   },
   {
     "id": "b7a55f0691b7",
@@ -177,6 +400,20 @@
     ]
   },
   {
+    "id": "8304dd6285c8",
+    "publishedAt": "2026-12-16T10:21:56.000Z",
+    "firstSeenAt": "2026-12-18T04:57:58.328Z",
+    "title": "eClass遭網攻約50校數據被盜 HKCERT籲學校及家長提防精準釣魚攻擊",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNTnZPcVFhNGNRcXBkZkF4bkwybFVwQ2pOUFJiWHZUb1ZBRVpLRFpBSElTMEFjNmFBREpIcWcwSmV2RVA3MVNLaTZXZGtucjB1R0dRVVlvMWMxZFAzVlR3WU56MDc4OXgzX2x4czFzeDBvTmhpSEN0MDFSZXpQcHdIaDlvMTlxYURlTTAtYi15THYwaEw3SXRVc0VHZkJZazRBLTZiS3lOdXkxbXQtTzl2Q3JnSktzSE4wbGgxYkY1bmZTWXRIWlhBd0I3bzNiT2I0c2owTW54b29DZmhUWHlZOQ?oc=5",
+    "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Schools",
+    "breachType": "Phishing / Scam, Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
     "id": "58c07cf6e033",
     "publishedAt": "2026-12-16T10:16:00.000Z",
     "firstSeenAt": "2026-12-17T05:33:17.986Z",
@@ -199,6 +436,18 @@
     "type": "Policy / News",
     "sectorCategory": "Finance & Insurance",
     "industrySubCategory": "Securities / virtual assets",
+    "severity": "Low"
+  },
+  {
+    "id": "2a943a3edf3c",
+    "publishedAt": "2026-12-16T10:06:10.000Z",
+    "firstSeenAt": "2026-12-18T04:57:58.328Z",
+    "title": "香港擬48小時強制通報外洩 最高罰800萬｜資安新聞",
+    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9qaGNGNEl2MWVHQm5jVlhMVjRFb1lZSHlFNHl3NVFlTDE3ZXlVazNfaElhaGdMX3prNVRrdFY2RTNaNExnTDNObk4zY0hDQ2szMk1QNWFRdEE0WnZNV0IzS2JmRHo?oc=5",
+    "source": "TechRitual",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Data leak / exposure",
     "severity": "Low"
   },
   {
@@ -283,6 +532,19 @@
     "severity": "Medium"
   },
   {
+    "id": "f2b5370f6b37",
+    "publishedAt": "2026-12-16T08:00:00.000Z",
+    "firstSeenAt": "2026-12-18T04:57:58.328Z",
+    "title": "Hong Kong’s SFC requires immediate reporting of customer data breaches; about 10 cases in the first 11 months",
+    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wbmctaDFselI2OWRwOGxZRkk4N1BrYnBlVkZSWm1Mc0htVDBXTmlfVW14QmRYN1JZQ09IM0tWcW51c1dWdkd0RGJva21TLTZ5b1h5VklJbHhSNW5LSnJja1dOTWNZckc2eDBqVHROTkZ0ZHZJR2h6Vw?oc=5",
+    "source": "TechRitual",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
+    "severity": "Medium"
+  },
+  {
     "id": "edbcc9f14cf6",
     "publishedAt": "2026-12-16T07:36:44.000Z",
     "firstSeenAt": "2026-12-16T11:37:44.357Z",
@@ -345,6 +607,20 @@
     "status": "Unverified",
     "type": "Policy / News",
     "organisation": "港府擬引入",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
+    "id": "8e7a4eb0d4d0",
+    "publishedAt": "2026-12-16T06:53:49.000Z",
+    "firstSeenAt": "2026-12-18T04:57:58.328Z",
+    "title": "政府擬修例強制通報個人資料外洩 48小時內須通知私隱專員",
+    "link": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxOSy1hYk5Lb0doYWtPTGUzTEQ0cEFlNWNhUHMwTWFzZVVfb0FGOU9ycFdQeFF5enlRTVQyVDZUZUZiSzdGVUNRd180TE53S3g5X21KY2NQRE00RGJESm9UZmI0V3BWUmYwZFBwSncwSFZSTHpkZjhWdWc1S05QdU1LRjNqT0xfNDQ2VTAxdUh2SmJTLTZvWUI4SU1NR0hUa0wzU3NmRXlfOHRCeWowMFRrb1hqdnY1ekhhX3kzVndTdURESGNGaFdsbUNidHA5LWdLdUN4WGZ5SW91NXdtTWE0ZTluS0pnXy1zUjR4d1pvOGRIRkZUaEZHV0JZVWU3UmUydHJDSk5LNU9WUXFjbklMTjZ0TThWTkJnUUFWLTM3YmNkMHJVckpLaTJPbC01ZjhwRlFLSURmOE9JdF92UWhUTVVvUXl4eG1vMVlTNGM5MWR2YkVaaVVpaEJlOFJ5S0s4OW9KdHFB?oc=5",
+    "source": "巴士的報",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
     "breachType": "Data leak / exposure",
     "severity": "Low"
   },
@@ -561,6 +837,11 @@
         "source": "星島頭條",
         "title": "CASH前會員網站涉資料外洩 已報警及通報私隱專員公署",
         "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPVm1JdTd6RjRBd2Z3WEVTa2F0dEQ3dXRMdFBNOWFlUmx6NUlZRFFZVGpsWHRjYXEyN2xqbFBaMGVMdkRYd3FNdWZDRzBIMi1fbjQxdHdUZ3ZzYmJycFVlU3N1T24tdjBwdTZtYkQtUnEtYVE2UVl1SnZJUDdib3U2bVVQR1czWFcyeGpDandHOVF4MnNYSDF3QzRtaVlRbWZJOC1hMzd3Q1hlVUNWOS1SdG51dU03UXJ3Ym1WQ2JQYWdOM050MV85UTBvWDE4Qm1tbU5EaEljRzFKLTZCR0RxcHBjcUloMEhpSndyd2o2YUExcTRlYTVHYkR5b2RMcFIybXBxYjhLMU54SDRELURaT3BhYUFrcDZTNVpKVmVzelREWWZ5WkF0YWtPbzN5b2Q5UE1nTnhsSWl1c1RNeG1sX3BZQ2tqd3R3RXphdDB2aktINDVQLU1zaEFvT3JabU9oTDVtWQ?oc=5"
+      },
+      {
+        "source": "singtao.ca",
+        "title": "CASH前會員網站涉資料外洩 已報警及通報私隱專員公署",
+        "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOaEJfa292bVAyVlJqcHJDdjJqRlJzSERsbnJRMTVGQ2N2TkNwSlVBTkNVRU1fekNLdzVEc3d2UWZOMzhPdnM1OVdnVnBWSEFiZWVqYUtJUUdtQ2lUNzFud3ZpZmk2dDRqUE9DbF9mQlZVdlBveTRXNE91Q2MyWnc4MXg4b0tlY05IYVZXbVF0Vzl3RGtmc19yWGZ2S3pWRU9GRFl3UnNudTlIYjk5VzVnenpnYUM0ZXhMWl8tMUhRaDlvVGNoTkNsbGNuMk5Kc3Bma016ZzVydHAtLUZNRjhNN3JaT3RWWFJXbXBBczY3OFVDeXBpS2NhZUt1X1VKS1dCVE5maTZVSHRBME9BSVA1aW5CcU1lZEJvbEtCLWhEWFFSVU00TElCMUphcDdWS0huSmVUN3lnLTBac1B0Y2NCUWp0LWpHTmJfZlpGd3FKZTB0aERxRHpSQUpTNDRZdWdfWDJXTVVvaHhPNzA?oc=5"
       }
     ]
   },
@@ -640,6 +921,11 @@
         "source": "堅料網",
         "title": "香港作曲家及作詞家協會遭黑客勒索 私隱公署指涉逾4900人會員資料",
         "link": "https://news.google.com/rss/articles/CBMi-wRBVV95cUxQZG81UnZhdTlsWUp5ZV82OEpDNFQ2VXVLWFJPTnJXWGxlSXFXNUozb0ZXTFU0VVVCOFNNek1Cc0pUX1IxWHhCU2tHUWJYSTVNeDNPbzctYm16azFGR2Z6SEJ2WVRua1BJLXFGTzJlOWFZNGJOeno4WnlZc1k4OG95R1hjMWxfY3hHSGZxTzQ1OHQ3d0R3SU9WWVZ6Skg4UldiUUc4eHVhN2Nyb0NSdkc5OV83QnFxTlRfajE3QUxDZ0ZqZ3hTbXVlR00yRnRXVThJZ3gydHpRZ2dIOUFOUlYzM0lEaURtRFlsMUMyejdfTG40dll4U2I1NHc2YWd5R1c5MkRWc3dFVWJ3N0ZVNHdBc2hrVHRQYUlYTlJxNXJRUGU3MkdXV3B2RDc2S1JYSkhjNTMxc0Uzc2tmQjJNWDloMVF1b1Y0ZWRzQlJnZ05OdW9IcDF6bVJhQTdSbFNNcWUyc0cxczRScER1UWJUbEZ5Yko1ZnM1UTFpTDlNa25YdWVEVHQ4Qkx6Ym95MUUzb1k0cktsU0FsbmQyTElkRUFHcEVubmxBVzU5aVFrUjkzblIyVjJ6U2RCS2FVdjhnTmFDSUhBcDBjZXJzUVV0QWJpNFg2U2U2dTE4Uy12bXJjZDUyQW05X2NqalhMdVJhYndyckNLM3pHNzExNDhMZUMzU3dqRWZHT0hqenpYRnB3MlM3X1NKTFhYdXFXR19VU0wzcGxyNkw4NUNXMXFxV2ZHWU10VGdFbXdhUDdjTmxpeDlKRjNBVlVxT1BOQlhWUk1JS3pzNEpzbDMyYWdwTUFRejdSV3M2MkNPU2Q2Q1ZCSEpJOTdfVHdvSDJGSQ?oc=5"
+      },
+      {
+        "source": "香港文匯報",
+        "title": "香港作曲家及作詞家協會遭黑客勒索私隱公署指涉逾4900人會員資料- 香港",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SVFNTVW93TjJBUDVrS0RjMjFDSHhUVFIwMFJ5Yk1CQktia3FLQU5xd0dKQXd6LXdWczM5bTVDTnoxdXFXWFVGNUJ6VDdXQWx0WmJVZUVtTElnUlhlaWlONGF0RmgzcG5ZQk9RNE5mQi04V2pnd2NN?oc=5"
       }
     ]
   },
@@ -971,6 +1257,20 @@
     "severity": "Low"
   },
   {
+    "id": "84e102b84f18",
+    "publishedAt": "2026-12-14T05:26:34.000Z",
+    "firstSeenAt": "2026-12-18T04:57:58.328Z",
+    "title": "豐澤、衛訊網購客戶資料疑外洩！騙徒準確說出訂單詳情 私隱公署介入調查",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE80ZTFwVmc4VWR4NzAyV2l6aW16S3h5alZpbmpIRWpBX29UN1NyXzg4blB6UG1fdnFNZDJNOFQybUx0NTdGQy0zREJUVnFFUDctRmpBWldJLTllOVQyXzh3?oc=5",
+    "source": "ePrice.HK",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Retail & Consumer",
+    "industrySubCategory": "Retail / e-commerce",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium"
+  },
+  {
     "id": "907e27df3820",
     "publishedAt": "2026-12-14T01:05:38.000Z",
     "firstSeenAt": "2026-12-14T13:43:39.180Z",
@@ -1041,6 +1341,20 @@
     "source": "Business Upturn",
     "status": "Unverified",
     "type": "Policy / News",
+    "severity": "Low"
+  },
+  {
+    "id": "842313b98a58",
+    "publishedAt": "2026-12-13T08:00:00.000Z",
+    "firstSeenAt": "2026-12-18T04:57:58.328Z",
+    "title": "Suspected data leak in Fortress Hong Kong online shopping; received targeted scam call day after ordering",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8xV1lvVGN4bnlOUE03bDBFdzdCNHdzZHFkNGYzdXZQLTdkVWxzQnhiU1V5VVVsNDVZYzktUVFlMGxRQlowS1huUVlWaUpCTEY1UEpJWloyNWFjUU5wSTZxVHozYlpNUkVs?oc=5",
+    "source": "TechRitual",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Retail & Consumer",
+    "industrySubCategory": "Retail / e-commerce",
+    "breachType": "Data leak / exposure",
     "severity": "Low"
   },
   {
@@ -1436,6 +1750,21 @@
         "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA0Ympsb1llYV9DVWpmR0pENGJVRGp1SE5uTS1hbktuMkMtYjlyYjBXT2tQTklUMVdSa3plaTMxcjlLRVR0ZGRvT1oyaGJkRjdQaUNTcnNqRmV2M1lvMGZucHhkYlh3NUM1VEVXQmlISnVncjBBT3p6X3R3?oc=5"
       }
     ]
+  },
+  {
+    "id": "a54a4ad12a1c",
+    "publishedAt": "2026-12-12T08:00:00.000Z",
+    "firstSeenAt": "2026-12-18T04:57:58.328Z",
+    "title": "Hong Kong Prince Philip Dental Hospital booking system hacked; about 32,000 people affected",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ERmxlVk5RREEzaTdmVWpEaFRyandmcUtodnVTb0ZMUWVzNzFHUEVfdldacFpUVHZnbzFpek92OGNMejdQQ3dCZDJ4a2pOSS0yQ3NXaDhPb0wtQkV3el9OZDlzVXFWZ1R4?oc=5",
+    "source": "TechRitual",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Healthcare",
+    "industrySubCategory": "Hospital / clinic",
+    "breachType": "Hacking / unauthorised access",
+    "estimatedAffectedCount": 32000,
+    "severity": "High"
   },
   {
     "id": "ab2ebf60e191",
