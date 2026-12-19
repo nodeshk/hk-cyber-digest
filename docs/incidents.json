@@ -1,5 +1,161 @@
 [
   {
+    "id": "f21f99640114",
+    "publishedAt": "2026-12-19T02:38:31.000Z",
+    "firstSeenAt": "2026-12-19T04:51:25.743Z",
+    "title": "eClass：昨早起分批恢復全港學校系統服務 今日仍持續進行",
+    "link": "https://news.rthk.hk/rthk/ch/component/k2/1882129-20261219.htm",
+    "source": "香港電台",
+    "summary": "校園綜合網上平台eClass遭受網絡攻擊，大約50間學校受影響。平台表示，自昨天早上9時起已開始陸續分批恢復全港學校eClass系統服務，相關工作今日仍持續進行。 eClass指出，平台一直與第三方獨立網絡保安專家緊密合作，在每階段進行嚴密安全檢查及監察，確保系統安全穩定後才重開，因此各校恢復時間有所先後，當每個系統完成檢查並重開，平台會第一時間個別通知學校，用戶可留意所屬學校的最新公布。 eClass又指，平台正竭盡所能處理事件，並已就事件報警，並交由警方跟進調查。 編輯：鍾慧儀",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Schools",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "227ca8422f7b",
+    "publishedAt": "2026-12-18T16:07:06.000Z",
+    "firstSeenAt": "2026-12-19T04:51:25.743Z",
+    "title": "香港大型網絡安全事故爆發！10、11月高峰期佔全年三分一",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tN19oNDhDSElfSmNoNlN5SlpST2tjbHluOVNOWnVWV1JlS1FIZ1RZenpQUms2aGlUb01JQWI3ZmpCR3oxcklNa1NJMkJKLWtfa09ObWFrSWVNYkRrMk00bDI3NEJWblk?oc=5",
+    "source": "IT PRO Magazine",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "港大",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Higher education",
+    "severity": "Medium"
+  },
+  {
+    "id": "3dcd93015605",
+    "publishedAt": "2026-12-18T13:35:27.000Z",
+    "firstSeenAt": "2026-12-19T04:51:25.743Z",
+    "title": "HKICL網站異常暫停服務 金管局:不涉網絡攻擊",
+    "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQYW43YnkzbmtEMmNaZjMtTzQ0OWhMeUFEWFBNblFrMElxQ3R6cjFUREtrbEFXeFhmWnhyVW9sQzRCXzczTnpoUnM0a1FCdzl5dHAyNmVZejRSRjF3c3Z4UzZkM2RZeXJ4dFpjeGNfX2lXSGlGUWYtUUowSGJubWdyNi1ESFVWbU9Pd1hCdHo4Vm5PSGFZZzlZelN6dkZLb3BPZ1FhMVR3blFWTnk4M1p0R0ozWVZESnUzX1Jra21kOVBramRfQnJYX0VoRFZsbXhtem5aVDVnWXNHVnl1WGhSeWVkMm1hMmdPOW5YcURIZmdWY3RrSGlQNFBNUGUydjVjc2VVSDdLSnJYazB0THA2Wm5RTU8ybXVBeGplcDRZSEN6bXRBU0kxYXpiWXZ0dGxiQm1hTFpKMVgyU3FmNURTS3RR?oc=5",
+    "source": "信報網站",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
+    "id": "4538ae99071f",
+    "publishedAt": "2026-12-18T13:20:37.000Z",
+    "firstSeenAt": "2026-12-19T04:51:25.743Z",
+    "title": "醫衞局研究基金系統資料外洩涉5000個賬戶及千人銀行賬戶號碼- 香港",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1b2ZqcTFHMmRvekxSVjZCSFJqN3ZhS0dDM3N0TXIwRjd4OHFQMHo0amZMWS1CQkVjd01rWlVtMEFUSTFIR2NLQmVZQ0UwRGhzeU5ZT05hZDJJU3VGS3VBc3lUa2xKRTc1MEdZdGtDUEQ2ckRFRWdj?oc=5",
+    "source": "香港文匯報",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "醫衞局研究基金",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Data leak / exposure",
+    "compromisedData": "Bank account details",
+    "estimatedAffectedCount": 5000,
+    "severity": "High"
+  },
+  {
+    "id": "6829e8f35d56",
+    "publishedAt": "2026-12-18T13:08:56.000Z",
+    "firstSeenAt": "2026-12-19T04:51:25.743Z",
+    "title": "醫衞局轄下研究基金系統本月初疑遭入侵 約5千個帳戶受影響",
+    "link": "https://news.rthk.hk/rthk/ch/component/k2/1882086-20261218.htm",
+    "source": "香港電台",
+    "summary": "醫務衞生局公布，該局轄下研究基金秘書處的研究項目管理電腦系統，本月2日發生系統保安事件，系統帳戶及資料懷疑遭到未經授權取用，受影響帳戶約5000個，涉及姓名、辦公室地址、電郵、電話號碼等。另外大約2600名為基金評審申請或項目報告的非本地評審員收款資料，亦遭到未經授權查閱，其中約1000項紀錄載有銀行帳戶號碼。醫衞局已通知受影響人士，並即時採取應對措施，包括聘用外部顧問為系統進行全面掃描、修復及驗證，在安全威脅解除後已於本月14日恢復系統對外服務。…",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "醫衞局研究基金",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Hacking / unauthorised access, Data leak / exposure",
+    "compromisedData": "Names, Phone numbers, Email addresses, Addresses",
+    "estimatedAffectedCount": 7000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "Yahoo 新聞 (香港)",
+        "title": "醫衞局研究基金系統遭入侵 逾七千人個人資料外洩",
+        "link": "https://hk.news.yahoo.com/%E9%86%AB%E8%A1%9E%E5%B1%80%E7%A0%94%E7%A9%B6%E5%9F%BA%E9%87%91%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%85%A5%E4%BE%B5-%E9%80%BE%E4%B8%83%E5%8D%83%E4%BA%BA%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-141825882.html"
+      }
+    ]
+  },
+  {
+    "id": "f173e5a8ba9e",
+    "publishedAt": "2026-12-18T12:40:00.000Z",
+    "firstSeenAt": "2026-12-19T04:51:25.743Z",
+    "title": "Health Bureau notifies and follows up on system security incident at Research Fund Secretariat",
+    "link": "https://www.info.gov.hk/gia/general/202612/18/P2026121800764.htm",
+    "source": "HK Government Press Releases",
+    "summary": "The Health Bureau (HHB) announced today (December 18) that a system security incident occurred earlier to the research project management system (System) of the Research Fund Secretariat (Secretariat) under the HHB, involving suspected unauthorised access to system accounts and data. The HHB…",
+    "status": "Official",
+    "type": "Incident",
+    "sectorCategory": "Healthcare, Government & Public",
+    "industrySubCategory": "Health services, Government",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "0bfd44144636",
+    "publishedAt": "2026-12-18T11:06:42.000Z",
+    "firstSeenAt": "2026-12-19T04:51:25.743Z",
+    "title": "網絡反恐桌上演練順利完成（附圖）",
+    "link": "https://www.info.gov.hk/gia/general/202612/18/P2026121800475.htm",
+    "source": "政府新聞公報",
+    "summary": "跨部門反恐專責組聯同警務處網絡安全及科技罪案調查科今日（十二月十八日）在警察總部舉辦網絡反恐桌上演練，以提升政府部門及公私營機構應對網絡攻擊的能力。 保安局副局長卓孝業在演練上致辭時表示，近月世界各地不同的機構接連遭受網絡攻擊，香港亦不能倖免，今次演練正是回應這真實而迫切的威脅。他指，全球網絡安全形勢複雜多變，人工智能的急速發展，極端分子有機會利用人工智能宣傳極端主義思想，甚至策劃恐襲。香港作為高度開放城市，容易成為攻擊目標，必須強化防禦能力，持續完善和提升網絡安全能力，群策群力，鞏固香港整體網絡安全。…",
+    "status": "Official",
+    "type": "Incident",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "012b33b76187",
+    "publishedAt": "2026-12-18T10:14:23.000Z",
+    "firstSeenAt": "2026-12-19T04:51:25.743Z",
+    "title": "Hong Kong Blue Cross Systems Hit by Cyberattack, All Digital Platforms Suspended",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Kd1lTTUVGcDFzZzJDWUs1SWZQMVRoRVZEU3l5d3R4bDRWTUsxbUtrLTFrejNINExxUlg0dnhpVjYxMm16NzdYcWM3QThwdFV4akl2aW5xd01mYTdmM2NDb0w3ekF5b21F?oc=5",
+    "source": "TechRitual",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Hong Kong Blue Cross Systems",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "0d03450c3070",
+    "publishedAt": "2026-12-18T06:52:25.000Z",
+    "firstSeenAt": "2026-12-19T04:51:25.743Z",
+    "title": "Hong Kong Shue Yan University eForm Leaks Data from Over 7,700 Accounts",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5VcjNPdnlFR3pJNkhMQVNSMUFNbExrU0ZneDJBUXN3R2h2WEN1T24tUWJjUm5pcWVOUVFGQ2QxUE9CYkt1a3FFbm1aNGp1X0NBeVg5Qm5IVHdBZzNKXzFkTW5kZF9pU3prTHY3M21aUW00MWVKanJwR1FfOA?oc=5",
+    "source": "TechRitual",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "organisation": "Hong Kong Shue Yan University",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Higher education",
+    "severity": "Low"
+  },
+  {
+    "id": "645e20b6def1",
+    "publishedAt": "2026-12-18T03:21:00.000Z",
+    "firstSeenAt": "2026-12-19T04:51:25.743Z",
+    "title": "香港藍十字保險電腦系統遭受網絡攻擊 暫無資料外洩",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyRlE5NzQ5eDA3ZThsZExHVjFtRDNNWmFPVjFEYTJDQTVlVEt2alZRMlo4WEhjaUh5eTY4YzNoMUFqVjFzUkpRMlVOTGF1Z1g5dGtPZzhIUGVjOHRqUHM5dHZCdmZGSFlhR1ROUklFTQ?oc=5",
+    "source": "www.hkcna.hk",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Insurance",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
     "id": "fbdeda5a0b94",
     "publishedAt": "2026-12-18T01:13:59.000Z",
     "firstSeenAt": "2026-12-18T04:57:58.328Z",
@@ -169,76 +325,6 @@
     "severity": "Medium"
   },
   {
-    "id": "dac1f07667e6",
-    "publishedAt": "2026-12-17T03:36:30.000Z",
-    "firstSeenAt": "2026-12-17T05:33:17.986Z",
-    "title": "樹仁大學逾 7,700 帳戶資料外洩 涉姓名電話及地址",
-    "link": "https://unwire.hk/2026/12/17/hong-kong-shue-yan-eform-data-breach/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hong-kong-shue-yan-eform-data-breach",
-    "source": "Unwire.hk",
-    "summary": "香港樹仁大學的網上表格系統（eForm）發生網絡安全事故，逾 7,700 個帳戶的個人資料外洩。校方表示，受影 […]",
-    "status": "Unverified",
-    "type": "Incident",
-    "organisation": "樹仁大學",
-    "sectorCategory": "Education",
-    "industrySubCategory": "Higher education",
-    "breachType": "Data leak / exposure, Hacking / unauthorised access",
-    "compromisedData": "Names, Phone numbers, Addresses",
-    "estimatedAffectedCount": 7700,
-    "severity": "Medium",
-    "relatedLinks": [
-      {
-        "source": "香港電台",
-        "title": "樹仁大學網上表格系統外洩職員及學生與家長等個人資料",
-        "link": "https://news.rthk.hk/rthk/ch/component/k2/1881874-20261217.htm"
-      },
-      {
-        "source": "unwire",
-        "title": "樹仁大學逾 7,700 帳戶資料外洩 涉姓名電話及地址",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHdiODU0RTNIRWNWOG9jZmtvWW5BSlBjSktyREF0X1dRU1lZbXZqdjlobVZjUEd1bnJrN09oeTUySFp1eDRGajFGZFFFak5ab1l5dzJRR3FTVXFmMS1acWlETkZJTVZaRGJBZV9ER253bnBoWmQyeE1LTzJ5OXFSLTk0MTk?oc=5"
-      },
-      {
-        "source": "香港01",
-        "title": "樹仁大學網上表格系統資料外泄 涉逾7700帳戶姓名地址電話等資料",
-        "link": "https://news.google.com/rss/articles/CBMiwANBVV95cUxPZUpMWUlfNVN2b3hIWFBFNlhnV1gwZFFiV0p5WnM2YnFLem92LUttR3VOR2cwNXIzOFRjendiVU5zczFUWDV1SVpkWnRSOTQtR3ZhRXlJY09Nc1VTNURCRGRNYUF2Qy1NMzdES0tmSk12eXJxeWg1SE45SE1faVlKRW02b3lqX2NJdlotQW81amJzZkp2T3F5UXRtR05yZnhQRzZuandRbTU4YlZWRzd0MUxEWHZXaFJpYndQc0FoNmVvOERnZnpnYjlSUnJ1aGtPbDh6M2ZMVTVMc0hHM0EzVkNESV84ZDNvVElqTjRJMEVfb0RHMkJiSC01NjRMb09ITUxRaVlCb1JaRzF6aWdLRFVDeE1sTmJjdlpEWG1Jd3ZBOEl5UDhCbmRvdlZqOVJtejZpM2pzLVY4LXFzZUt0SmU4Nk1tOFR3TFZHZ0x5UlF4UlRvZUlQU2hpYkRScmdMQ1ZrVnAwWlhCMkdrNGNUYTJMNHlmY1o3S3h0Z05ieHN4R1U4U2dCQlI0a2dZUTVzWnRxNG1XdUFLbFlGVEY0UENJYUFSNURMbGpZUDZhRnRyMDRidld6UXhVRC02dEJw?oc=5"
-      },
-      {
-        "source": "Hong Kong Free Press",
-        "title": "Personal data from over 7,700 accounts leaked in Hong Kong Shue Yan University cyberattack",
-        "link": "https://hongkongfp.com/2026/12/17/personal-data-from-over-7700-accounts-leaked-in-hong-kong-shue-yan-university-cyberattack/"
-      },
-      {
-        "source": "星島頭條",
-        "title": "樹仁大學「eForm」系統資料外洩涉逾7,700個帳戶 校方已通報私隱公署及報警",
-        "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxON2dRbDlMaThXQnA4dGFfd2pvbU92ME55T2ZLNTZheUpSZ0JzajBTcmJQMEQ4M09rV3Z4WHgzbzJYRmJmeVhiMGVXT3M0MEN3d0FSLW5LdWJLY3B2d0p3YW4waDRfN0F2UmIzeFEwd0hXSHJjZURKc29PVW41MUxkVzlMSm0tUGF3ODRkdVBuaDJ5NHgyd24zTnlPUWxMQTZWbDFCSTVwaXBnQ0w0RG1NLTZEb0pyVFlYckNpZkJTV05IX2lfTXpNcXVzR2ZrbDdJQU1uLXN1Z3hiUVZPZlJNakJuc3ByOHpOeGdHUi1FVk9CUkVZUHVFR0NqTE9EWDlfdUlJYlBBSFdZdTJlQjF0UFFqYTdtcEhMbmdZRkxFTU1TdmVWM0Z6eUxueGYzdmVrODRkTTJyXzRSQ0VTeDZDOVNWQ2xjWVlJYTZ2UDdRU1F0WktrODI1MHJZYkVLQ3p6bjUxZGNGRlF3OXZvWFJLek9yRmVhLWZJUkEzdGhyVGtXVTl4NlhXX2l0emQza21MSWJuZ2pnLThFZGdyT1JXemlOQjZJMkxqbTluaEdB?oc=5"
-      },
-      {
-        "source": "Hong Kong Free Press HKFP",
-        "title": "Personal data from over 7,700 accounts leaked in Hong Kong Shue Yan University cyberattack",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUmRLVjRZRE9LbXNIYXl0d0Z0c0l0WmpKZEJuLUZMNDE5dENTQXVndU95eVZRcTI1eUlCOTlNN014ZV9TZkxfdTZEOXFIRTZlb2NqMlNPTXhJckdWejBmbVlvdTdHLUFSSEx6czJPaUtmWGlpbzR3d2dDMVZ0SmtOV0J3Uk9MMmh5c1FuU2puOE9sOFBYSVdaY0taN2liQlhyaUhONENfVG5SZ1ByNHdzc2Jmb2VyUmJTaXNKVWJwWkNEdw?oc=5"
-      },
-      {
-        "source": "wepro180",
-        "title": "月內第二宗｜樹仁大學又資料外洩 eForm逾7,700帳戶受影響",
-        "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOQ3gwRkswaE4tY0FseWN3bTBLUjdyTHZjWHJSeGhfSXI3bXk0c3hyTFRvbkxaWHU1MFRCZlhLeE9UcXpPVUpQS041V1YxdE5ZM0JKYk1YaW9ibTZhaEltVWd2UDlLY3BmblVyZTJMY3VDSDQ5eFQ4bkIwYUJXSmR2dkFUcTNQbmg4QmxidHZtd2RaeThOS1ZLSW5uZXZXVWNSdXEwei1kWnlXSUJRVlRfTmlPaWg3STZuQzV6dUh0M3RYcVFKMkNwcno3UGp6MUNqalloMmhjSXpyUHJFTlZjSXZUc281dnNkZGRCV0RFVTJ3WHBpNkV4MW5tRWEtZDc0a1RxQ0ZqWjdaRHhXcnlqMFh0VzBKSTZoMDFGQlpGUmRWZW0yOGt6Rk5maWVyWGVCeVlCUEdNeGVsME5LZGRROUtqVTFNSTg?oc=5"
-      },
-      {
-        "source": "香港文匯報",
-        "title": "(有片) 樹仁大學網上表格系統外洩職員及學生與家長等資料涉逾7700個賬戶- 香港",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fQXRUY1dULVZfVmRhYjBaTGhwUEZTZFdRLW05Ui1zLXJtUU5IZHJXeGU0bTBDTC0xLWYyUmdvdVNwNTFXZ1pFc29RTDE1Q3liVXl5WnBjUFFYUkRHMkxLOTEzX2VWZkZDY0lqYjNMbTBTYXBMTUhj?oc=5"
-      },
-      {
-        "source": "Dimsum Daily",
-        "title": "Personal data of over 7,700 accounts leaked in Hong Kong Shue Yan University eForm cyberattack",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY2FJNkRDVHhVa3dhT2R2ODNVVmRjZkk4Q3c4azRQaEMtZkVVX0xRSXZOM0NYRHJnbk1kU2Rnd1g2QlVPZldhY055WU9hbk9MdUlCZF9td0NYWlQyR1lsV1NrczREc1dSeWJ4TjBmdDBZZjZYOGlZYzlwelh2bURWVjBOVGE3ckF0YWpqeFlscDl4aXUta192UTFLdlhGWnZkNlZRT213bHdqNlAybVItYjZSdDdIay00SEswS01R?oc=5"
-      },
-      {
-        "source": "香港文匯報",
-        "title": "仁大聖保羅男女中學逾萬師生資料外洩- 香港",
-        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1NnEyYWFXVVpya2NnUG5zdENtcWwwMDFYRnE3X1dscjRNVktCbHIyQTNnTXlpTGlWN3B6d1RRU2duaURVbTJqM3docWVaWHJTY2puRFBMRjlMd0QxWGtJZk9jY1RPNF9GS0p1RHFxdVEtY3dEeWNR?oc=5"
-      }
-    ]
-  },
-  {
     "id": "7284236431fd",
     "publishedAt": "2026-12-17T03:20:00.000Z",
     "firstSeenAt": "2026-12-17T05:33:17.986Z",
@@ -339,6 +425,81 @@
     "type": "Policy / News",
     "breachType": "Data leak / exposure",
     "severity": "Low"
+  },
+  {
+    "id": "dac1f07667e6",
+    "publishedAt": "2026-12-16T22:02:17.000Z",
+    "firstSeenAt": "2026-12-17T05:33:17.986Z",
+    "title": "樹仁大學逾 7,700 帳戶資料外洩 涉姓名電話及地址",
+    "link": "https://unwire.hk/2026/12/17/hong-kong-shue-yan-eform-data-breach/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hong-kong-shue-yan-eform-data-breach",
+    "source": "Unwire.hk",
+    "summary": "香港樹仁大學的網上表格系統（eForm）發生網絡安全事故，逾 7,700 個帳戶的個人資料外洩。校方表示，受影 […]",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "樹仁大學",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Higher education",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "compromisedData": "Names, Phone numbers, Addresses",
+    "estimatedAffectedCount": 7700,
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "香港電台",
+        "title": "樹仁大學網上表格系統外洩職員及學生與家長等個人資料",
+        "link": "https://news.rthk.hk/rthk/ch/component/k2/1881874-20261217.htm"
+      },
+      {
+        "source": "unwire",
+        "title": "樹仁大學逾 7,700 帳戶資料外洩 涉姓名電話及地址",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTHdiODU0RTNIRWNWOG9jZmtvWW5BSlBjSktyREF0X1dRU1lZbXZqdjlobVZjUEd1bnJrN09oeTUySFp1eDRGajFGZFFFak5ab1l5dzJRR3FTVXFmMS1acWlETkZJTVZaRGJBZV9ER253bnBoWmQyeE1LTzJ5OXFSLTk0MTk?oc=5"
+      },
+      {
+        "source": "香港01",
+        "title": "樹仁大學網上表格系統資料外泄 涉逾7700帳戶姓名地址電話等資料",
+        "link": "https://news.google.com/rss/articles/CBMiwANBVV95cUxPZUpMWUlfNVN2b3hIWFBFNlhnV1gwZFFiV0p5WnM2YnFLem92LUttR3VOR2cwNXIzOFRjendiVU5zczFUWDV1SVpkWnRSOTQtR3ZhRXlJY09Nc1VTNURCRGRNYUF2Qy1NMzdES0tmSk12eXJxeWg1SE45SE1faVlKRW02b3lqX2NJdlotQW81amJzZkp2T3F5UXRtR05yZnhQRzZuandRbTU4YlZWRzd0MUxEWHZXaFJpYndQc0FoNmVvOERnZnpnYjlSUnJ1aGtPbDh6M2ZMVTVMc0hHM0EzVkNESV84ZDNvVElqTjRJMEVfb0RHMkJiSC01NjRMb09ITUxRaVlCb1JaRzF6aWdLRFVDeE1sTmJjdlpEWG1Jd3ZBOEl5UDhCbmRvdlZqOVJtejZpM2pzLVY4LXFzZUt0SmU4Nk1tOFR3TFZHZ0x5UlF4UlRvZUlQU2hpYkRScmdMQ1ZrVnAwWlhCMkdrNGNUYTJMNHlmY1o3S3h0Z05ieHN4R1U4U2dCQlI0a2dZUTVzWnRxNG1XdUFLbFlGVEY0UENJYUFSNURMbGpZUDZhRnRyMDRidld6UXhVRC02dEJw?oc=5"
+      },
+      {
+        "source": "Hong Kong Free Press",
+        "title": "Personal data from over 7,700 accounts leaked in Hong Kong Shue Yan University cyberattack",
+        "link": "https://hongkongfp.com/2026/12/17/personal-data-from-over-7700-accounts-leaked-in-hong-kong-shue-yan-university-cyberattack/"
+      },
+      {
+        "source": "星島頭條",
+        "title": "樹仁大學「eForm」系統資料外洩涉逾7,700個帳戶 校方已通報私隱公署及報警",
+        "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxON2dRbDlMaThXQnA4dGFfd2pvbU92ME55T2ZLNTZheUpSZ0JzajBTcmJQMEQ4M09rV3Z4WHgzbzJYRmJmeVhiMGVXT3M0MEN3d0FSLW5LdWJLY3B2d0p3YW4waDRfN0F2UmIzeFEwd0hXSHJjZURKc29PVW41MUxkVzlMSm0tUGF3ODRkdVBuaDJ5NHgyd24zTnlPUWxMQTZWbDFCSTVwaXBnQ0w0RG1NLTZEb0pyVFlYckNpZkJTV05IX2lfTXpNcXVzR2ZrbDdJQU1uLXN1Z3hiUVZPZlJNakJuc3ByOHpOeGdHUi1FVk9CUkVZUHVFR0NqTE9EWDlfdUlJYlBBSFdZdTJlQjF0UFFqYTdtcEhMbmdZRkxFTU1TdmVWM0Z6eUxueGYzdmVrODRkTTJyXzRSQ0VTeDZDOVNWQ2xjWVlJYTZ2UDdRU1F0WktrODI1MHJZYkVLQ3p6bjUxZGNGRlF3OXZvWFJLek9yRmVhLWZJUkEzdGhyVGtXVTl4NlhXX2l0emQza21MSWJuZ2pnLThFZGdyT1JXemlOQjZJMkxqbTluaEdB?oc=5"
+      },
+      {
+        "source": "Hong Kong Free Press HKFP",
+        "title": "Personal data from over 7,700 accounts leaked in Hong Kong Shue Yan University cyberattack",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUmRLVjRZRE9LbXNIYXl0d0Z0c0l0WmpKZEJuLUZMNDE5dENTQXVndU95eVZRcTI1eUlCOTlNN014ZV9TZkxfdTZEOXFIRTZlb2NqMlNPTXhJckdWejBmbVlvdTdHLUFSSEx6czJPaUtmWGlpbzR3d2dDMVZ0SmtOV0J3Uk9MMmh5c1FuU2puOE9sOFBYSVdaY0taN2liQlhyaUhONENfVG5SZ1ByNHdzc2Jmb2VyUmJTaXNKVWJwWkNEdw?oc=5"
+      },
+      {
+        "source": "wepro180",
+        "title": "月內第二宗｜樹仁大學又資料外洩 eForm逾7,700帳戶受影響",
+        "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxOQ3gwRkswaE4tY0FseWN3bTBLUjdyTHZjWHJSeGhfSXI3bXk0c3hyTFRvbkxaWHU1MFRCZlhLeE9UcXpPVUpQS041V1YxdE5ZM0JKYk1YaW9ibTZhaEltVWd2UDlLY3BmblVyZTJMY3VDSDQ5eFQ4bkIwYUJXSmR2dkFUcTNQbmg4QmxidHZtd2RaeThOS1ZLSW5uZXZXVWNSdXEwei1kWnlXSUJRVlRfTmlPaWg3STZuQzV6dUh0M3RYcVFKMkNwcno3UGp6MUNqalloMmhjSXpyUHJFTlZjSXZUc281dnNkZGRCV0RFVTJ3WHBpNkV4MW5tRWEtZDc0a1RxQ0ZqWjdaRHhXcnlqMFh0VzBKSTZoMDFGQlpGUmRWZW0yOGt6Rk5maWVyWGVCeVlCUEdNeGVsME5LZGRROUtqVTFNSTg?oc=5"
+      },
+      {
+        "source": "香港文匯報",
+        "title": "(有片) 樹仁大學網上表格系統外洩職員及學生與家長等資料涉逾7700個賬戶- 香港",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5fQXRUY1dULVZfVmRhYjBaTGhwUEZTZFdRLW05Ui1zLXJtUU5IZHJXeGU0bTBDTC0xLWYyUmdvdVNwNTFXZ1pFc29RTDE1Q3liVXl5WnBjUFFYUkRHMkxLOTEzX2VWZkZDY0lqYjNMbTBTYXBMTUhj?oc=5"
+      },
+      {
+        "source": "Dimsum Daily",
+        "title": "Personal data of over 7,700 accounts leaked in Hong Kong Shue Yan University eForm cyberattack",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPY2FJNkRDVHhVa3dhT2R2ODNVVmRjZkk4Q3c4azRQaEMtZkVVX0xRSXZOM0NYRHJnbk1kU2Rnd1g2QlVPZldhY055WU9hbk9MdUlCZF9td0NYWlQyR1lsV1NrczREc1dSeWJ4TjBmdDBZZjZYOGlZYzlwelh2bURWVjBOVGE3ckF0YWpqeFlscDl4aXUta192UTFLdlhGWnZkNlZRT213bHdqNlAybVItYjZSdDdIay00SEswS01R?oc=5"
+      },
+      {
+        "source": "香港文匯報",
+        "title": "仁大聖保羅男女中學逾萬師生資料外洩- 香港",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB1NnEyYWFXVVpya2NnUG5zdENtcWwwMDFYRnE3X1dscjRNVktCbHIyQTNnTXlpTGlWN3B6d1RRU2duaURVbTJqM3docWVaWHJTY2puRFBMRjlMd0QxWGtJZk9jY1RPNF9GS0p1RHFxdVEtY3dEeWNR?oc=5"
+      },
+      {
+        "source": "TechRitual",
+        "title": "香港樹仁大學eForm外洩逾7,700帳戶資料｜資安新聞",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13VkNVa2xYaUZ5S2VTbERwUGhUMmtqZFBoQ1c5ckJhUFgwOUZDc2loQUpFNHdJRlFOVFVIYUlnWS1XR0lBeWx5aUJIaVdrUjE5SUlHMm1US2cyOERETThzMS1HN0F6bTRsSEktR0dQWnI1V09MRzNr?oc=5"
+      }
+    ]
   },
   {
     "id": "ea0c1c709a66",
@@ -751,6 +912,11 @@
         "source": "South China Morning Post",
         "title": "Hong Kong firms must report data breaches within 48 hours or face hefty fines",
         "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbV9xUkx3MXkySDJ1NDF0RXJ5aVBjM1l2WFk0WmJRZGF6ZjZkcVo4bzAyeGtNUTlIempjQTF5VXR2WU9NX2plQTBHaWVCUXRRR2l6V015Q3I5VjBZdnJoVEZmeEk2Y28xWFltVWxUMmE1ZHltM19RWEFBM2ZxU0xFOUd0YndacnI2MFpKZzVLdkRldWMtMUhYQWNkQVd6bUp6VWFLSEtJUVFzdFFueV91ZzhtcGsyTy1TY0dhYktBVGd1NFNOM3pJQzlQS0xnd9IBzgFBVV95cUxQTTBqekFqNzN2eG9LVWtBekpDQUtMcXRoeTVKS2swUHJ6VkNEaUh6cldBaFpITmJfeUNxckpHc1VfazZSY0ZyV0pzY092Uy1Uakg4cnVhbVk3TUFfOFV2MlI3QVhhb2otUmNUbDFiOEM2ZUpjaEx2T0pGTElWNDFOZGdIdHM5SDFGLWZNWFlMYVI0S0MyZ2ZhX2dUcGhfVWZxbkNfa0EwWG1INlFwbENkdWMxdlNPNmdBMUtMcXB2SlhReXZybGpLN2NCWGMwZw?oc=5"
+      },
+      {
+        "source": "South China Morning Post",
+        "title": "Hong Kong firms must report data breaches within 48 hours or face hefty fines",
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbV9xUkx3MXkySDJ1NDF0RXJ5aVBjM1l2WFk0WmJRZGF6ZjZkcVo4bzAyeGtNUTlIempjQTF5VXR2WU9NX2plQTBHaWVCUXRRR2l6V015Q3I5VjBZdnJoVEZmeEk2Y28xWFltVWxUMmE1ZHltM19RWEFBM2ZxU0xFOUd0YndacnI2MFpKZzVLdkRldWMtMUhYQWNkQVd6bUp6VWFLSEtJUVFzdFFueV91ZzhtcGsyTy1TY0dhYktBVGd1NFNOM3pJQzlQS0xndw?oc=5"
       }
     ]
   },
@@ -926,6 +1092,11 @@
         "source": "香港文匯報",
         "title": "香港作曲家及作詞家協會遭黑客勒索私隱公署指涉逾4900人會員資料- 香港",
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SVFNTVW93TjJBUDVrS0RjMjFDSHhUVFIwMFJ5Yk1CQktia3FLQU5xd0dKQXd6LXdWczM5bTVDTnoxdXFXWFVGNUJ6VDdXQWx0WmJVZUVtTElnUlhlaWlONGF0RmgzcG5ZQk9RNE5mQi04V2pnd2NN?oc=5"
+      },
+      {
+        "source": "dotdotnews",
+        "title": "香港作曲家及作詞家協會遭黑客勒索私隱公署指涉逾4900人會員資料- 港聞",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xaThOVnVvY3pCaE13YWNiVHpEZGtyV011aEpjbG5rYzN3LU11enVFTmtWdGRwUXJ1N1htNHEwc3ZpVVY2ck9MZVpiLTJ6ZjUzTXFVYmxlUFJmLWdFdjd5MEhwMkRlaDByczEtMkZUTmFJeUZJQ1VDVmFn?oc=5"
       }
     ]
   },
@@ -1241,6 +1412,18 @@
     "sectorCategory": "Transport & Logistics",
     "industrySubCategory": "Transport",
     "severity": "Medium"
+  },
+  {
+    "id": "817d24d23236",
+    "publishedAt": "2026-12-14T08:00:00.000Z",
+    "firstSeenAt": "2026-12-19T04:51:25.743Z",
+    "title": "Hong Kong Fortress and Wilson suspected data leak; Privacy Commissioner launches compliance review",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vcWdBNk9vbUR2VVdMMmZjREVYeWFmS2FMdWF1V3pkOHRJMWRPT1gxQmxBZHpkVW1QSzdRelNWRW9QOFU3dW5fVmczd0dhQ2lUZGtTeGpwUk5lZXNiLUdkaW1CQjRxZzFV?oc=5",
+    "source": "TechRitual",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
   },
   {
     "id": "202a4236a1fe",
