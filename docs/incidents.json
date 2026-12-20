@@ -1,5 +1,70 @@
 [
   {
+    "id": "bc00fe8e21ff",
+    "publishedAt": "2026-12-20T03:39:17.000Z",
+    "firstSeenAt": "2026-12-20T04:40:12.801Z",
+    "title": "網絡攻擊 生產力局黎少斌籲企業設輪班制應對長假或周末事故",
+    "link": "https://news.rthk.hk/rthk/ch/component/k2/1882207-20261220.htm",
+    "source": "香港電台",
+    "summary": "政府提出修訂《私隱修例》，設立強制個人資料外洩通報機制，建議資料使用者通報指明時限訂在48小時，違者可被罰款最高800萬元或全年營業額10%。 生產力局總裁黎少斌在一個電台節目表示，企業要考慮在周末或長假期時的應對，建議企業設輪班制度，即時應對一旦發生的事故。 黎少斌認為，要考慮企業與第三方服務提供者之間的溝通，企業亦可考慮將合規要求，轉化成為自身的競爭優勢。 編輯：汪溟曦",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "be087b3f02d0",
+    "publishedAt": "2026-12-20T03:09:48.000Z",
+    "firstSeenAt": "2026-12-20T04:40:12.801Z",
+    "title": "生產力局說網安事故續升 人均已流失一次個人資料數據",
+    "link": "https://news.rthk.hk/rthk/ch/component/k2/1882203-20261220.htm",
+    "source": "香港電台",
+    "summary": "生產力促進局表示，根據公開資料，上月本港有25宗網絡安全事故，而本月截至中下旬已遠超上月數字，趨勢仍在上升。涉及個人資料人次已超過750多萬，每人平均已流失過一次數據。 政府為合資格中小企業及非政府機構的高風險系統，提供單次免費人工智能保安掃描及整改後複檢。負責的生產力局、數字信任及人工智能轉型部總經理林浩諾在一個電台節目呼籲企業和機構盡快申請，截至昨晚已接獲850宗申請，正進行掃描的有逾100宗，另有20多宗即將完成。他說，會在首次掃描後提供報告，標示風險級別，給予3至4個月時間修改，再安排掃描複檢。…",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "severity": "Medium"
+  },
+  {
+    "id": "3f4c794eb9ef",
+    "publishedAt": "2026-12-20T00:20:00.000Z",
+    "firstSeenAt": "2026-12-20T04:40:12.801Z",
+    "title": "當校長也以為學生資料「不值錢」——從 752 萬人次外洩看 AI 時代香港私隱修例的亡羊補牢",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMEM2TEE3Y0NTNTdYdXZYb19tY0IxQk85SHlud3oycnctd2VFbWFMMlJpWVJvTjZPU2FTUkdGWHROX01rVWVScnJmOXZIejRRVXk5Y3hhSWFyeDgzWnhwd0hiQ3hqWVlwV3RPNHNJMzc3TjdsM3dSUFd6RGRtSFczaGF1TlZPanlpOUc2dXVOdGJQMUkzWmRoSFUwcnNRQQ?oc=5",
+    "source": "unwire.pro",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
+    "id": "7abec68c028d",
+    "publishedAt": "2026-12-19T08:33:12.000Z",
+    "firstSeenAt": "2026-12-20T04:40:12.801Z",
+    "title": "Gradual resumption of eClass services days after hack",
+    "link": "https://news.rthk.hk/rthk/en/component/k2/1882131-20261219.htm",
+    "source": "RTHK",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "74df4f872fff",
+    "publishedAt": "2026-12-19T07:21:39.000Z",
+    "firstSeenAt": "2026-12-20T04:40:12.801Z",
+    "title": "Hong Kong Moves to Enforce Strict Data Breach Reporting Requirements",
+    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObDJWcUZBXzVqSzdwR29jQnR4ZnhGZ2NfWWZ4LWFWa3pkRi1jeS16ekltTGpJanlWcTZDb1R0M200VU5OUmdTRE90c2ExR2NIdnRyZG5qSkUyX0hZXzN2R21TN0ZfdS15X2RpeDZnX0VsUG5PV0JSUGk4QWJtUkhhSTR6YTZZRHVBdzQ5ZlBDQUNQLVlyN1B2clNZNndRZnM?oc=5",
+    "source": "Mena FN",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Hong Kong Moves to Enforce Strict",
+    "severity": "Medium"
+  },
+  {
     "id": "f21f99640114",
     "publishedAt": "2026-12-19T02:38:31.000Z",
     "firstSeenAt": "2026-12-19T04:51:25.743Z",
@@ -57,7 +122,14 @@
     "breachType": "Data leak / exposure",
     "compromisedData": "Bank account details",
     "estimatedAffectedCount": 5000,
-    "severity": "High"
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "香港文匯報",
+        "title": "醫衞局研究基金系統資料外洩方保僑：估計攻擊者先奪取高權限賬戶- 香港",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02WEpKQ0xWcjByVWliSC1Jb0RpNXJQSDRZSHdqdEJLNl83VDJnNGVpaEdDam5XblA2SmVQb3RxNnQ3NXNKQkVNYzJPMnBiOUJpVlhyakRYb3N4bFk0SDE0SVJDQmcyX2VfQ3hYR04xODM2WGZCOWlz?oc=5"
+      }
+    ]
   },
   {
     "id": "6829e8f35d56",
@@ -175,6 +247,11 @@
         "source": "South China Morning Post",
         "title": "Hong Kong insurer suspends online, app services after detecting cyberattack",
         "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNlZiRTFBdzJSa1hmbTRvRTJaaUYwZ2h6Umg3ZlNNZlN4a1NpWDBzanc5Q2pqa21rRGN3d19BZnJzcEt3ejB4Z3VoR3FLYVFtVFNTcVZDRkotalBBODYybFYyWUdhTzJPT0FmMTV0N0hpWTRRNTdoWUdLOVdtWDVyUnUwVmZRQWJQNS1nRWY4bDJGVHlYWWRxTnlJTmtwZm0zR0FLTXhWY1RsWlNqSG8td0gxMzFObWw4QmUzRTgzLUs4cEozUVhGRlEtc01PTUlNWDZKNXJCczFLUUUzMEt0VW1n0gHiAUFVX3lxTFBscG1ldTc1UFVDU2tZbUZhWjV5Mmx1Nkw2a3dyYWk0MmVTTkNKMW1xQm5XVEt5SXJxQm5JYkkwZjVUREVkVkwyLXhxOWotTTlrWV9oR0M2UDNLOWFpejY3aUFJdncxZFZfeXQ0U1Q3ZWNWeEVlWkM5T2J4aFIwSGtUeDBHZkY5WlZ4dmtFS2NFdGV1b2tBQVB2c3BGeUdoemRHZTJrLXd1bGJZeExERnVZWUEwaDdNLS1URWZRTEVCZXBPVXdmSFFVSFQwV2Jjb1plSnZjcDRCRG9sWlVwLXFUM3c?oc=5"
+      },
+      {
+        "source": "AD HOC NEWS",
+        "title": "AIA stock: Blue Cross suspends online services after cyberattack",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUFpjMTNneWdmSXNaTVFSR3lEaU85ME5nNlBJYmZfRGNkTnlMSENQV0RFbHQ3VzZaaDEyd1JDal9JUTUyTS1QbmR6R3ZIRkVRQ0lBVl9DdW50YTNBeG1oSTVqUGtFRUYzbDBKYlZxbEt3Sm51eXMwd0R1Q2xFVTQ0czM0bFRoS1FPRFQwTFFlM3FTQ0V4THVEZ0hCNjZ4MXBYLUp4RTZUZHVRVnJzZ1J0cDJiYUZUY1BDcmM5VjZuWHJYNC1y?oc=5"
       }
     ]
   },
@@ -344,6 +421,11 @@
         "source": "TVB",
         "title": "樹仁大學再有資料外洩 涉網上表格系統逾7700個帳戶",
         "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQVXo1eDkwU2tkMVFQS0ZHYVNjMlRReExmOUVTdGVEaXNIUjhiemtzZW9QODJFbllDbG51VmVkdHc0VmFQVXVudHZfT05RdUNRSWl2ZTlyWUhKZXhzNlFxeDNibGdPS0JOVEVhR25HS1NJbUxxb3NMMHZFdDhqMWFjWWdzSUJvWmUzRW9HYlpsb2RxS0M2Q2kxVDVVODd0VWRwNWh2ZTRrbzZUQWJVQUFEaXhrMFdQU0gxRnZDUUI1eDFTRXFBemIwVEc2cllyWEJfSzFDU0hKZkROdnRpdER4Smg3UE9zTDB2REdPckhiMFV1YW9KVlk4QVRZN2xaZXZBUHJlNU5tNEJHOXlGQkVyam9TOUNKVkRvY1JYUEdnR3pxNXdrRkkzTzhLMEl2NDJwWVBZTDhQc2lwT0pvQnhuY0dRWkFXNDNz?oc=5"
+      },
+      {
+        "source": "堅料網",
+        "title": "樹仁大學再發生資料外洩 涉網上表格系統逾7700帳戶",
+        "link": "https://news.google.com/rss/articles/CBMivwRBVV95cUxPck5fTWg2dDdRYmVqWlBHdnlqejdCaU5Db2hHRGktQnBGcW1lX0ZSYkNJOWZkdkwtalg1RWdWRXJSWEktc1Q3cnJzbjZTb1pYZUVXdC1hRlVCZV9qVzFhc1dBVGNxZ1NnWmhvb2Nub2Q2eDhBamJSaVhYSzlQTnRYZmE1aWN3U0NfSDAxdTBsdHF3RkwwbkJmYms0NXZjdUptZzlVRElqVXFDYWFhaDliQVdaZElZTThlckZBcjFSVXpEcUZoV3VTemFFaTVlSnd4T2VSSExUU2Jfb3hGV19YeDZ6YzVvc202OEpvbEgxV2FvX2UyV0dlUmFaMVVPZXJyeURjY3V2a2ozOThVU2ZaMU1SZzlhYjRyZUp1MzJ0SjFjSXoxaDM2dkJSR2syNllyMjNRMjZMUDRNTmNqMW45NEJsUGFnTmtpcHpSbGpaNUVoY0ZCTWRNTnZsRXJqM1FDR3EzSUdEVEVSRkNieEZPSzM3cktRUnBMLWdTVXFIcDNxSWtvOGpIM2FuWnp1T3JCTE5LalZFcjhnZF9lc3B5aDBQRjBUTE53MUl4dlBWR0pVSjU1VjE5MlBSWEdNd1Ita3hra3BiX0pYR2FycThNeTIyZDE5WTVIcGpJbmNpcnQ4OE9rNXYyT0Y3WEtYLWZGb0NsX3dSem45UWI1ZUlkLWdUZGJGUWV0NE5JZEg3OGtiNHBZNFdwX3NSNlNzdVJZMkxib3FhNXRJN0F4OVQtdUlZbm9yUmg5RmVsUmhGOA?oc=5"
       }
     ]
   },
@@ -612,30 +694,6 @@
     "severity": "Low"
   },
   {
-    "id": "55c158a1918f",
-    "publishedAt": "2026-12-16T10:02:54.000Z",
-    "firstSeenAt": "2026-12-16T11:37:44.357Z",
-    "title": "eClass遭網絡攻擊 聖保羅男女中學確認屬受影響學校之一",
-    "link": "https://news.rthk.hk/rthk/ch/component/k2/1881778-20261216.htm",
-    "source": "香港電台",
-    "summary": "校園綜合網上平台 eClass遭受網絡攻擊，事故涉及約50間本港的學校。聖保羅男女中學公布，該校是受影響學校之一，將正式向個人資料私隱專員公署通報事件，並全面配合所有的建議跟進措施，提醒家長保持警覺，提防可能出現的「釣魚」詐騙。 校方在校網公布，eClass的電郵、點名紀錄及電子通告服務將暫停，會轉為發放紙本通告，提醒家長若收到任何聲稱來自該校或 eClass的郵件、電話等，須保持謹慎；若無法確認訊息真偽，應先直接向校方查證。若eClass密碼有用於其他網上帳戶，應立即更改有關帳戶的密碼。 eClass暫定本周五恢復服務。 編輯：李俊傑",
-    "status": "Unverified",
-    "type": "Incident",
-    "organisation": "eClass",
-    "sectorCategory": "Education",
-    "industrySubCategory": "Schools",
-    "breachType": "Phishing / Scam, Hacking / unauthorised access",
-    "compromisedData": "Phone numbers, Email addresses, Credentials",
-    "severity": "Medium",
-    "relatedLinks": [
-      {
-        "source": "China Labour Bulletin",
-        "title": "eClass cyberattack hits about 50 Hong Kong schools, including St Paul's Co-educational College",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVjMzbDcwTWtPYUluUmhGTkpnMjBlaDJaWmhLdGpwc05DdGdWZE8zclBvMmRjX090aThaRk9SWlgzOHNxek04OVdJY3NGdFlLWDg4djY5Rm1vazZtQjFFUkdBT2xtZ3JTRU9QRDlCbXJCUUpVZm54YU1QbFdJck0wejM3REhjWHJMLW53dnFaS203TEMwSlA2NDFDSXhhVWkw?oc=5"
-      }
-    ]
-  },
-  {
     "id": "c91fc3d48a09",
     "publishedAt": "2026-12-16T09:50:00.000Z",
     "firstSeenAt": "2026-12-17T05:33:17.986Z",
@@ -823,6 +881,35 @@
     "type": "Incident",
     "breachType": "Hacking / unauthorised access",
     "severity": "Medium"
+  },
+  {
+    "id": "55c158a1918f",
+    "publishedAt": "2026-12-16T05:24:15.000Z",
+    "firstSeenAt": "2026-12-16T11:37:44.357Z",
+    "title": "eClass遭網絡攻擊 聖保羅男女中學確認屬受影響學校之一",
+    "link": "https://news.rthk.hk/rthk/ch/component/k2/1881778-20261216.htm",
+    "source": "香港電台",
+    "summary": "校園綜合網上平台 eClass遭受網絡攻擊，事故涉及約50間本港的學校。聖保羅男女中學公布，該校是受影響學校之一，將正式向個人資料私隱專員公署通報事件，並全面配合所有的建議跟進措施，提醒家長保持警覺，提防可能出現的「釣魚」詐騙。 校方在校網公布，eClass的電郵、點名紀錄及電子通告服務將暫停，會轉為發放紙本通告，提醒家長若收到任何聲稱來自該校或 eClass的郵件、電話等，須保持謹慎；若無法確認訊息真偽，應先直接向校方查證。若eClass密碼有用於其他網上帳戶，應立即更改有關帳戶的密碼。 eClass暫定本周五恢復服務。 編輯：李俊傑",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "eClass",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Schools",
+    "breachType": "Phishing / Scam, Hacking / unauthorised access",
+    "compromisedData": "Phone numbers, Email addresses, Credentials",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "China Labour Bulletin",
+        "title": "eClass cyberattack hits about 50 Hong Kong schools, including St Paul's Co-educational College",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVjMzbDcwTWtPYUluUmhGTkpnMjBlaDJaWmhLdGpwc05DdGdWZE8zclBvMmRjX090aThaRk9SWlgzOHNxek04OVdJY3NGdFlLWDg4djY5Rm1vazZtQjFFUkdBT2xtZ3JTRU9QRDlCbXJCUUpVZm54YU1QbFdJck0wejM3REhjWHJMLW53dnFaS203TEMwSlA2NDFDSXhhVWkw?oc=5"
+      },
+      {
+        "source": "Hong Kong Computer Emergency Response Team Coordination Centre",
+        "title": "eClass Cyberattack Exposes Data from Around 50 Schools; HKCERT Warns Schools and Parents of Targeted Phishing Attacks",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOMEpTbmJmUFY4aHhLQkNpbnVNS2tJcllOSmZyOWJfSVdiTHdfblY0RDQ4V0NScHVJTzJzTFVUdlBwbEg5aFhJRFVWTjJJaTFmUXA1ZDExNVhLVmRVelR4QU5PM3ZXM081MFVfTWs4UzlVMzRWbld5VDkyd2FUd19zdUxmMDFhOUg4QmhKa2s5VjBfTDd2QjdTS19EejBZSmhGb2NYbE5scHhkeWw0LVFta1ZmNXJvUUhnbEhmRllpbFdvNXVXdGpBeC1sM2hJZW1BeW00MS1HNGVTLUZa?oc=5"
+      }
+    ]
   },
   {
     "id": "adc404294010",
