@@ -1,5 +1,49 @@
 [
   {
+    "id": "9a8792d9850d",
+    "publishedAt": "2026-12-21T03:16:05.000Z",
+    "firstSeenAt": "2026-12-21T05:09:02.082Z",
+    "title": "鴻昇證券系統曾被入侵 證監會：要求相關券商審查及舉報可疑交易",
+    "link": "https://news.rthk.hk/rthk/ch/component/k2/1882297-20261221.htm",
+    "source": "香港電台",
+    "summary": "證監會發言人表示，就鴻昇證券近日發生網絡安全事故，證監會迅速聯繫相關券商，要求審查及舉報可疑交易，並按照相關法律及監管規定，採取適當措施保障有關款項。 證監會將繼續密切監察事態發展，並在有需要時迅速採取行動。 鴻昇證券上星期四表示，交易系統發生未經授權的第三方入侵安全事故，實施臨時交易安排，包括暫停帳戶線上操作、暫停所有客戶網上交易平台及流動應用程式操作功能。 鴻昇證券發言人接受本地報章訪問時表示，發現事故後，已即時通報證監會、港交所及警方，並全力配合調查；並呼籲監管及營運機構在相關交易正式交收前採取適當措施，包括暫緩交收、發出禁令凍結涉事券商戶口等。 編輯：羅煒皓",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "鴻昇證券系統曾",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "54ded4d3e9ba",
+    "publishedAt": "2026-12-20T08:30:07.000Z",
+    "firstSeenAt": "2026-12-21T05:09:02.082Z",
+    "title": "How many more data breaches before companies in Hong Kong act?",
+    "link": "https://www.scmp.com/opinion/hong-kong-opinion/article/3378500/how-many-more-data-breaches-companies-hong-kong-act",
+    "source": "SCMP (Hong Kong)",
+    "summary": "A Hong Kong business owner recently told us what happened when ransomware attackers broke into his company and stole confidential client records. The word he used was not “anger”. It was “shame”. He had not reported the breach to the authorities or spoken publicly. As far as Hong Kong’s official…",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Ransomware",
+    "severity": "High"
+  },
+  {
+    "id": "c48bced45b60",
+    "publishedAt": "2026-12-20T05:22:21.000Z",
+    "firstSeenAt": "2026-12-21T05:09:02.082Z",
+    "title": "More cyberattacks ahead, HKPC warns",
+    "link": "https://news.rthk.hk/rthk/en/component/k2/1882211-20261220.htm",
+    "source": "RTHK",
+    "summary": "Cyberattacks and data leaks are surging in the city, with incidents in December already surpassing November’s tally of 25 publicly reported cases and more than 7.5 million personal data records compromised, the Hong Kong Productivity Council (HKPC) said on Sunday. Speaking on Commercial Radio, the…",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
     "id": "bc00fe8e21ff",
     "publishedAt": "2026-12-20T03:39:17.000Z",
     "firstSeenAt": "2026-12-20T04:40:12.801Z",
@@ -617,6 +661,11 @@
         "source": "RTHK",
         "title": "Evening News on TV32 - Dec 17",
         "link": "https://news.rthk.hk/rthk/en/component/k2/1881936-20261217.htm"
+      },
+      {
+        "source": "RTHK",
+        "title": "Evening News on TV32 - Dec 20",
+        "link": "https://news.rthk.hk/rthk/en/component/k2/1882237-20261220.htm"
       }
     ]
   },
