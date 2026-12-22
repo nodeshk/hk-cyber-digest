@@ -1,5 +1,371 @@
 [
   {
+    "id": "75022b389e8c",
+    "publishedAt": "2026-12-22T06:05:08.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "Hong Kong: Gleneagles Hospital suspends app after data breach",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMDhzQXllcWN1LW4wMUlkRW8wZjVhdzhLXzROdmwzV2hIbGZSNDI4dVAxSlMzWDRmRHVOaFlOdTJ5eGo1M2dVYkFkZ3Y4U0VDMEVEMEl2Y2tTT0IyQ3JCaThscEFGUmdDeGp2QXNoeUNzdk9sT1dhRFZzSzVHVEFWNGU0YnVGREFzV3c1cUw1QjBKeGxyZGpuX3ZESGU?oc=5",
+    "source": "Healthcare Today",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Hong Kong: Gleneagles Hospital",
+    "sectorCategory": "Healthcare",
+    "industrySubCategory": "Hospital / clinic",
+    "severity": "Medium"
+  },
+  {
+    "id": "8839c6b6d200",
+    "publishedAt": "2026-12-22T06:00:16.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "Hong Kong finance staff scrap Christmas holidays amid cyberattack fears, sources say",
+    "link": "https://www.scmp.com/business/banking-finance/article/3378945/hong-kong-finance-staff-scrap-christmas-holidays-amid-cyberattack-fears-sources-say",
+    "source": "SCMP (Hong Kong)",
+    "summary": "Some staff at financial firms in Hong Kong are cancelling their Christmas holidays to monitor computer systems and guard against potential cyberattacks, as a wave of hacking incidents puts the sector on high alert, according to multiple sources. “Hackers like to carry out attacks during the holiday…",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Financial services",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "b7db3a0a7960",
+    "publishedAt": "2026-12-22T05:54:21.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "Data breach fines to depend on scale and precautions taken: privacy chief",
+    "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378953/data-breach-fines-depend-scale-and-precautions-taken-privacy-chief",
+    "source": "SCMP (Hong Kong)",
+    "summary": "Hong Kong’s privacy watchdog will consider the scale of a data breach and the precautions an organisation had in place before imposing administrative fines under a proposed framework to counter a recent surge in data leaks. Privacy Commissioner Ada Chung Lai-ling said on Tuesday that authorities…",
+    "status": "Unverified",
+    "type": "Incident",
+    "severity": "Medium"
+  },
+  {
+    "id": "2028eff858a5",
+    "publishedAt": "2026-12-22T04:08:26.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "鍾麗玲指企業決定要否通報資料外洩 視乎資料性質、當事人類型",
+    "link": "https://hk.news.yahoo.com/%E9%8D%BE%E9%BA%97%E7%8E%B2%E6%8C%87%E4%BC%81%E6%A5%AD%E6%B1%BA%E5%AE%9A%E8%A6%81%E5%90%A6%E9%80%9A%E5%A0%B1%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E8%A6%96%E4%B9%8E%E8%B3%87%E6%96%99%E6%80%A7%E8%B3%AA-%E7%95%B6%E4%BA%8B%E4%BA%BA%E9%A1%9E%E5%9E%8B-%E8%AC%9D%E6%AC%A3%E6%A1%90%E5%A0%B1%E9%81%93-040826188.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "政府計劃修訂私隱條例，強制要求機構在察覺或合理懷疑資料外洩後48小時內通報。私隱專員鍾麗玲指，機構是否要通報，要評估外洩引致的損害風險以及受影響數量。 政府建議修訂個人私隱條例，強制要求機構在察覺或合理懷疑有資料外洩後，必須通報公署及當事人。私隱專員鍾麗玲在本台節目《時事全方位》指，要否通報視乎外洩資料的性質、數量，以及是否有客戶身份被盜用等。 私隱專員鍾麗玲：「譬如外洩資料涉及身份證號碼，當然比電郵地址更敏感，或者財務資料，例如銀行戶口號碼，也是風險較大的個人資料。還看受影響人的類型，可能受到甚麼實質的影響？例如社福機構外洩資料...",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance, Professional bodies & NGOs",
+    "industrySubCategory": "Banking, NGO / charity",
+    "breachType": "Data leak / exposure",
+    "compromisedData": "HKID numbers, Email addresses, Addresses, Bank account details",
+    "severity": "High"
+  },
+  {
+    "id": "4139f789960b",
+    "publishedAt": "2026-12-22T02:46:17.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "鍾麗玲：違反強制通報機制罰款額考慮受影響人數及外洩資料多寡等",
+    "link": "https://news.rthk.hk/rthk/ch/component/k2/1882433-20261222.htm",
+    "source": "香港電台",
+    "summary": "政府建議修訂《私隱條例》，包括設立強制通報機制，機構如果察覺發生資料外洩事件，必須於48小時內向個人資料私隱專員公署及受影響客戶通報。 個人資料私隱專員鍾麗玲在本台節目《千禧年代》表示，現時資訊傳播速度非常快，不少個案顯示受害人網購後，同日或翌日已經收到詐騙電話，將通報時限設於48小時內的初衷，是希望盡快保障資料當事人的利益，減低損失，遏止資料外洩的範圍擴大。…",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Government & Public, Retail & Consumer",
+    "industrySubCategory": "Government, Retail / e-commerce",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
+    "id": "8312cc651766",
+    "publishedAt": "2026-12-22T01:13:43.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "資料外洩限48小時內通報 鍾麗玲：有合理懷疑就要報",
+    "link": "https://hk.news.yahoo.com/%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E9%99%9048%E5%B0%8F%E6%99%82%E5%85%A7%E9%80%9A%E5%A0%B1-%E9%8D%BE%E9%BA%97%E7%8E%B2-%E6%9C%89%E5%90%88%E7%90%86%E6%87%B7%E7%96%91%E5%B0%B1%E8%A6%81%E5%A0%B1-011343763.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "政府計劃修訂私隱條例，強制要求機構在察覺資料外洩後48小時內通報，私隱專員鍾麗玲指只要有合理懷疑就要通報。 私隱專員鍾麗玲：「譬如一個機構發現可疑入侵，很多時候我們的執法經驗看到，IT部門員工可大概評估到入侵範圍是甚麼，客戶資料庫有入侵紀錄，看到有資料被入侵過，這個肯定是需要通報的情況。譬如收到數百個精準詐騙查詢指，買了該機構的產品後收到詐騙電話，這個也是構成合理懷疑，也需要通報。」 #要聞",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "compromisedData": "Phone numbers",
+    "severity": "Medium"
+  },
+  {
+    "id": "170a7b2dae20",
+    "publishedAt": "2026-12-22T01:07:05.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "資料外洩︱政府擬設48小時強制通報 私隱專員：初心是要盡快保障市民減少損失",
+    "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxNeklkNlNSc0dIbFNJTjVHYkhoRGRMMGhDOTh5V3lDQUtES1Btd3J0b0xEakFjM3c2SGFWaHk5Z1BQMU9vck1UM2otNnU1ZnFQRlpPXzZfMjdYRnQzM0pfSmdlbGszdVBfVlZySWZna1VSbzlWNlRCem05Umo0aWRuRmNMeURhd1ltMEpFRzdZazJsLXVnUEt2dUhrVUdZcF90N2NHcmp6QzFwanFsWHhEZE5rWFdqOTRLQkRoNE9lbmZBUWxMVkdOeTYzTUNWVTBMekltRlV0RUtlZE05bkRubXZSb3pDNHlFSXF1bDRVcVZyQWY3SXhvWEtCaG43NXVacmZ5di0zbG1peWxMVkdLLXdSOGhjTDVlT0ZXekFESnFRdVhuU21HMmp0Q0NHOG5SSlJSSDY0bHBSMUhNRUN2UzRoYzhWcVd4ekFKbnh0WEdfejRpeV9CRXhicjRDM0FNNXV0SGhrVzdQaVA1Q2RDTmZfelJIOUhsV1NDa2FBMUNYRUZoVTQyOGEzdXZ3cDVsOVAyOU1YUWl5cXZnZUg4cmhfVUpfblFPc0xqWkw3MUlUV3JicUdkVl85MTdLdzBtY2xiZHAwOU9aSFJTd2E5ZWJCYjZnRm9ySVE?oc=5",
+    "source": "星島頭條",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "breachType": "Data leak / exposure",
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "singtao.ca",
+        "title": "資料外洩︱政府擬設48小時強制通報 私隱專員：初心是要盡快保障市民減少損失",
+        "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQZkZ4OFFCVk81dWZ1cEVudHpGaVI3SVdKLTVlUEF4czUycWdGcUU2OWJCTWpkcjJfQVJGWFVVNV8xdVVadlBNaEF4TFNYNTNORzZ5RXJmWlQ2VmluZXAxOHE0QzR6SkFqSkVDN1cwajdlYjRwUVF4S1JOMGd5VEpFWFJ5eWtxUWFVVzk4cW1qVmNDU0Q1ZGxBVjM2NkVtbnB3MG5DNHpIM0g1M1VnTHJjWi1sdElzOVBlLWpxWnVFczN3UFFVcDBSeTMzLUY4SDR0c2J6eXg2YmRaT1lsaWtabWVySDlWWmJ1UHdGZWtSalN0ZzZDNmFKa1RXM2FuWU5HRy1UM1BSaFhPb2lRblU0U2JVOXdnOHlnQXBUbWpNR0FtR1hxa21tWll1ZEgzbVh6Z0VHZDVIUDQtSlhEeXZEeFZvUjQ0LTZsVUxyV0FwaUhzWGpubTVuYVR1ZjU1N3NoOGtnZ0NjVDdndG9CY2F0WHVoX0tqdFZMQWtobGZFcml0SFFyZHBrOExWQjRaV2hyMmtHcXFEUHdJNHBUcVJYck5wSzZHSEt3bXlKZnNyTU1Jbm9IMU9sM3BKLXExTktIb1gwS3QyWDRQLXRtNHRpbzJzYmpaMC1KUlJUTWUzVVNqOEdPbXNlc3h1MDlsc1FOSGp6a016U3k?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "f88ca954b4bd",
+    "publishedAt": "2026-12-22T00:38:10.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "私隱公署：首11個月資料外洩較去年增一半",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JeTRIVThmcXFCcUJkT0pXN2hNOTcySWpQY0VMM2xsZGlkcDdZdHhBWjdBY1ktdjlic0RWNDEwTGZUU0pOYzdqcU5ENmlEemd2NmlGYXVTTGpnSE5DQzZQbzBVbnZYTE9wS1JKeUFBZlZXLW80dEE?oc=5",
+    "source": "香港商报",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium"
+  },
+  {
+    "id": "a649f47f2e81",
+    "publishedAt": "2026-12-21T23:32:44.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "Zhitong HK Stocks Early Briefing | Hong Kong Exchange responds to suspected cyberattack on broker; China establishes mechanism for forming initial prices of new drugs",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMlBPdHRvZ202VWV4eG1uZmxWbjh6eUptNTA5TkR2NXRoTXlvRjdsM3BPM3B0OHFDaG5qXzR1ZGJGUGZWWW5aYjhPLWFsemlvWEhDbjVzcnlzNU8xZTZFZ29PSm5rV2lST2Rpb1NlRXp2SXZHS0t3eGYxOGtPUVVmc2ZyZ0RzejVsaUFacG5CM3FDUzlENVpmbG9WZFZDVm5rSS1ENkFKS1NFTDg?oc=5",
+    "source": "Moomoo",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "6b151b924d8f",
+    "publishedAt": "2026-12-21T20:12:30.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "Hong Kong eyes hefty fines for data breach reporting failures",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMGo2bjRTbF9aUkFfVmpUdkJiRFZ0WFBQWHZIQXVnbHBXMUpzRExDWlNacDhZN213aVN3MlhyaFJIZUhJZHpZVzdiTExCTVEzWWZ0Szh6ai02eXdJcEZDMm5DRG9nRHdXeVNSN25PY2hQRVBteWZfUk45U1VfdThIeDUzeDlkRU5pRmZwSjhSSnBIOTVGM0h2MjlubUs?oc=5",
+    "source": "Business Insurance",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Hong Kong eyes hefty fines for",
+    "severity": "Medium"
+  },
+  {
+    "id": "a0269345ef85",
+    "publishedAt": "2026-12-21T16:15:00.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "Rising AI attacks heighten data breach risks for major Hong Kong enterprises — Kaspersky warns against supply chain infiltration and AI-powered identity impersonation",
+    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxObFpwb0sxNzk1ZGlCMGlYN3ZtUWpFZzRSdFlfV1BqQTlyTDNDNVJJS1NDV3BHMnJ1YlZOVGVkVzNCdWxnaFduMjA2LXlablRoVncyQUttODVMN05Mc1Znd2xZSTF0N1RYaUxxRlJYckstcDlaLXVLd1BaTm02aGxtSUI3a1Axb0tEX0NxWWQwWFZhR1EtQ2hvaUgtYUxiT1RBSWZFazRodjhKMjRuTFBOM19GVkJwYmhDbFRjU3dxS1g2dXlybGM4OG43TENRTzhUOFFZOV9lbUtwSlRYSmx1cVJKOXhEYW9JYWtwUGhkSlJSbUo4N2VjRDVpSWNROVRhMzNwSTAwQk1uRUoxNmZNYThqbGhfODZGSmZZRlE2SkRNa0NlS3Y5Wk9Wa1hQLTdsekdmbUNfNWFmMGVi?oc=5",
+    "source": "巴士的報",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "organisation": "Rising AI attacks heighten",
+    "severity": "Low"
+  },
+  {
+    "id": "31e4519c4f5f",
+    "publishedAt": "2026-12-21T14:35:27.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "48-hour data breach reporting rule needed to counter AI attacks, official says",
+    "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378894/48-hour-data-breach-reporting-rule-needed-counter-ai-attacks-official-says",
+    "source": "SCMP (Hong Kong)",
+    "summary": "A 48-hour deadline for firms to report data breaches is necessary to ensure people are alerted to artificial intelligence-powered cyberattacks in the “shortest possible time”, a senior Hong Kong official has said, defending a proposed privacy law overhaul. Amid an ongoing wave of cyberattacks…",
+    "status": "Unverified",
+    "type": "Incident",
+    "severity": "Medium"
+  },
+  {
+    "id": "96d1a922b4f7",
+    "publishedAt": "2026-12-21T13:50:19.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "Hong Kong Brokerage Suspected of Cyber Attack: \"Penny Stock\"…",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BRmllTGVTNnFnRHFJZjM5RzlTVm1YYlMzWDhJQ0tJUk9CeE5kT3NfMFVyNmlOTzBFOGVCTjdlZ0JjT3FJVGIxandGaEwtWlBQUnc?oc=5",
+    "source": "Longbridge",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "9ee8e7b2d4a9",
+    "publishedAt": "2026-12-21T13:41:01.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "String of Hong Kong brokers suffer unauthorised trades amid cyberattack wave",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOc2xHcWF1ZldOQ2tNX2xaSndfWlBMSVBHcHVGa0s4M3E3a00yQ3dmRVI4TW5YSUVTUnVVR2w3NVBKdWNISmxlTE5OQ1F2dVBJSlB5WkJKOXRoNDV3MTJUcUhCOGRma0liUUtoVmw2V3ZsckNGeEh6UTJuT19QS3FpTDNlR1ItM2NkLUphWXBmV3lFekQydVUxWWpHa1ZHbGFRQ2JyaHlzejQ0cTBXYzRURzVBTkZSTE9FT2lwYmpPQ2stQXNxS053UTlMekQyRlVY0gHQAUFVX3lxTE9lVTVndW1uTlBrc1lxUVZBYmtUZmFxOVVyNHFETFRsMHJVOEN4Rzdubjl1OEhFcnY3M2J4RUlLLUFRT0Q1cjExN2JXVWNfSGJjVE5RZWhlMlhRcnNsVGdBeTFTUFkzWFNTeWVUNjBQalByek1ZSHcxWEhYcFkwb3U3STZGVVdMWWtKdW1CdWdEa0VJZGVlS29ZeWRzNllTd29zcnFxQzlDd1NqbmxZNndfOGNnekFEbzY2bkhFVUtNb0ppY01uVHZBYm5teFJhems?oc=5",
+    "source": "South China Morning Post",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "2c6aee1a3d9f",
+    "publishedAt": "2026-12-21T11:27:40.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "證監會：券商未授權交易案 涉及13間券商",
+    "link": "https://hk.news.yahoo.com/%E8%AD%89%E7%9B%A3%E6%9C%83-%E5%88%B8%E5%95%86%E6%9C%AA%E6%8E%88%E6%AC%8A%E4%BA%A4%E6%98%93%E6%A1%88-%E6%B6%89%E5%8F%8A13%E9%96%93%E5%88%B8%E5%95%86-%E8%B3%B4%E5%A7%B5%E4%BC%B6%E5%A0%B1%E9%81%93-112740007.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "上周有券商通報遭黑客入侵。證監會表示，個別券商被進行未授權交易，涉及股份總值3500萬元。證監會呼籲持牌機構遇到事故要即時匯報。 證監會發言人表示，上周四涉及個別券商的未經授權交易，有13間券商合共出售總值3582萬元的環球戰略集團股份，當中有兩間券商經交易雙方同意，取消約765萬元的交易。截至周一下午，11間沒有取消交易的券商，已全部同意向警務處聯合財富情報組提交可疑交易報告，並暫時凍結約2815萬元的可疑交易所得款項，佔未取消交易總額約百分之99.9。證監會表示，正就事件與警方緊密合作。 據報，鴻昇證券上周四向證監會及港交所等通報遇到未授權第三方繞過驗證碼...",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "3920dd1bb939",
+    "publishedAt": "2026-12-21T10:22:36.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "渣打疑遭黑客狙擊死機45小時 金管局成立量子金融專家小組",
+    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOMk9EYk5qa3lQeXFEWlFwdW1yVjV3bkJQeV9SWWZqSnVURko2RURTTWpvUWJtWHVFMWZzdnkyeHJDYWlITGx3MUFibXhlbl9IWms0emN1aC1NT3lhUW16YUNKTkRTSFlyM3NlTzFkbkNpd05FTFpTZ1pqQmFqSEczYnpMQy1WMW9DbUdBWkFfR002TThVZDF6ZW43NU5ScjE5ODQ0ZmxNbEFCTVh1V2VaS24xdnNoU3QyVGdJMG9sQ0ZLeWItdDFiU00weVVBNGRYXzRNVW9FZlBESTVaRWVXTHhPUnJrQWxOLVNMR1pFcHIzSHlzNWRaRU50RTczbkZodWFUTDBkTTduc1dJLTFmb0FxdUROQVk4c0thRHRnVVpfQQ?oc=5",
+    "source": "BusinessFocus",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "渣打",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "cfebfcd48dc3",
+    "publishedAt": "2026-12-21T08:52:30.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "網絡攻擊頻生 金管局兩大專家小組推多項工作 鼓勵「AI對抗AI」",
+    "link": "https://news.google.com/rss/articles/CBMinwNBVV95cUxOUjc1Z1ZzT0E5QUF5elhXOHlSV3J3eGEySWU2MDhRdGxmSzE2Z1RJXzU0TG8wWjhmMlpFVDZsNWcxVjZZNzBBSkx6S2tTWHlISDROS1prSExpNXFZUF9Vd0hKOVVQS1VmZHo5LUhKcERMZUJKT1hEUDh2bVBQN2pJVTVGLW1iWV9SZ0draWpPNXRaZFJIRkg4WDBhWmNUZmxBdlhNVUs1WHVPbkpKX3hLYUJoVlZIWnk1SEFsRlV1c3ZUQ2J3RXRGZUs2NjU3RzI2QTlWSW5tVkZYbEV4T2VvU1Bzb2lVOFN4Wnh2dHdKVGxpekdUYXFKa3prMEp0U1hNY3pua0pyRXAyVHZqQnNFZDJEZjJtODZuNFRwWWk5NTZuVlFzcl9BNVpjVDNCOVJiSUtNU0h0TUtXS1hjWUNmNEVPVERLWWdldms5ZkVMeUFiVGo4eWJQYURFd2cyMVJYNERCU20tMVRqbEZyNldlTjBCYWtiRUw0bWE4c2dGYlQ2SnFkSWtaTzc4RWFYVjY3Z3hRRk0wS2VaWFFwZi1z?oc=5",
+    "source": "香港01",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
+    "id": "9fd2d4f3a9e3",
+    "publishedAt": "2026-12-21T08:00:00.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "政制及內地事務局局長在立法會政制事務委員會會議就修訂《個人資料（私隱）條例》以應對個人資料私隱和安全挑戰開場發言（只有中文）",
+    "link": "https://www.info.gov.hk/gia/general/202612/21/P2026122100489.htm",
+    "source": "政府新聞公報",
+    "summary": "以下是政制及內地事務局局長謝小華今日（十二月二十一日）在立法會政制事務委員會會議就修訂《個人資料（私隱）條例》以應對個人資料私隱和安全挑戰的開場發言： 主席、各位委員： 政制局（政制及內地事務局）和私隱專員公署（個人資料私隱專員公署）非常高興能在此向委員簡介《私隱條例》（《個人資料（私隱）條例》）的建議修訂，並聽取各位委員的寶貴意見。 截至十一月底，私隱專員公署已接獲345宗資料外洩事故通報，按年上升超過五成。有別於以往，本輪的外洩事故不少都涉及大型企業或機構，個別個案影響數十萬甚至過百萬名市民，同時造成「精準詐騙」及實質金錢損失，以至市民身分被盜用的風險。…",
+    "status": "Official",
+    "type": "Policy / News",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
+    "id": "34ae407433de",
+    "publishedAt": "2026-12-21T07:54:39.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "黑客入侵證券商交易系統操控交易方保僑：事件性質超越一般資料外洩- 香港",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5MdExJM2I1TWpZa2RQdWxyX0loNlVVN2EwMDFia05uOXJRdnYxX1lxT3J0UHp1QXFJcnNub1ZJRGlZeHBtTXBXOVY3cDRmcExpTk9mMWR5bG1lNF9qNi1iS1VwVTRRT3h6U0xCR0JyVTFoYm9tanpN?oc=5",
+    "source": "香港文匯報",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "7c2950e18296",
+    "publishedAt": "2026-12-21T07:25:19.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "黑客若入侵銀行偷走存戶積蓄加拿大存款保險公司聲稱不賠惹起恐慌香港80萬存款保障亦不保黑客襲擊專家教你5招自保血汗錢",
+    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRjFiV29QOS1HNHdPQjdqWTJRd0lmbGZ0eDdTLWRpb2xrZ2UwSXFuRXdlTXgzMXkwcERaZ2V3djY3SGxYelJzcGNsLVBwcWc0UmRjRDVyQ3dsbk81TUFSenZkNUdZZERBSEVRWm1fdXVocjJNZXJ6dVZiNmFoY0tfYjNTTkdZM1d3a3A3NFhocnpnYWtDTTgtRnhqdTJ6UVMzdzR3LXZ5VHNfR291NWpFcU85XzQ0YU1ZeXBJajVPRlFKZWdzeTFCOHNPRVAxalNlY1RRWjRHVDVzajRjUTJuT0ZxbnQwZlk1WEJ5UElpOW9ORldCVEFiLTRzaGNqSDA?oc=5",
+    "source": "BusinessFocus",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Insurance",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
+    "id": "315f57d16722",
+    "publishedAt": "2026-12-21T07:25:00.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "Hong Sing Securities Hacked and \"Traded Without Authorization\"; Hong Kong Stock Exchange: Voluntary Trading Suspension in Place, Monitoring Closely",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJdy11UW8wcklyWU5oQlpCYkpPOTlYOWFCMlNIakgtcnVINTgtMmV1OERlakZ1NEVudXVrR2NBOUJCM0pTRUI2aXNYLXl3UUQ3Q0pDZUVVN083RmVwNXZoc0hEaHJtS2FzbUlLS0VGb05YYmhEWUE?oc=5",
+    "source": "finance.biggo.com",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Hong Sing Securities",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "9753b2e35a90",
+    "publishedAt": "2026-12-21T05:29:54.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "HKEX monitoring hack, rogue trades at brokerage",
+    "link": "https://news.rthk.hk/rthk/en/component/k2/1882312-20261221.htm",
+    "source": "RTHK",
+    "summary": "Hong Kong Exchanges and Clearing (HKEX) on Monday said it was aware of a suspected cybersecurity incident and that suspected unauthorised trades had affected the system of one of its exchange participants, which subsequently suspended trading voluntarily. Hung Sing Securities said on Thursday its…",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "HKEX monitoring",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "34fa7df357ff",
+    "publishedAt": "2026-12-21T05:28:00.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "香港券商鴻昇證券疑遭黑客入侵致客户“被交易”財經新聞Financial News",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObXZnVDM4QTlZRWtDckRUNHdtRGUtdy1TTjRscEI1R3oyMVNfZElZSTNKMWlYelJ0Mm9zSTFaRGVjSEZqVlptUDFBci1ISE0zRnl6U0V4d3hldzd6ckt1T3ZrdzN3R2pZbmZWY1NqSkhwZE9TQmJRM1Z1SktyYTBaTXZTM2Q?oc=5",
+    "source": "AAstocks",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "香港券商鴻昇證券",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "AAstocks",
+        "title": "香港券商鴻昇證券疑遭黑客入侵致客户“被交易”",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBLOW5yRFM2RGpQSmw5ZVYzUndSbDdXOGR1aVUxRGZLU1ItNHRra1VuM0Mwa3lONWw5R2YwRmRMd1I0NUJ6dUowWldyR1BUem44REkxSThlN0VLeE90VURIQzdCaUh0VEhHWjRpaDhKaw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "b85f0147a1f7",
+    "publishedAt": "2026-12-21T05:15:00.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "Hong Kong Broker Hongsheng Securities Suspected of Cyberattack After Unauthorized Client Trades",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRUk4Qnp5bkdaTFJ5dUhscDlFcllqUlpnQjhCbWhUbGkyOWl0SmloM21jWkxjRnRyVWUtZHJKbkNpSHVXMkpjTHJacDhLekl3TzdabnI1YjEzTzhDWUsxYUN1MTVaTjFtWnZXcjVlNFJLdll5SFh5c2xUN1Jwal85M04xZ3NNU2pEQnNBam9JS0hoZTdCZFFVWDVpX01hMU5nbzJtcWxoaTF4c0lTa3owSm9kZUhncjIyblltMFc2YV9HczlnaXBORmd1NUsyc0trTVlJMUc1Tnp5cDJTXzU3MUhQRmt6bnhwYjdQN0lOdw?oc=5",
+    "source": "TradingView",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Hong Kong Broker Hongsheng Securities Suspected of",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "c2b11c7fea70",
+    "publishedAt": "2026-12-21T05:10:00.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "黑客組織勒索香港酒店稱「公開房客資料」 酒店：未確認資料外洩- 東張+",
+    "link": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOTlQxdlNibGZkMG1EZ0FBZ1E0NXZyTFIwQlY5ZUVPOGlxbkdZd3JkckF2WDdVaFZpVG5QMVFWOE42Vm4tbTZDeFZ1bXBhdUhsWDROVXp5ZEFwV1E3MGZRcVpVXzR2X1ppaTljVlRNbjdjVUxkNUN0QkJSaVBFdVAzaEFrYTZXczBFdEpvR0VsZFYyaEEyWTZuclpmUV9NTHo3LW9FSzVRTllWWWJDYlJJOHNGY2RqZUo0ajZnMjZDSVluclRlLWZwaHRySEFSOUNMT3U5VFpzb3BTclJuOWJtOEFkRk14TWRLY3I5ZWozVXNLN1JWaHRoeFc0a2ZyTUxRTHZxOXZ1Umpzc3ZnaFdJczBpWHh4bzQwd2xlb1haaUJhS19TSVltVkg0RTlFZ3NZYVlYem9KN3BGOG9NV2Z6UzExQ3pvbW5vOVI3dUY3UGdmUUZLNmgzVnR4akwtYTFndV9WWUI3VkNnUjg3NlRzd0IwZ1FQV2p6TkgzM0FSMFg1Qm9OZFZJMDM1UTBfR0s1ODdOTE5PRUdfWWJMd25CLUV1SFJaSFM2Z0NySGNEclA0WkdzOU9jSUM4cXVpNlRVSGFGZTZHNUVGcWdILUxVVk5fNXFQN2JPRFh3ZWVST2NMX0ducXpz?oc=5",
+    "source": "myTV SUPER",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Hospitality & Leisure",
+    "industrySubCategory": "Hospitality / travel",
+    "breachType": "Ransomware, Data leak / exposure",
+    "severity": "High"
+  },
+  {
     "id": "9a8792d9850d",
     "publishedAt": "2026-12-21T03:16:05.000Z",
     "firstSeenAt": "2026-12-21T05:09:02.082Z",
@@ -16,6 +382,30 @@
     "severity": "Medium"
   },
   {
+    "id": "00763967a7b4",
+    "publishedAt": "2026-12-20T16:29:00.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "羅兵咸：網安事件 公司或未知資料已外洩|香港經濟日報",
+    "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQRnZIWllqWWdld0gwTXo3ZHNZcXpXSHRMWUZWQURFUHFoUlVFNXM3UmR0WkNja3U1NVdaQUNTOTQ0eFdjYjFFY2xaTFg4Y1BGNVpWS2FwVUpEUTNlWUt2SjJXc2hNWm1SRDhkdVI4U1Z3U2NvYkJtcjJCb2JmOE5oX0NVTThGbG9JVnF1Z2JyTTRwSXJWc0NsSnRwZ18xMFVodFdTcmp6OHI1MV9xeWYyTVE1aVNSdUNraUZFWTJMRXNueHBvaGItMGlSVmx2ZU5QcmhNckp5dDVCcWlQNHFodnRxclBvT3BIdXBVbE9GT1Niei1PUUVGclkzZHBaT0h3WFZ4YlpvZUwzcjIzZFZvcEdRZUxtN19meFZuNWZTd2JiU0JheFYyR3lLQjRXUQ?oc=5",
+    "source": "香港經濟日報HKET",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium"
+  },
+  {
+    "id": "be23ad4b5e35",
+    "publishedAt": "2026-12-20T12:06:58.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "遭黑客勒索公開房客資料龍堡國際賓館：已報警及報私隱公署- 港聞",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3Z0VZRGFCSEVyRWNMdXZHajhYZ1FFTGJLNzJtc2RFTEJJT1RDM1hzSWtEWXpmYVI5STVtTTlRb3k2ekV1d3lLa0pGM2RZQXd2X3dkY3JNRDVnNlNEaER0aXN3RGN4TU5KanhqcTF2VzlrQkxBdVpocXpR?oc=5",
+    "source": "dotdotnews",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Ransomware, Hacking / unauthorised access",
+    "severity": "High"
+  },
+  {
     "id": "54ded4d3e9ba",
     "publishedAt": "2026-12-20T08:30:07.000Z",
     "firstSeenAt": "2026-12-21T05:09:02.082Z",
@@ -27,6 +417,31 @@
     "type": "Incident",
     "breachType": "Ransomware",
     "severity": "High"
+  },
+  {
+    "id": "911e4c400375",
+    "publishedAt": "2026-12-20T08:30:07.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "Opinion | How many more data breaches before companies in Hong Kong act?",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnBGTU1wWXhhWERsZTdzMWVBYjdVclFQVTRwUXIxRGZ2WF8zSGpKNVUtelJveEdZXzBlV2V3cFBJcUZmTnVxUkZxN2RPUVczUmZ6YmtjNWpLR3pNcldwM3NqeHhqUHVOVTZVZTFLRU5JQjVfNEhRRlJKbnJadnBRMGFDaFVCNm1WRy11Zjlad1Q0UlB0ZFE5Vk1KZDN6XzgxdlNiRlhoU1F4b1VfU1pGMGxFRWPSAbQBQVVfeXFMTm9PN1NYdVdfTnptYWVIdEpISXFKRFI5cTlPNFZmYTV4cFBRNG5ObjBrMUh4SHZ6Z29vZkdKY0l5ZWs3MG5PdXFqSWltWjNzTU5NcXJ1T3NpWjVTUEtHN0VZcWFuMFJJT0FWc1NCUEd4WVcwZTNCcXpYSnh1aldKVFA5bjRCeHpEVlpfbDdrX1lhV2d4TzhyU3JRTTN4eWdjQk1CVXl3ZzRMUHo1MWZzV1NmYkw4?oc=5",
+    "source": "South China Morning Post",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "severity": "Low"
+  },
+  {
+    "id": "8a7dce1413c5",
+    "publishedAt": "2026-12-20T08:02:49.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "本港券商集體遭黑客入侵繞過驗證短時間內狂掃股更精準大量散貨鴻昇證券：籲監管周一前凍結賬戶調查",
+    "link": "https://news.google.com/rss/articles/CBMiggVBVV95cUxOZUhMZEV1NTVZbl9jaXFnRWhKeW5jckRuRVJxSWtYQlVwUEhEVk5ONnJRQjllNDlTU1ZkbThnLXJQRk1ZZFk0VFp2Ri1ZdmIyOGVQTUZ1YnUwWEVjakNfN3RmbXRGTWJsNDNVZ2ZKNXZIanhVdWtQZTJ0aEpBVnctdVliQ0FIamhOeGc2TVl1bzhiX2ZPT1VPLVdQbjNCeE5xRlgyZ1R3QVBNbnpndGRXalNaX2lDQ0FQekYyWFMzdGdod2xDU0xHM09hRWtVdHpzSDY4ZEVWMkFZNFh0NVdSVnpWVFJsSHdKUzhmMU9DUkVpVjZfS2pWYkRmeUZSX3d4UmNRM1gwUVJORXRXSDBTM3NYYW1VN296eV9janEtYjFtNHBKQi01WFRZWjFENVgxUGFsUnV3WnVUYmVjN2ZmX1R5enNOc2lTdkFhTjRQYmtDR3d1aFgwVmdxVkdsdTlGbDdBNHJhYXEwQVdfa1dmTjItNkJxZmlaRW1naUlsYVdzOHNDUVJCQzF5SkFOeTFfekQ1NkoxNkRLNE11ZWlIZW5iTHlsWkw1MUVDWWltYzk5RXBhSnA5TldqT21pN3BDT2ZqVUlRSW5kc3lzd1FSU0RuU2xWcm5ZR1NCbkxRS0xIOFJxdEk4M2JmdnJSc09VWTNEVTI0MVg0RDJ6OVJZTW0zeTFRUjhiNkVBTFB0TTVzQWRsQ0xOTHhDa1g1OEFHOGduTklIVWVZU2tkTHIxNjRVR1ZJWTRxWlR2dGx4WW9FRmIxWGVLek5JV2RvYUVMQkUxeWhWcFFKR3B2SnNQamFsT0hhZXd6UllnalNEMnJzeTFJdDNHNGhzVGJfQU1rZWc?oc=5",
+    "source": "星島頭條",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
   },
   {
     "id": "c48bced45b60",
@@ -41,7 +456,14 @@
     "sectorCategory": "Government & Public",
     "industrySubCategory": "Government",
     "breachType": "Hacking / unauthorised access",
-    "severity": "Low"
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "RTHK",
+        "title": "HKCERT warns of scams ahead of Christmas shopping rush",
+        "link": "https://news.rthk.hk/rthk/en/component/k2/1882313-20261221.htm"
+      }
+    ]
   },
   {
     "id": "bc00fe8e21ff",
@@ -70,6 +492,18 @@
     "type": "Incident",
     "sectorCategory": "Government & Public",
     "industrySubCategory": "Government",
+    "severity": "Medium"
+  },
+  {
+    "id": "e614d5fc6b0b",
+    "publishedAt": "2026-12-20T01:35:00.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "Hong Kong cyberattacks show how AI has lowered the bar for hackers",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTENOODhKSGMtTFVrdm9fWDZGUk9qQlhfQWhfRzFTZTA1bjNZT2hPUzRJby13b3ZsS1JKemZ4cG14SEJVdF9razItaFlJMmpycldPUk12TnBZeGZFVngzTllGU2tNX0cxalBQNGNULWxrU3A1dUpYbUR2WjBKNUNZZEZtMm5CTDFiZko4OXdqYlI4SHFPbFVZN24yUklYZUpHaVoyZEFtQnNnd1JnakdUOEl6Sm45T3c?oc=5",
+    "source": "The Business Times",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Hacking / unauthorised access",
     "severity": "Medium"
   },
   {
@@ -255,6 +689,18 @@
     "organisation": "Hong Kong Shue Yan University",
     "sectorCategory": "Education",
     "industrySubCategory": "Higher education",
+    "severity": "Low"
+  },
+  {
+    "id": "781ca0d3f839",
+    "publishedAt": "2026-12-18T04:39:32.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "本港八成企業網安存漏洞雲端外判服務成黑客新攻破口- 香港",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1yTGRjcDNDcFFXakRfS0VvVWt2OU1pU05Hc205WXFfQTZMZ2FfT3JfSUk0d0hQcC1oYXlqZFNQNnpCSWx5WDkyMXFZSnRVbTR1WGhlQzFBbFQxVUtuaEdpZzV2aDJxbUtTRnkzX25UX05oMGpXZkFr?oc=5",
+    "source": "香港文匯報",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Hacking / unauthorised access",
     "severity": "Low"
   },
   {
@@ -470,6 +916,16 @@
         "source": "堅料網",
         "title": "樹仁大學再發生資料外洩 涉網上表格系統逾7700帳戶",
         "link": "https://news.google.com/rss/articles/CBMivwRBVV95cUxPck5fTWg2dDdRYmVqWlBHdnlqejdCaU5Db2hHRGktQnBGcW1lX0ZSYkNJOWZkdkwtalg1RWdWRXJSWEktc1Q3cnJzbjZTb1pYZUVXdC1hRlVCZV9qVzFhc1dBVGNxZ1NnWmhvb2Nub2Q2eDhBamJSaVhYSzlQTnRYZmE1aWN3U0NfSDAxdTBsdHF3RkwwbkJmYms0NXZjdUptZzlVRElqVXFDYWFhaDliQVdaZElZTThlckZBcjFSVXpEcUZoV3VTemFFaTVlSnd4T2VSSExUU2Jfb3hGV19YeDZ6YzVvc202OEpvbEgxV2FvX2UyV0dlUmFaMVVPZXJyeURjY3V2a2ozOThVU2ZaMU1SZzlhYjRyZUp1MzJ0SjFjSXoxaDM2dkJSR2syNllyMjNRMjZMUDRNTmNqMW45NEJsUGFnTmtpcHpSbGpaNUVoY0ZCTWRNTnZsRXJqM1FDR3EzSUdEVEVSRkNieEZPSzM3cktRUnBMLWdTVXFIcDNxSWtvOGpIM2FuWnp1T3JCTE5LalZFcjhnZF9lc3B5aDBQRjBUTE53MUl4dlBWR0pVSjU1VjE5MlBSWEdNd1Ita3hra3BiX0pYR2FycThNeTIyZDE5WTVIcGpJbmNpcnQ4OE9rNXYyT0Y3WEtYLWZGb0NsX3dSem45UWI1ZUlkLWdUZGJGUWV0NE5JZEg3OGtiNHBZNFdwX3NSNlNzdVJZMkxib3FhNXRJN0F4OVQtdUlZbm9yUmg5RmVsUmhGOA?oc=5"
+      },
+      {
+        "source": "TVB",
+        "title": "樹仁大學再有資料外洩 涉網上表格系統逾7700個帳戶",
+        "link": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQT2xjSjhnTWd3Qmd4cGI3N3NlU3ZFS0NNTnZDQ0xyakRDMFo5a0VKS1RweE5wb3gxVkxZWmdsWTdLc2xabWNyTG93eE00SGFWc2Iwd2dvQVVVaHhITU1BTk4zYmhlMzJMaG94ZkRhdmRDbVdfZ2V6SHlfREc0UmZlNkVKOGs0cUVQeTY0TTRoZWhEZWFLbVd5YzIyNjl1UHVIQ2dIWmh3MVRpc013U29HQ3FKcnlfUFFjb3pJcUJITDN2SHhjaGJ1dlk4WWE0LUNRbHdjQnk5dURsSW5yTHNWa21pOTB0UDJSYUE0UVF2d0tvR0lwZkxseHFPa051R2lKZlNOTFBzbXVmcThkV0JGM0owRU1TcW56V1lmdEhIZFJSaUYyUFNQQVlFcEUzWlJkWHJjS2tGaXIxSEJoRVFBNFphUU5wNlo0?oc=5"
+      },
+      {
+        "source": "香港文匯報",
+        "title": "(有片) 樹仁大學網上表格系統外洩職員及學生與家長等資料涉逾7700個賬戶- 香港",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85dFBRWWtQU0lwbVdkSkl5M2FPa21KTm1wMzlmMHpKNkExZndoNzFubG4ySU1YRUdyc0E4TWpPcFJjcW1EYmVreHNhSlNTX2RHeG5ZQXQ4eXN4bTlrVjJIWTlvbTZkVE5sVlpRbG9sRktzbnNiNFVz?oc=5"
       }
     ]
   },
@@ -626,6 +1082,18 @@
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13VkNVa2xYaUZ5S2VTbERwUGhUMmtqZFBoQ1c5ckJhUFgwOUZDc2loQUpFNHdJRlFOVFVIYUlnWS1XR0lBeWx5aUJIaVdrUjE5SUlHMm1US2cyOERETThzMS1HN0F6bTRsSEktR0dQWnI1V09MRzNr?oc=5"
       }
     ]
+  },
+  {
+    "id": "acde59ad2f6d",
+    "publishedAt": "2026-12-16T20:35:47.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "校園平台eClass遭網攻教育局責成供應商確保運作安全- 香港",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xNmpGMVdWeXBycTF3ei01clNtQXRwUzRhM2Ryd21MQUtSQ3EtMlpGRFlWNGQtY1Rlb0k4eHJwQmFfbXN0ZDQ0d0ZDczIxR2VqVUI0c190VENkcGR4Vkp0c0xwWEdmcDB1VHVWLWc1NjVwaWtHMF9z?oc=5",
+    "source": "香港文匯報",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
   },
   {
     "id": "ea0c1c709a66",
@@ -1096,15 +1564,17 @@
     "severity": "Medium"
   },
   {
-    "id": "cfa45b2a6644",
-    "publishedAt": "2026-12-16T02:52:24.000Z",
-    "firstSeenAt": "2026-12-16T11:37:44.357Z",
-    "title": "eClass遭惡意網攻學生個人資料外洩全港逾千校受影響- 香港",
-    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51T2c2dVZmVThmWFZlWmRJOHNJSF9UbGZwbmFyd1ZSZF9KQ3JEXzNNMS1WakVFTlpfR3d2TXRXSkViUGJ2SDVyNG44U3haX1ZxQkpsVElQNG9McGQ4T3lBblltTW9CYzc5TDN3dGd5VEhWbTFRY2Nz?oc=5",
-    "source": "香港文匯報",
+    "id": "1ae196ebc82c",
+    "publishedAt": "2026-12-16T03:20:21.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "SFC Sets Out Data Breach Expectations for Licensed Firms",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaUFGMTNsOUFoaS1CVHhwNVZfU1dEOFRqMnB6Z3MzaUNMMVR6NXVQSWhZV05wVHMtNE1sWUFKWFJ0eTF6S1RwcG56UTRSd194b0Z6Qm9LMXM3OUVoM0hmSU1oQlRPYk1hNmZwV1pNTVkyQVlZeFduMkVmYThrVVlEWXgzdw?oc=5",
+    "source": "Fintech News Hong Kong",
     "status": "Unverified",
     "type": "Incident",
-    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "organisation": "SFC Sets Out",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
     "severity": "Medium"
   },
   {
@@ -1120,6 +1590,39 @@
     "sectorCategory": "Government & Public",
     "industrySubCategory": "Government",
     "breachType": "Data leak / exposure",
+    "severity": "Medium"
+  },
+  {
+    "id": "cfa45b2a6644",
+    "publishedAt": "2026-12-15T20:53:22.000Z",
+    "firstSeenAt": "2026-12-16T11:37:44.357Z",
+    "title": "eClass遭惡意網攻學生個人資料外洩全港逾千校受影響- 香港",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51T2c2dVZmVThmWFZlWmRJOHNJSF9UbGZwbmFyd1ZSZF9KQ3JEXzNNMS1WakVFTlpfR3d2TXRXSkViUGJ2SDVyNG44U3haX1ZxQkpsVElQNG9McGQ4T3lBblltTW9CYzc5TDN3dGd5VEhWbTFRY2Nz?oc=5",
+    "source": "香港文匯報",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "香港文匯報",
+        "title": "eClass遭惡意網攻死機逾千校受影響多校改以人手點名有家長接電騙教育局促查保安漏洞- 香港",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1VU1NyUEs5QkRlS1JRZ1JLZWg3eTRad3FfN2xXcDl2THN0a0phSGlrU3RVLWg3U0VZYjc2aUNOa055N0tfYTZYRTRXTTZBbEpjZnF1aU40Q3ZDQVVRbGgwV0Y1YUZEMVpTaGpDTzN0MVhLTUZ5SVhR?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "4f815ccb0fc6",
+    "publishedAt": "2026-12-15T20:52:17.000Z",
+    "firstSeenAt": "2026-12-22T06:25:59.855Z",
+    "title": "WEEE·PARK內測系統遭黑客入侵約6700人私隱外洩- 香港",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5oU0hUclo4UkhOSmV0WTZ2cDlDZzNlSldkQVcyemVsb2VJU0tKVUdrSE80WlhHRTJfLWFYSF9HOHRNYU5oX2Zjb0VGdnRDMUZxeG1CRGg5QWRHWHFkcVR1Z2lxa2t4OXlCV2lmeG9adW9ZQTByNW9j?oc=5",
+    "source": "香港文匯報",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "WEEE·PARK內測",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "estimatedAffectedCount": 6700,
     "severity": "Medium"
   },
   {
