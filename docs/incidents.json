@@ -1,5 +1,374 @@
 [
   {
+    "id": "be43a5bac36c",
+    "publishedAt": "2026-12-24T05:21:01.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "IKEA 香港第三方物流系統遭入侵 約 16328 名送貨顧客資料或外洩",
+    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSFhtU0gxcjhsQy1wLWxNd2hVSUZmV0F0Sm1BSXIycHBIWkc4Uk9KMzZkeVNKVGl1TnA5OHB2ME42U21iRzhCUnliUUpXaW0xSmgzSGJBUUlnaVR5Y1VuaWE2SjJER2dsR0lGNjg5OVRwVHp2ZGZpanpNV0dNaURQamNrNA?oc=5",
+    "source": "unwire",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Transport & Logistics",
+    "industrySubCategory": "Transport",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "8165889da23a",
+    "publishedAt": "2026-12-24T04:49:43.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "Hong Kong: Zurich Insurance data breach hits over 38,000 customers, sparking probe",
+    "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRlpST3ZBbnNkcFB3Q1RrWHQ5SE00c3lfdS1uNFV1d0FrUnRZRUxqNVIwNHgwTktycUYySHk3cEFVM1NPWUZEN01PcENSVmd2SElHNF9sa3ZMRU42Nm5sX1V5bXU1VTIybzc3YmRrbFp1M2NVaHVXUkJnejcteklmZGpPRjdfTVZZUzVzLUFIdS0zYXkxRGtLM05uN2hSdmh0VUN5R1BpV09EcTVzZEpKWTh2LWFxZE43allPd2ZjdTZQY0dNTWFVbG5oRnBRaTFtTTIyNnVib01ZWTVLZGMxejFUNUFfQWpWaVgzcW13TWJ3dWlCTjBN?oc=5",
+    "source": "Asia Insurance Review",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Hong Kong: Zurich Insurance",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Insurance",
+    "estimatedAffectedCount": 38000,
+    "severity": "High"
+  },
+  {
+    "id": "8263fe81044b",
+    "publishedAt": "2026-12-24T02:04:08.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "專家憂聖誕新年期間網購增加騙徒趁機行騙 籲市民勿誤信",
+    "link": "https://news.rthk.hk/rthk/ch/component/k2/1882685-20261224.htm",
+    "source": "香港電台",
+    "summary": "私隱專員公署過去近兩個月接獲173宗「精準詐騙」個案的投訴，涉及金錢損失由約2000元至超過150萬元。網絡安全事故協調中心主管李子圖在本台節目《千禧年代》表示，資料外洩與精準詐騙有一定關係，當機構出現資料外洩後，市民的身份證號碼及訂單資料等流出，騙徒就會度身訂造「詐騙劇本」，包括假冒機構職員聲稱安排退貨或退款，市民一旦誤信，就會造成金錢損失。 李子圖說，市民容易相信騙徒的原因包括對方能夠講出真實個人資料，加上騙徒要求市民要在短時間回應，變相令人沒有時間思考。犯罪分子亦會利用人工智能 AI生成釣魚短訊，短訊內容和語氣與真人差不多，令市民不能一如以往單靠訊息有錯別字去判斷真假。…",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Retail & Consumer",
+    "industrySubCategory": "Retail / e-commerce",
+    "breachType": "Phishing / Scam, Data leak / exposure",
+    "compromisedData": "HKID numbers",
+    "severity": "High"
+  },
+  {
+    "id": "85590038eb61",
+    "publishedAt": "2026-12-24T00:30:06.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "Are your savings safe and can Hong Kong banks stay ahead of AI cyberattacks?",
+    "link": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379168/savings-are-safe-ai-now-hong-kong-banks-race-stay-ahead",
+    "source": "SCMP (Hong Kong)",
+    "summary": "Standard Chartered customers in Hong Kong woke up one weekend morning this month to a dead mobile banking app – and a nagging question: is cash under the bed now a safer option? Combined with a recent string of breaches that compromised the databases of Hong Kong’s ubiquitous payment networks,…",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "f2ce6b7d0a35",
+    "publishedAt": "2026-12-23T23:00:15.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "防住網絡攻擊不能只靠罰款——香港更缺的是什麼？｜論壇",
+    "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxPbEQxRDF4MFhyU0l3MnF6ZjNFQW9hZURKQnV5SzY1Mm5OMm5ENUk4ZDVaR2dNMVRkTldwZThzZkxSWk9BSlVjcjdtT3pUYldxNFRoVkthdW1xc1hVNmZsS3REMldrYmV3VjJnOFN2MTl3b1lBVnZXQ0p5dFRfTU1LenVhajdRQkZKQmR4d2NFUC16RE9SMHBqOFMydHJmVHpvOGowZGpzZkR0c19ya05Vd3ZDRHE0dkhkY1VVVDh5VEFYalRhZWtuNHo2VERTNzZWdUdkQS1xd1RNd3BjTUQtbWxTbnhzNXpyeFA4dDcwOE1WU2FnMHprLTlLNkFYamtTVE9VV1BLZEdRcmJTX1FDSUlmNjhPSmJlY0xvRklxR2YyajR2XzNpcUNJNGRtc2tSSHFFSGlRWjNhVWtuQ3BpbEl4QjZydGxMYVVyZGVKa0ktaXZvUDF1RUNUSUtEWDlaSnBLRzctcHBOMHc?oc=5",
+    "source": "香港01",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
+    "id": "f0a337346529",
+    "publishedAt": "2026-12-23T20:00:00.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "收173宗「精準詐騙」投訴 私隱署︰涵零售空航業 最多失150萬",
+    "link": "https://hk.news.yahoo.com/%E6%94%B6173%E5%AE%97-%E7%B2%BE%E6%BA%96%E8%A9%90%E9%A8%99-%E6%8A%95%E8%A8%B4-%E7%A7%81%E9%9A%B1%E7%BD%B2-%E6%B6%B5%E9%9B%B6%E5%94%AE%E7%A9%BA%E8%88%AA%E6%A5%AD-200000082.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "近來資料外洩事故未有停止跡象，反而愈趨猖獗。私隱專員公署表示，自本年10月至12月18日，公署就「精準詐騙」合共收到173宗投訴和141宗查詢，涉及損失金額由2,000元至150萬元，涵蓋行業包括電器家品零售和航空等。公署提醒，騙徒或會利用外洩資料作「精準詐騙」，呼籲市民要留意可疑來電或短訊等。另外，繼續有多間企業或機構發生資料外洩事故。私隱專員公署昨稱，留意到有不法分子涉嫌利用外洩的個人資料進行「精準詐騙」，涉及的行業包括電器零售、家品零售、航空和超級市場等。公署指，騙徒可能利用外洩的個人資料製作逼真的釣魚訊息或電郵，或冒充相關機構職員或客服，向受外洩...",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Retail & Consumer",
+    "industrySubCategory": "Retail / e-commerce",
+    "breachType": "Phishing / Scam, Data leak / exposure",
+    "compromisedData": "Email addresses",
+    "severity": "Medium"
+  },
+  {
+    "id": "49b63737ce3c",
+    "publishedAt": "2026-12-23T19:38:49.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "勞力士香港發生資料外洩事故 逾15萬人受影響",
+    "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxNdS1iVnJFSEZEbXVsSjdiOHl3SFF0b1lZUTJobWxKbGQxZ19PZVpVZ0VORWtTdGZuS0ZQeHl6WVQtNGFLODR2MW9kQ0ZsLVhnNHkxWW9Ka09zMVprUml6SXlyV3RZY0FPLVhXTXZkZS1CRTFCalM2VlI2d0JPa0R5dEdRZVpYenVnU2Z3UUNPWldnT1MtWUFKanp6TWV6U3BTcFZlNVdtbUt0VTcwSEtXQklMZVoxVXBDaFNqdXlxSTRiX1AyWVlReWw1QU5YMndIUmYxd2ttQm5oTUZPcm5xd1BwRXFmSDlFdUlqam1FSVFpendjT3JLWFNrNk5qR1lXeWx0YUx1WVZoeFJkem9SYzZVbmpLTFktX2xrRXFad0xlRVlVTE92RmNjb0hVYlRHOWJyMVpZTDFtSUo5NTFCQXZJLWx4bmFZUGJHbTR0cXE1LTRQdmotRXhnVkkyYVVBaEMtSUwxWHl5MkpjSExFNHFjdHQ5aGNRTkdaZlpQWnkyeEFaYjA3STdTRm8?oc=5",
+    "source": "東方日報",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Data leak / exposure",
+    "estimatedAffectedCount": 150000,
+    "severity": "High"
+  },
+  {
+    "id": "98470811367f",
+    "publishedAt": "2026-12-23T18:08:43.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "Rolex Hong Kong Data Breach: 157,050 at Risk",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sTU5BNEtEU2g4b3JoNVVGNUUtbFdFZjhzY1lWd3ZfTlA0X01zbXg3ZnVkaEU5dUxNWEZHNmdPc08yczdjODQ0cUM3X04wVkFnLVV5YUQ4UVZuMWZnejlsbVhlZw?oc=5",
+    "source": "HOLR Magazine",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Rolex Hong Kong",
+    "estimatedAffectedCount": 157000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "International Business Times",
+        "title": "Rolex Hong Kong Data Breach May Affect 157,000 People",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pVVZROXVmM2RIandUdERTWjVBR3RNaWJfQjJGTUpqbEVzWTBtYVotcFNSWkhxXzVNNmZ3U0lxQU95WFZ1OWhkNUxNeFduSmJZYVpqb3c4THFUTTNyc0dzVXByM1hWUQ?oc=5"
+      },
+      {
+        "source": "China Labour Bulletin",
+        "title": "Rolex Hong Kong data breach may affect 157,000 people, says privacy watchdog",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQakhjMUd6YjJvZm5yMks2dGx1WXR5clIyV0NzV2ZYSm5aMXp2dVkyS0FrNVBsZExhek9ZMEdBSkk0d0ZCcU1pMVVBSEp6WXpGcVVXY2g1eDQxeEMwX1ZSa0VBV0FCY2pTb2N6S1hGOUo2STVaLU1kcHlVbFFHWW1aOVJRT3VPS3hxMEgwNFByY3VfWkxhVXU0Szk5OFNoV2xm?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "780fc6ef9d4a",
+    "publishedAt": "2026-12-23T15:16:25.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "Vita Green data breach may affect over 145k customers, PCPD says",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM3p1MXR1RUVFZzBhZWNUcGlFYmxwaVpyR0lHNnJBdkloOHZLQ2JpWlB3bDZuRWtadTNzWnBBLVBiQzBpWmJ6Vm5LT1Roc0QtWkltLXhuQVNDZTJkNk5aM1NmSk5DVm94a3l0TE14YXZ4TGtDcHhoRjBWekk5RFlXSk4yVnNtUnN6bDVHR0hGYmIyRnVvYlZpMEJDa3dDLUFNRy02RjU4MWtsS2VsVjVDaTFrNFQ?oc=5",
+    "source": "The Standard (HK)",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Vita Green",
+    "estimatedAffectedCount": 145000,
+    "severity": "High"
+  },
+  {
+    "id": "1f2d4ca38120",
+    "publishedAt": "2026-12-23T14:42:00.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "Rolex 系統遭黑客入侵：香港涉 15 萬名顧客資料被洩露",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBlM1ViLTQybFVSanhhSHRHbThNdTBJd0E4M3VTcFo5QWNCRExCNkRwT2NNYzZwbk1jbFJYVXFMd2M1UlIyNUxKZlFlbWJfUVlBWkF1NS1rTFZCNFJxaXB3?oc=5",
+    "source": "DCFever.com",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "ca3e2092ef25",
+    "publishedAt": "2026-12-23T13:55:52.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "維特健靈資料外泄 私隱公署︰涉14.5萬客戶姓名、電話及消費額等",
+    "link": "https://news.google.com/rss/articles/CBMiqwNBVV95cUxNQjJXYzZ6SjBNQnhmZldOYnZ1RDhIRFdRc2RrWXY2OFFGT1NMZkIzR3FzdDNULUVISjk3Q29jYk8tc254U0l0SHY5N3I1MkVvQWxNUFdxeW1CcHpYSXROS0M4WWVvS3FwZmhFdm5vMzhzNWJKaGhZVmMxNVZtazAzU1RGcVVaOTZWQ1NvVWRjcmRCR1F2Y1pyUkFfUHpvVlh3WFlsTFN0WFhEMlZpZG9jdE96WlM1Qkt2TDF3VWtEaFRtYjIxMThROURrX3NIYlhfR1VvNmk5TTFveVFWYy1UcjFkaWNtZGVPLWZXbTJIUURpNDB6U1dWZTUxS0FydldSbWZjVktMX01BdC1QNjk3amRzN1NqbWt0eWFrZ0lmXzZNeHZzS3dRZVhKV3dnWWhjbGJteERyTkgxLW53Nm9QTVZBdGV2VkVIVGVZMWtaNkdIVXY2ZmRiRGVaT0RGS19fTDNnaDBLLVZ0aEhVNDcwVFhKNFlmOEdRTHUtVDAzdnJGOElFUkMzTFVUcGRNT1BwSEkxTm1PRG1HV3BfY0ZRRGpfQ3RUYnJwNUJR?oc=5",
+    "source": "香港01",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "維特健靈",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "compromisedData": "Names, Phone numbers",
+    "estimatedAffectedCount": 145000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "dotdotnews",
+        "title": "資料外洩｜維特健靈系統遭入侵私隱公署料涉14.5萬客戶個資- 港聞",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE41ZDN5RXZOZWhYZV85a3ZOdmMwR1liTzRDcFRycmhTWGNZMU5uRDYyaHlSbkU3bGVjQlpnMWpiNzd0R3Zja1BhYVJuU2FTaDZfMGRFWXJ3TzRrV0ZTdEhLcDMwdXR3RVoxWFJHQjdpbG1ZNlhQZ1dwNlB3?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "d9eeb441f53d",
+    "publishedAt": "2026-12-23T13:16:32.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "Hong Kong pushing for a 48-hour data breach notification law",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTzVxWDJOc3BKNktrQWZFSGVydVJweWdVODJMZEQ3OUpLcGNWRzdtY1RzWGRib0ZTc0RRZXpxU0NUV1paYzVWMUFLazRmSUhHdlRvb3JxT2MyLXRqUmVyeVJWTmVDWmZEZmpMTHgwRlFVZlhKRWFobWZQN0xLclA4dDBMQXJfQXRPMG84aVVwT2JzUVUwcEl2OXFsaw?oc=5",
+    "source": "Hogan Lovells Cadwalader",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Hong Kong pushing for a 48-hour",
+    "severity": "Medium"
+  },
+  {
+    "id": "1dc7d849bcf0",
+    "publishedAt": "2026-12-23T12:35:00.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "香港網絡安全事故協調中心籲企業及機構慎防長假期間的網絡攻擊",
+    "link": "https://news.rthk.hk/rthk/ch/component/k2/1882628-20261223.htm",
+    "source": "香港電台",
+    "summary": "聖誕及新年假期將至，香港網絡安全事故協調中心提醒，企業及機構慎防聖誕及新年長假期間的網絡攻擊。 中心提醒企業及機構，在假期期間應持續密切監察及妥善管理其資訊系統及網絡，保持高度警覺，檢視並加強現有的網絡保安措施，以及作出適當安排，確保在假期期間能及時偵測、調查及應對網絡安全事故，保障資訊系統安全並維持業務正常運作。…",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "香港電台新聞網",
+        "title": "香港網絡安全事故協調中心籲企業及機構慎防長假期間的網絡攻擊",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE12ZXU3M3pPZUJiZWkwRWlweS10NDY3aXFROEJYbTlmZERrTm5QYTFGOHVtWkJ4ckZ0VjRBdVdnRVc3TWtDcWVXQ2xvWGdta1JOaE9HRWNrcm1ETlNwSWFmNVBFS1FCNTA2Q3JEUHNBOA?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "aca2081808b3",
+    "publishedAt": "2026-12-23T09:42:14.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "勞力士香港外洩事故 涉15.7萬個人資料包括身份證號碼",
+    "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPSzZ3d3B3elFJRU5XemdWY2FhNDdqTmVnb2xRaE9lTzk2SjRMeXk1Q090NVh2M3ZEUklkc2RkRGZCdlAyNzByWlpoSlJRZzQyeDhyVmwzbEJaZnRDZ1pqUjM2bDNqR1A0SnQ1RnlyNC1rNWhuemZVX2dDeHFORnFBakhYclRXNUZlcEY4S2R1WUJ4SjlYbWNKdU0yQXJidDB1SFhHSWpDOXhZZ0NIN0tRT1dUZGVOUDdSNXV0akZfY0xJVlo4LUxRZlhwQkpWMXJMcUJPVVlvbEFTekphYzhjVXZQZ2lWaF9rdzBCbXlHeUlnUVFLWEFXdzM3ZmdLYUhBSEhDQUI5RkF5UmhFQjYxX21HUDQySm8weXJTM3M2SnNPYnR3RVdNUVZ1Z0RfdVVHT1RJR3gtSTNNYjRuLVpYb21MU0lEdUxtMldkbmFrYzZzMEw5WG9RbzY3ZHdYWHFTdUFldGFaenZnMHYy?oc=5",
+    "source": "Yahoo 財經",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Data leak / exposure",
+    "compromisedData": "HKID numbers",
+    "estimatedAffectedCount": 157000,
+    "severity": "High"
+  },
+  {
+    "id": "74dafef81adc",
+    "publishedAt": "2026-12-23T09:42:00.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "Rolex HK Data Breach Involves 157,000 Personal Records Incl. HKID Numbers",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOVpRcmxyRldPckU2M181VEU0aXQyMHA1M3Atc3dabWo3UDY4Z0ZDdkVDZE1Jc0VLQl81Qi16VFpkSndFOFBGSGctQ1R6b2NwQmZTZjc4OV96QkxsLS12Tkw2R0dHRGE2NnNQTjVhTzI1aVVnVkJwdmlLNl9YWENkVHpKUU54dw?oc=5",
+    "source": "AASTOCKS.com",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Rolex HK",
+    "compromisedData": "HKID numbers",
+    "estimatedAffectedCount": 157000,
+    "severity": "High"
+  },
+  {
+    "id": "cc674b91cd23",
+    "publishedAt": "2026-12-23T08:56:45.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "雲端系統中招｜勞力士香港遭入侵 約15.7萬人或資料外洩",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQUGtvN3Q5M0tLWkE4WEoyWmZ4MXFKU3JQbThVRnBQcWJLb1gwRlBNT1lxN1gyeHNYZGxUeTBNaHJZQWZKS0ZxMkduX2gtOGtBRUV6YllNcGdaSmt6NGtIRUZteFhoZ3k2NDE0aXJnN0xWN2lkYmJ6WWV1SDN2cDZUeldTOEhheWMwNzZ3WmVLZ1A4djVhLUhmVWhfSGh2cjRHS0tfeTFweUk1cm9zTHZBanFxczVXdUh6TWFjeE9aTVB3UXlDRlZOWXI3MWFwdlE?oc=5",
+    "source": "wepro180",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "勞力士香港",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "estimatedAffectedCount": 157000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "信報網站",
+        "title": "勞力士香港資料外洩 料涉15.7萬人",
+        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQc1VJZUlhcXBVT1FGQS1mNWVhQmcyNklIcXdYc2hNYU8zNHRXQTliM25MUjRuWW5xTTV4TzZlY1oyeWxQZmVpR1BzVnNoRTB5dHJuWFY3a3oyeXlUS25NZ015RTFiOEZ2eG5CWURYcG5tRGl6ZGVJOFZXdmhXdVY3N1VtWi1ad0Q4QWdNTE9LX19iaGh5bmFRQ2o1bW80TFhxUEhOeEFIcHN4UDgyTVBCY3pRTDh3dHliQl82blpUazUxX3A5N19ZVV8wT2hLeEdjWDVQWFJuSDFpNmlhaXlCY3U3VG1vU3hBaWhIeEhEYXlOVTYzTHZHZ284YzBpQWNySEc4Z2xSeHIxUQ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "de922ac7762e",
+    "publishedAt": "2026-12-23T08:12:26.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "香港勞力士資料外洩 涉15.7萬人身份證及護照號碼等",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XQmR6bFdadEljRkFkOURONUhUbW1kT21PRTYxdWE4SnBHaGRKZkoyTzVzT3UyRDNiSURidUx2OGh2TWZBLTNSaVhDaEMwcXlrWUZxWUpVQ2lNeFlPV3FGZWFR?oc=5",
+    "source": "Now 新聞",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "香港勞力士",
+    "breachType": "Data leak / exposure",
+    "compromisedData": "HKID numbers, Passport details",
+    "estimatedAffectedCount": 157000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "Yahoo",
+        "title": "香港勞力士資料外洩 涉15.7萬人身份證及護照號碼等",
+        "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxNaEMyUG1ERktfNG1QZ0xHaW15N0J6OHIwZFpicl9vWXFHSXR6ci1Tb0k2eWtoT0I2Y2d5Y1p1VWN4OF9ZS1UwNnRVYThRZGNTMVJkWGJTMlN5T1BPOElLaHA2cTE1bnI3aTJyUnhXVDJDN2ZJZ1ljVmI0ZEZqOEJJN3k5QjA0OFN2NUR1eTJGV0xrc2FzMUZZTTNya1NzamhLbTRVUVhmamQtZ1R2b0xROXRwZTZjcjNvaTZVV3BVdGVvT3RyTEN3cF9sWmVqNWlsSGswc3VEd2xEZnRfaEVHTlJKREl6ZU1VcV9wNGJ6MDhXQnI0X3ZPT0UtNnlrT3hZUmE2YmljS0Y2YmpNZzZWM2VSX3ZoMDNsRnA3b0NjWDFURGdRWVNxaG5HMGlzd3JwVkREQmpnOTVoa24zYXBmR2h5WGYzMW9jUnFQQVpQRFN1THZBOEE?oc=5"
+      },
+      {
+        "source": "Now 新聞",
+        "title": "私隱專員公署接獲香港勞力士資料外洩通報，初步顯示，可能影響約15.7萬人，包括身份證號碼、護照號碼、財務資料及僱傭資料等",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMzhFa1NWdDFrQWR2aUxCNVhYY290MHg0LTNnd2FzTWZEbUVFWmNNb2pxRHh1akZvUlMyM0JuakszYVU4cnRKazJ1bDJBazBSVWlBM0g4Y20tclpQUzZ4YTlNTXZNQTRDazRtUUtvY2pRZ3dZaUozRTVtWnRwb2pnSS1ERWZFalNEZ1FvZk91VGtReHRJbjlwU3hsYUZDSS0zdUlZ?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "aa7317e2678e",
+    "publishedAt": "2026-12-23T08:04:00.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "勞力士雲端系統遭入侵 私隱公署：或涉 15.7 萬人 身份證號碼及財務資料",
+    "link": "https://unwire.hk/2026/12/23/rolex-hong-kong-azure-data-breach/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=rolex-hong-kong-azure-data-breach",
+    "source": "Unwire.hk",
+    "summary": "勞力士香港的Microsoft Azure雲端環境遭未經授權存取，個人資料私隱專員公署表示，初步資料顯示事故可 […]",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "勞力士雲端",
+    "breachType": "Hacking / unauthorised access, Data leak / exposure",
+    "compromisedData": "HKID numbers",
+    "estimatedAffectedCount": 157000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "香港電台新聞網",
+        "title": "私隱公署：勞力士外洩事故或涉15萬7千人身份證號碼及財務資料",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHLUxTbEtVUGI1dnZmR2RqNWVwejBGbGpWQnNYWVZZR3pDSFlXdU1tcVQzWWs1R0dyZWxveFB2dkNqYVlBb1VQM2p6TmY5NEF1UVhFdkw3UDhkTHVXNXN2SDF0WkpHS2d5dDJBR212MA?oc=5"
+      },
+      {
+        "source": "堅料網",
+        "title": "勞力士香港系統遭未授權存取 或涉15.7萬人身份證及財務資料外泄",
+        "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNVFROeTU3cWNqaXdoWGZKazNRVDRBQ2hWWjlBN1RrU3hqNDhKLTEyc3l6REdPc3o2NFhkWWZYU1RqYlV0Y2NJcllUUnRmbGVhQS1wemV0NDBtWThMY0h6bDhfSVM4MDdGZ0N5SlE1cXhtd1NlblBybDZEZ0xrV3ZCSVhwaHlER3F3WExKMG9SYldvUmU3bmV2UHptSzc3OVo4WU1qY2xOTTJkMkswVmtBdkRHXzNsbllEZm9qRVJtR1FlMDlra2lNLXdUby1PTDNxNWtUOFBPMHZpbzZ5WTdQc3J6TkI1SDJ3MjZBeUxYOEJMb3d4ZTRYZVlDZ1pFR0UweGpUT3J0TXQtSlhLb3Bhd1N1ZmsyN1lDMHVnenktbDJFemMwemR6M0VXZE1RRktFVWk1NDlHSjFieU5QNWhfMGtIMFlGaWwzODU5UlBXR2VvczhOQkdYUF9lXzRBYkF5elNZODFJSkc4Rm01cWY3OHpEWGRlYVFCS1N4R0Q0WWJwZW1vVUtNRWtXWFZYTFhOYnlrVjlVZ1BLZUU?oc=5"
+      },
+      {
+        "source": "i-CABLE",
+        "title": "私隱公署：勞力士雲端系統遭入侵 逾15.7萬人個人資料外洩 涉身份證號碼、財務資料等",
+        "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxOYWZURUstZG1pbDI5OHBaTHBWeWpsZWo5alhYZGUyOWwzVk5XSkk5dXhMWmZiZWl4ZF9jbjFxR0J0RlF4S09oeDExMkduUk1zaFNNZDBISGpiaEVTMEZPYVZHLXdnbDNuU0ladm5zZzZtc01IWDRjMTh6XzA2ZDIxenEzWjJJc3FXTjZFU25nVWg5RUpqUGFsWHpjZnVMYkE5YmYzc0VHQnFJbGpQaDkyQlF4WGw1dGd4eHp0U3pkY2dYaWlOU01mbXVVZFVXeFljMzZrQS1PMTZva3ZlYWJyRnNDRzZTTllCRTQtM2VFVmZhZDhvTFFOMmROTmZoUUFLN19mR2xqRngwTVRIQkRIQmlvUVlzaW5jbG1PWHRXRW92N19JbFZEeVVoT1NpZEFvM0MtT0Z3ZmR6Q2JWZGRETEo0LUttZUluakk5T0xWbWctQV80dGtDRWhOdUtGNU5UazNZ?oc=5"
+      },
+      {
+        "source": "信報網站",
+        "title": "私隱公署:勞力士外洩事故或涉15.7萬人財務資料",
+        "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPNUtrMHBkMjJZbTdvXzZtSzd3LWs0TEpyNjF2c0M1ZkRSRlFMZWhLUlhOX0ZzUnNJa1VmOEZ0V2kwUlkybHg2cVhBOEZ0SFI2UGN0LWdlVWFFeDh6TndhS2JsQ3BDc2lpel9YOVVMTnBZZmxvanVHWWtFSmoyNk8xbXZJNnRYYzhrcnBRRmNIb202TTkyaTdmenV0UUZMRlJnQkdYRDR1MjR3bFFHRUNSa1ZpMjlzdXZ0LXpsR2JCTjZlbW5ZaHd1a1BBWmpwVGZ4aFRTc01RRHVpXzQ1ZkZKTFd1ZXBfLWVIaGE0Vm5yazBYMWd4SXpuMDBNY2RjckdfNk5JMTI0T3dBZ0FBdnVrc1MyRHNhT3BXaHZ6RmdpMHl1dmpRaE4tYnBHamk3UW1ZOUFUclE2VFRXaHlwOHBNWnpOSEVXUG9lQUE?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "ffe57a31523e",
+    "publishedAt": "2026-12-23T07:27:14.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "香港劵商被網攻今年突增逾三倍至56宗 損款1億 業界憂現「火燒連環船」效應",
+    "link": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxNaWVodVFlVkRsd2FfNEI2MzN3TElmdWxsRlJiQ0h1b0M5VW5UMlk1QU5oV2Vla3E4WHBWY3pmeEt6VzR3TlpLYTNzYkludlBmWjBBTVhJcXlMZThuQzJmOUNiX0VTMjN2bGpLaUtBdXdJaXg2VnZ4VC04YmROdDdzZ0lWQVNyRXBvbmg0NzUySTdaalN2Ulp5SlJBZlNsX0d3VlpMQnlOX3hGQlFRNnZodzBMNzVPUG9sa1loQWVERkZod2IyLWV5Y3UzSWROSE95NE8xcVJlbGJoOFRZaUZrNFlxSGFZdi1TYmZWVEo2aW10Ml9CbGh3cXpRYWhiS1JfT0xOYWlsU0VYSTZpV3pWUHE1T1BsRTJTT0xjWWV2R0pCTW5BQXJfSWNOOHpoamRobkw3MG5KYWdIQmIxazNEMWJCbXBWM2V0STViUlVNWW5iREotb1NUZVVWMVVfR3NBNDhGMkJCN2s1ZC12TTRwWDFIY09QZndicUE5dFpYaXhzWXNUdWh6YTB5ZlVQeThCNm94MFVZRnRrcTNyck51Wlpnak9UZ0lfdjVPaUM0X1ZQNEJjaVRmeXM4VnFfUU1LdndWTU55RzVETFdyeWFYUVl2TlVDWk1GSEc0Sw?oc=5",
+    "source": "RFI",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "db526ae60bf0",
+    "publishedAt": "2026-12-23T07:26:04.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "勞力士 ROLEX 伺服器遭黑客入侵 香港客戶收到通知 個人資料全被外洩",
+    "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxPQ3Iwc29OcThtQjI2UzhtVGV1NTN6OXNsanc3S0RualpFemc0V19uX2FzMjM1Z29vVDg0R053TDhDV3IzdGhXLTNZWUxaZlEyeG5VbUlFRGg1NW5nMzRDYlo5OXJmVTN5SHY4MUpKclhOOTdab053WUNLSGxYNjcxdnNuOTdKWUladXFuTW13UFFSS01yZ21vbGNVVWhZOU5sd2t6YThwNmdUMFVpOXZwblVSRjlhMzkxajM2dHQzemdtc2RfNVNpV1F4Y212djlzQjFvblVUU21WaElEU0tPelRCRWNCLWt3SDk1NGNuX0RIaVpCNWhmYjJEeEZYbHdxNWdJeGlYenZxbnhpQVVjRlJNMmhxZkdsQ3l4cHVRWTZZYTdIR1hHRlFoRWtqUUxEVU9wSld3bUluLTc2aHd3aUR3TVhXNWR2Zm5yMTJxclVnY2kxWkNsOEpWWkZpZTBpSWtUSFFPUkVwWkxuY0hPOHJrOHBuQWJEbE9vc2RaNWtBaFpVbnFBajl4dWJNa1EwZTlWRQ?oc=5",
+    "source": "電腦領域HKEPC Hardware",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "1269591b16bb",
+    "publishedAt": "2026-12-23T06:31:17.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "資料外洩｜私隱公署籲防「精準詐騙」 兩個半月接獲173宗投訴 涉電器家品零售、航空、超市等",
+    "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNczJHUENNNGJJbWlaWklmd3NTU0hmRDBBbFRGZlNrSS11LVlKdTJPUTBId0FneHdfVEtUV1Z5ZWFVc29kUXVQc29YTmlhNjIzSVRFZHQ0Y29UNGI4VnYzRnd0RTd1SUoweFF0TDgxWEdkWWtENTY3UXEyWm0xcGp6dVhlMHVwaGRrT1NzNmM0czJnc0pxZ25WRVkwMVNzTUtTTjM3clRfaEZWRW9pNHJvNVJ1ZWdPZV9pNzJkOG91QndZcEdGMzVxNVctcjFXNFZkc2tXNzBrSFV3MjQ4bkt4YVRHSzJlZk1Ba1NIZ0dsV0ZIUl9aRThIbklQTEl4Z1VUWmN1UzdtWHR2ejMzOHR4MnFTVWJEWUs4Z3lZZ1pnLUthTHctaTduMS1PMEJmM1Jrb3RwWFY0dHpFRkl4dWZyVjEzUGkxdWpaRUtiRHJBOHFpRzg?oc=5",
+    "source": "i-CABLE",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Transport & Logistics, Retail & Consumer",
+    "industrySubCategory": "Transport, Retail / e-commerce",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium"
+  },
+  {
+    "id": "6b59bbbd97eb",
+    "publishedAt": "2026-12-23T06:27:01.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "資料外洩｜私隱公署：近期收173宗「精準詐騙」投訴 金錢損失最高超150萬",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UWG5pa0Jyd2FYNXU5LVM2M1JMSXFzdTBxY3F6a3NMRFBsU1JiaDhMQkJMMkhwLW0xYlVwbTZOc2diQU0wX3l6TTJSaXB0U0tOcXJDbDdZZkVVbE5XRFFtQnlqNW1fSmlXWkxpWFpNYzJSX0lCZWJCQ3pn?oc=5",
+    "source": "dotdotnews",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium"
+  },
+  {
     "id": "672c3c44b6ce",
     "publishedAt": "2026-12-23T05:11:38.000Z",
     "firstSeenAt": "2026-12-23T05:44:28.330Z",
@@ -13,6 +382,18 @@
     "industrySubCategory": "Securities / virtual assets",
     "breachType": "Ransomware, Data leak / exposure",
     "severity": "Low"
+  },
+  {
+    "id": "65aeeb7556fb",
+    "publishedAt": "2026-12-23T04:19:00.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "香港頻遭網攻須全盤統籌應對",
+    "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQZ0RaWk5keS1hbWtYWXNLWmI0eG1UWXpIdjhUZUhOUVF6R2g0Nnc2UXI5aGZtTEdObmxrWkF4UG5ETTFXdlF6V1c5WC04R3BjZUFzbkJfMG1vZUNmR3VXd0xaemF6YTlhbDdvWTU5TWJiZVBBYXpVWDl5MEdyT25sQXFPbnFyQm52TTczSE1wYms4emJxODJyNFF2UXR2N2lweVVpWDNLNlFkOFJQVUZJZWw5cVp1eEU0Tmd4RGhkWXBPalR0VEtqZ2NYNzFPemk1TkZwdEZQYTRkbE5rZGM0WU9qZTJSTVRweGdxNGlQRWdaN09sUFhQdlhGZ2pHem5ETVhtRnFQRDlkejBNU1RDcTFBMWw1c01fX1htMGNTTVI?oc=5",
+    "source": "亞洲週刊",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
   },
   {
     "id": "86cd8ba28d86",
@@ -209,6 +590,21 @@
         "source": "Yahoo",
         "title": "美亞保險香港資料外洩正通知受影響客戶 網上平台已恢復運作",
         "link": "https://news.google.com/rss/articles/CBMimANBVV95cUxQZlVnbFFEdjJYRUpXZ2dJVlNYZUh4MU1sNUNvM2E1Z0dIcFk5V1BTaTNnZEpGaU40TnRTZ1VqdkJibE00eS14Vl94NGNoZkd6cXVDemVacWhLcV9JNFRnSktTbkJCdXhUVGtOM21XN1RNWGxNMzllWEl2SENWRFhDLVpkdTlveWxTemFOOFFUUXdWdGNmLWw4V2dQUVByOUwtdDQ1QkZ0T0QwaFhXMm1wOUZlSWVBTUtqVmpzQ1R5c2pNSjRRUnp0UFhLajhmWjk2UUxycExsV1FMNXRBS0NvSFJHSGxUTzJ3dHdtWlRvNXMzX0d1OXFIX2ZFNTFSbi04dDh3dTlFQXZESDN2Z1hwVDVSMFpGYWkzSmw2bzJlQzRSVVhIUTRManVIUG1SNEVvZ0hfTGFyc2pjbG1ZcFZGT0dlci1RS2JnU2tULUwwQUI1VGhZTUFCQ2ZOTFFLRm41akpQNTBqeVhZMEJCMkx2TE1iRE1DMTJEUnY2UklHMERQYkVsRDc5TU0xdXA4TW5qWi1WV3VOTXo?oc=5"
+      },
+      {
+        "source": "AASTOCKS.com",
+        "title": "美亞保險香港客戶資料外洩 網上平台已恢復運作",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5MRWJ6NnFCZjZOOVRhcnlDV0kwUGUtdl9YMWRDTXQ2QVNRbWdGdDZ6LWJXNGhsYW1pM3lZZHpfRU9aZzVmVWZEWGdReHhobTZ0T0c3MFFXUUgwQ0ZQdExrVmVYcV9QMm9za0d1UUJB?oc=5"
+      },
+      {
+        "source": "AASTOCKS.com",
+        "title": "美亞保險香港客戶資料外洩網上平台已恢復運作財經新聞Financial News",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSkowUi0wcWxhWU81RHFUeWp2d1dtNDQ2RFZqX2padDlLTE5rcDNUNldlMXJtdmFneUVwaU9zQzV3cUlGWlZrRHpWdlVOTlBZZGZiQ1NuVGR6QVM1c2h0UjdHdk5hNG9PcXhjeFE3S1VjWTBWeEE1RTQxWGM3blV3TzZmRTE0WENTLUQ0VG1rMmRxVWZ5Nmc?oc=5"
+      },
+      {
+        "source": "AASTOCKS.com",
+        "title": "美亞保險香港客戶資料外洩網上平台已恢復運作- 財經新聞Financial News",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tVGpfenE5NVI5bmYyTkVjbzdrMVE5SHlOVUVBenNfcWxJUThmVVhSQVRIWDNhTUFBTE1hdi16aXZBdm5sYUVYMFNoUGw5MXY1bW9RbHJrVVFpQ1owSGRjaXFGam13ek5pem1XUG1VamI?oc=5"
       }
     ]
   },
@@ -223,7 +619,20 @@
     "type": "Incident",
     "organisation": "勞力士",
     "breachType": "Data leak / exposure, Hacking / unauthorised access",
-    "severity": "Medium"
+    "estimatedAffectedCount": 157000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "明報新聞網",
+        "title": "勞力士系統資料外泄 私隱公署：涉15.7萬個人資料 (15:36) - 20261223 - 港聞",
+        "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNcGNKZ2Zza3NqOVE0Y09KWTNzQzNDMFp0VVd4VTZXekUtbGdtcERYUVRkZjdCV0lmLV9FQU5tT01jeXVZTU5iWG1GV0tGQkxLNWE2MnNleFBHWlNIUHdDS0piQkNYZTZYTmthVlRSdW9EdFhFMGQweEV5S1dqQkx5NlFTdFJCWXFOT3lqNHBIWFVycGpEb0xoaWNyOV9kVkNtQlVxZTZfdnpVR3BpbjNLWDZ5eURfRzV0ejNqVmktSVBNZ18ycG1UdUFQaFpUa3RiZHBZTExWYjRWVVZobmZmZlEwMFEyNHlYQXpfRl9RQTF1WGU0eTg5WkhUUmM3VTZsWmc2WTZhbUo3OTZ5U1ZOS3JKcXpSZW5RTFNuM2w4M0Q3b1JVOS0wbDNlSWQzUDZaREh2UC1yS1JWVnpXR193SnpvZGMtZWxRSkZoSE5tY1BnRDl0bEh3RDRCSldMY2FLd3ptT2xYX2t4UGo2SDFkVmtnMFNEVXU0Q1ln?oc=5"
+      },
+      {
+        "source": "巴士的報",
+        "title": "勞力士資料外洩事故涉15.7 萬香港客戶私隱公署展開循規調查",
+        "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNLU5ET2poV3hFTmlhN0xrcGo3c0tkZGgtbTdHNUt5em1PT0NuOUJlNHhWNTJJOWhJOFZLeS1JeTVIOWtzQWY3Q0YwRWpENFRaME9McDhQT0xVVmNtZERvUl9zNGxoNWNaNHh4UW11Q2FkQUdQck44b0w4VzZ1LXRucVlEc1ZqVGlXdW16QkZNU1I0em5lbFQzT3VzT3NzemJnNmh2Y3dyX1pYWGtiYjNFZllfWDJObGxMdGU0Vjc0NkR3cXJGTmp5eFg0YlFKakdiT1BCVHVqemtDdi1vanVrLTYxb3hFNUw5dU9MOVlMVUl5eFlJbThQS191QTBLVG9SWk45SmN2VUROWjJWanVzY0o2dzlVanhmZ1lLekxjRGRzNU94LUhKWFFCcWJrUkEyTF9mb0dVRmpPZlJqUFYyR0tZNFZYcXFZM3IwZndzYk9zTmVldjVDWTZsTzl2cVFPZHEtc0Nkenk?oc=5"
+      }
+    ]
   },
   {
     "id": "d2f4144074a7",
@@ -387,7 +796,14 @@
     "sectorCategory": "Finance & Insurance",
     "industrySubCategory": "Banking",
     "breachType": "Phishing / Scam",
-    "severity": "Low"
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "HK Government Press Releases",
+        "title": "Scam alert related to banks",
+        "link": "https://www.info.gov.hk/gia/general/202612/23/P2026122300533.htm"
+      }
+    ]
   },
   {
     "id": "c51bf7682edd",
@@ -402,7 +818,14 @@
     "sectorCategory": "Finance & Insurance",
     "industrySubCategory": "Banking",
     "breachType": "Phishing / Scam",
-    "severity": "Low"
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "政府新聞公報",
+        "title": "香港銀行同業結算有限公司提醒公眾慎防偽冒網站",
+        "link": "https://www.info.gov.hk/gia/general/202612/23/P2026122300531.htm"
+      }
+    ]
   },
   {
     "id": "5b5789417a58",
@@ -441,7 +864,14 @@
     "sectorCategory": "Finance & Insurance",
     "industrySubCategory": "Financial services",
     "breachType": "Hacking / unauthorised access",
-    "severity": "Low"
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "香港文匯報",
+        "title": "證監會雷霆防黑客確保香港金融安全- 評論",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9XbVlxX21wWV9RRFo3OHNFS0Y2SkxiOGVudWdIV0pzZll3aGVuQnl3aUFpRW1DMVg0MUlqQVh4Qm5LRmRJN0hXYmJxLVh3ZXFDcUNhekFvNnNKanZ5WUF0YnI5eDdUVmF3N3FZNi11clhWTjFFTEt3?oc=5"
+      }
+    ]
   },
   {
     "id": "75022b389e8c",
@@ -578,6 +1008,11 @@
         "source": "singtao.ca",
         "title": "資料外洩︱政府擬設48小時強制通報 私隱專員：初心是要盡快保障市民減少損失",
         "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQZkZ4OFFCVk81dWZ1cEVudHpGaVI3SVdKLTVlUEF4czUycWdGcUU2OWJCTWpkcjJfQVJGWFVVNV8xdVVadlBNaEF4TFNYNTNORzZ5RXJmWlQ2VmluZXAxOHE0QzR6SkFqSkVDN1cwajdlYjRwUVF4S1JOMGd5VEpFWFJ5eWtxUWFVVzk4cW1qVmNDU0Q1ZGxBVjM2NkVtbnB3MG5DNHpIM0g1M1VnTHJjWi1sdElzOVBlLWpxWnVFczN3UFFVcDBSeTMzLUY4SDR0c2J6eXg2YmRaT1lsaWtabWVySDlWWmJ1UHdGZWtSalN0ZzZDNmFKa1RXM2FuWU5HRy1UM1BSaFhPb2lRblU0U2JVOXdnOHlnQXBUbWpNR0FtR1hxa21tWll1ZEgzbVh6Z0VHZDVIUDQtSlhEeXZEeFZvUjQ0LTZsVUxyV0FwaUhzWGpubTVuYVR1ZjU1N3NoOGtnZ0NjVDdndG9CY2F0WHVoX0tqdFZMQWtobGZFcml0SFFyZHBrOExWQjRaV2hyMmtHcXFEUHdJNHBUcVJYck5wSzZHSEt3bXlKZnNyTU1Jbm9IMU9sM3BKLXExTktIb1gwS3QyWDRQLXRtNHRpbzJzYmpaMC1KUlJUTWUzVVNqOEdPbXNlc3h1MDlsc1FOSGp6a016U3k?oc=5"
+      },
+      {
+        "source": "singtao.ca",
+        "title": "資料外洩︱政府擬設48小時強制通報 私隱專員：初心是要盡快保障市民減少損失",
+        "link": "https://news.google.com/rss/articles/CBMi-ANBVV95cUxQZkZ4OFFCVk81dWZ1cEVudHpGaVI3SVdKLTVlUEF4czUycWdGcUU2OWJCTWpkcjJfQVJGWFVVNV8xdVVadlBNaEF4TFNYNTNORzZ5RXJmWlQ2VmluZXAxOHE0QzR6SkFqSkVDN1cwajdlYjRwUVF4S1JOMGd5VEpFWFJ5eWtxUWFVVzk4cW1qVmNDU0Q1ZGxBVjM2NkVtbnB3MG5DNHpIM0g1M1VnTHJjWi1sdElzOVBlLWpxWnVFczN3UFFVcDBSeTMzLUY4SDR0c2J6eXg2YmRaT1lsaWtabWVySDlWWmJ1UHdGZWtSalN0ZzZDNmFKa1RXM2FuWU5HRy1UM1BSaFhPb2lRblU0U2JVOXdnOHlnQXBUbWpNR0FtR1hxa21tWll1ZEgzbVh6Z0VHZDVIUDQtSlhEeXZEeFZvUjQ0LTZsVUxyV0FwaUhzWGpubTVuYVR1ZjU1N3NoOGtnZ0NjVDdndG9CY2F0WHVoX0tqdFZMQWtobGZFcml0SFFyZHBrOExWQjRaV2hyMmtHcXFEUHdJNHBUcVJYck5wSzZHSEt3bXlKZnNyTU1Jbm9IMU9sM3BKLXExTktIb1gwS3QyWDRQLXRtNHRpbzJzYmpaMC1KUlJUTWUzVVNqOEdPbXNlc3h1MDlsc1FOSGp6a016U3nSAYoBQVVfeXFMUDY2c1VjcklKZWlBVGx5VGtRbTRlOWtsdEo5bXBRYW85ZTBhanpIRURXdWlNeW41MEg0dzlzMjNESlBtOWhKRzcwQnVDWlJYRkcxUDh4MF9udFRWcnpxSjY3SVlzTTZmZWI0U3hXNWdfakljZmRmWklER0o2Y2cybWJzUW5tZXNqV3pB?oc=5"
       }
     ]
   },
@@ -877,6 +1312,20 @@
     "organisation": "鴻昇證券系統曾",
     "sectorCategory": "Finance & Insurance",
     "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "401edbc76498",
+    "publishedAt": "2026-12-20T22:00:27.000Z",
+    "firstSeenAt": "2026-12-24T05:47:21.106Z",
+    "title": "金管局防黑客擬今設「後量子專家小組」 未雨綢繆應對AI網攻 下令全數銀行「驗身」",
+    "link": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxPanJPcFNZekROb0Q0N2IyUV9SYWNqdTJrQS1TNHdmVkJITWV1NlBmc0RDWWxoZVJQRDJucFZHa3ZCQXo0cTZsay0wWndVc0lManQ2SHhzc2xnUzIwdThhN2lCZklheWxSWlUydE9Yb1J5dmpwNWhfQ1d4QmZwX2xwN1V3eE94b1V2WnZPSnhKcmZBUTZvY0tVU2psLTF1bUQwTDdzQ0tNNF9SU3pCRmdGa0JPemNMMUFqbEtVamJQRDhzOHhxTkJhT1VRMTFWSFItVm9aOUoxVmpMM3YxYlJVMmJKWXMtNFI4NndCOGo0dUl4azFrUzJXd3pMbXN4UTdWMzhnVUYwRWVfQTNmUWtialRWRFkxdDl5TExPS1Z0R1ZTY2VyT0VfdmZvbndENHZRNnZzRFp3S09XNDlyNUEyclppb2FfbzBXYUJ3aGxmdV9hTzEwNkkwQzlfRjdXb21HR1A2UGl3aEQ2cjJHU3RzcWowWHgwRWxEYXpXcHFBbXIwYlNPRlpPVE51djNXZ281QzItc3ZXcXJ5V3d1VGFWeGc0aWFZMzRqVzA4dGNQUTlpT2RUOFhXQm04aVlpVEpSRTdablJWTVlRR3FuOGxDUzZwOWh2UmZzMmdpVGtpNFZUbTR4c0xn?oc=5",
+    "source": "星島頭條",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
     "breachType": "Hacking / unauthorised access",
     "severity": "Medium"
   },
