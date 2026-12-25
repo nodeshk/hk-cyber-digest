@@ -1,17 +1,195 @@
 [
   {
+    "id": "d9747003d5e0",
+    "publishedAt": "2026-12-25T03:15:56.000Z",
+    "firstSeenAt": "2026-12-25T05:38:44.228Z",
+    "title": "金管局推聖誕防騙宣傳 講得出你個名都要核實",
+    "link": "https://unwire.hk/2026/12/25/hkma-christmas-targeted-scam-prevention-campaign/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hkma-christmas-targeted-scam-prevention-campaign",
+    "source": "Unwire.hk",
+    "summary": "香港金融管理局（金管局）平安夜推出新一輪聖誕防騙宣傳，提醒市民在連串資料外洩事故後，慎防騙徒用個人資料編造「精 […]",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium"
+  },
+  {
+    "id": "3c5eedc76541",
+    "publishedAt": "2026-12-25T01:52:19.000Z",
+    "firstSeenAt": "2026-12-25T05:38:44.228Z",
+    "title": "精準詐騙｜金管局：來電者說出個人資料非身分屬實 遇要求轉帳或索密碼應終止對話",
+    "link": "https://hk.news.yahoo.com/%E7%B2%BE%E6%BA%96%E8%A9%90%E9%A8%99-%E9%87%91%E7%AE%A1%E5%B1%80-%E4%BE%86%E9%9B%BB%E8%80%85%E8%AA%AA%E5%87%BA%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E9%9D%9E%E8%BA%AB%E5%88%86%E5%B1%AC%E5%AF%A6-%E9%81%87%E8%A6%81%E6%B1%82%E8%BD%89%E5%B8%B3%E6%88%96%E7%B4%A2%E5%AF%86%E7%A2%BC%E6%87%89%E7%B5%82%E6%AD%A2%E5%B0%8D%E8%A9%B1-015219816.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "香港金融管理局（金管局）宣布，就節日推出一系列預防「精準詐騙」公眾教育訊息，涵蓋最新社交媒體帖文、即時通訊軟件節日貼圖及電台宣傳聲帶，提醒市民在歡度佳節之際，仍須時刻保持警覺，慎防騙徒利用外洩的個人資料行騙。因應自11月底發生的連串資料外洩事件，金管局隨即在社交媒體推出多則防騙帖文，提醒市民騙徒會利用外洩資料度身訂造更具說服力的騙局，市民應時刻保持警惕，遇到可疑訊息切記「唔撳、唔講、唔過數」。金管局再次提醒市民，即使來電者能準確說出用戶的姓名及資料，亦不代表對方身份屬實。如有人自稱銀行職員要求轉賬或索取一次性密碼，市民應立即終止...",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Data leak / exposure",
+    "compromisedData": "Names, Credentials",
+    "severity": "High"
+  },
+  {
+    "id": "4256f5e13a1f",
+    "publishedAt": "2026-12-24T20:26:37.000Z",
+    "firstSeenAt": "2026-12-25T05:38:44.228Z",
+    "title": "IKEA確認物流供應商遭入侵顧客姓名電話送貨地址疑外洩料逾1.6萬人受影響- 香港",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBmalZXVm96Q1hKVFNCNEVlVVRqWjloT21iUVI4ODZkSnc3V1piWlRsOVpHNjJyQUZ1ZEJaYXN3TE4tSDNGcjBPRTVkRlNLbnZOZGR0VFYzSDhzemZzQmxibjV1MElvejgtcUZHb2VkZ1dPM3RvZXRJ?oc=5",
+    "source": "香港文匯報",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "IKEA確認物流供應商",
+    "sectorCategory": "Transport & Logistics",
+    "industrySubCategory": "Transport",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "compromisedData": "Names, Phone numbers, Addresses",
+    "estimatedAffectedCount": 16000,
+    "severity": "High"
+  },
+  {
+    "id": "800e1ce14b54",
+    "publishedAt": "2026-12-24T12:46:46.000Z",
+    "firstSeenAt": "2026-12-25T05:38:44.228Z",
+    "title": "Evening News on TV32 - Dec 24",
+    "link": "https://news.rthk.hk/rthk/en/component/k2/1882754-20261224.htm",
+    "source": "RTHK",
+    "summary": "Top stories for Thursday, Dec 24, 2026 - China and the United States agree to extend their trade truce. - Tourists are flocking to Hong Kong to ring in Christmas. - Ikea says a data breach has occurred at a third-party logistics service provider, potentially affecting over 16,000 customers.",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Transport & Logistics",
+    "industrySubCategory": "Transport",
+    "severity": "Low"
+  },
+  {
+    "id": "633a2bcabe55",
+    "publishedAt": "2026-12-24T11:28:45.000Z",
+    "firstSeenAt": "2026-12-25T05:38:44.228Z",
+    "title": "宜家家居第三方物流供應商遭入侵 逾1.6萬人受影響",
+    "link": "https://hk.news.yahoo.com/%E5%AE%9C%E5%AE%B6%E5%AE%B6%E5%B1%85%E7%AC%AC%E4%B8%89%E6%96%B9%E7%89%A9%E6%B5%81%E4%BE%9B%E6%87%89%E5%95%86%E9%81%AD%E5%85%A5%E4%BE%B5-%E9%80%BE1-6%E8%90%AC%E4%BA%BA%E5%8F%97%E5%BD%B1%E9%9F%BF-081746588.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "宜家家居指，其第三方物流供應商系統懷疑遭入侵，超過1.6萬人受影響，上周三已暫停使用其服務。私隱專員公署表示，至今未接獲宜家家居通報，惟已主動聯絡展開調查。 公司指，在上周二確認供應商的送貨和車隊管理系統曾遭未經授權存取，可能涉及上月30日至本月15日期間下單安排送貨的顧客資料，包括姓名、電話號碼、送貨地址、訂單編號和所購買的產品資料，惟不涉及銀行帳戶或信用卡資料，上周三暫停使用其服務後未再收到新訂單懷疑詐騙報告。 私隱專員公署回覆指，已主動聯絡公司並展開循規審查，目前接獲兩宗涉及金錢損失的相關投訴，投訴人已經報警。 #要聞",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "宜家家居第三方物流供應商",
+    "sectorCategory": "Transport & Logistics",
+    "industrySubCategory": "Transport",
+    "breachType": "Hacking / unauthorised access",
+    "compromisedData": "Names, Phone numbers, Addresses",
+    "estimatedAffectedCount": 16000,
+    "severity": "High"
+  },
+  {
+    "id": "39e60821b671",
+    "publishedAt": "2026-12-24T09:38:30.000Z",
+    "firstSeenAt": "2026-12-25T05:38:44.228Z",
+    "title": "Hong Kong Eyes 48-Hour Breach Alerts, HK$8M Fines",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd3htZ0NqNmxZVzlYRkRYeDUzZmtMaGVtNHVZNVBtb3VwNWt6X0VrNzAtNXhYa09GZFlKTW1Ucmo2U1MtbVl2TXRucjFWS3hnM2Nfbi1mU0lINTMzZFV6NmRTREQ0MnlHSlpLcnVBcmdtUktUSWRLSFczRHlFdFdyU0NSbzRQck1aSDZGRFdlbFR3dXdUWHZJWQ?oc=5",
+    "source": "shattered.io",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "severity": "Low"
+  },
+  {
+    "id": "1d0d5a00c2fe",
+    "publishedAt": "2026-12-24T09:04:57.000Z",
+    "firstSeenAt": "2026-12-25T05:38:44.228Z",
+    "title": "Ikea says delivery service hacking led to HK$1.5m scam",
+    "link": "https://news.rthk.hk/rthk/en/component/k2/1882723-20261224.htm",
+    "source": "RTHK",
+    "summary": "Ikea confirmed on Thursday a data breach had occurred at a third-party logistic service provider, potentially affecting more than 16,000 customers. Its confirmation came after scammers bilked a Hong Kong YouTuber, Chan 22, out of HK$1.5 million after he purchased a piece of furniture online from…",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Hacking / unauthorised access",
+    "estimatedAffectedCount": 16000,
+    "severity": "High"
+  },
+  {
+    "id": "1a3ca8be440e",
+    "publishedAt": "2026-12-24T08:05:06.000Z",
+    "firstSeenAt": "2026-12-25T05:38:44.228Z",
+    "title": "IKEA物流供應商資料外洩 顧客11‧30至12‧15下單送貨需留神",
+    "link": "https://hk.news.yahoo.com/ikea%E7%89%A9%E6%B5%81%E4%BE%9B%E6%87%89%E5%95%86%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E9%A1%A7%E5%AE%A21130%E8%87%B31215%E4%B8%8B%E5%96%AE%E9%80%81%E8%B2%A8%E9%9C%80%E7%95%99%E7%A5%9E-080506524.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "本港接連發生多宗大型機構個人資料外洩事故，有苦主因購買傢俬遭精準詐騙，損失150萬港元積蓄。香港宜家家居今日(24日)在官網公布，第三方物流服務供應商的送貨及車隊管理系統曾遭未經授權存取，可能涉及的資料包括顧客姓名、電話號碼、送貨地址、訂單編號及所購買的產品資料，可能影響約16,328名於今年11月30日至12月15日期間下單並安排送貨的顧客。",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "IKEA物流供應商",
+    "sectorCategory": "Transport & Logistics",
+    "industrySubCategory": "Transport",
+    "breachType": "Data leak / exposure",
+    "compromisedData": "Names, Phone numbers, Addresses",
+    "severity": "Medium"
+  },
+  {
+    "id": "fc0953d77d20",
+    "publishedAt": "2026-12-24T07:03:22.000Z",
+    "firstSeenAt": "2026-12-25T05:38:44.228Z",
+    "title": "Data breach at logistics firm serving Ikea led to scams, over 16,000 customers affected",
+    "link": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379236/data-breach-logistics-firm-serving-ikea-led-scams-over-16000-customers-affected",
+    "source": "SCMP (Hong Kong)",
+    "summary": "A data breach at a logistics company serving Ikea in Hong Kong led to tailored scams targeting its customers and affected more than 16,000 people, an internal investigation by the furniture giant has found. Ikea suspended the logistics company’s services last Wednesday after the incident came to…",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Transport & Logistics",
+    "industrySubCategory": "Transport",
+    "estimatedAffectedCount": 16000,
+    "severity": "High"
+  },
+  {
+    "id": "b6a616ffeae4",
+    "publishedAt": "2026-12-24T06:46:52.000Z",
+    "firstSeenAt": "2026-12-25T05:38:44.228Z",
+    "title": "IKEA Hong Kong Reports Data Breach Affecting 16,328 Customers",
+    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yUlA2bFE0b05kdU02aDZxaXhEZnd0a3l4VEs4ZnlKWkJ1b0VfRXFFYThudVU2YWZEX0FvRXdrSExQZlhBWjF5WGxsaG9jVV9ZaTBzUnRMMTNEbUl3cFE?oc=5",
+    "source": "cwibc.co.id",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "IKEA Hong Kong",
+    "sectorCategory": "Transport & Logistics",
+    "industrySubCategory": "Transport",
+    "estimatedAffectedCount": 16328,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "China Labour Bulletin",
+        "title": "IKEA Hong Kong data breach may affect 16,000 customers via third-party logistics system",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQalFBa1l3Wm5sajRTYmVvWEVnRWRYdDBZc3pRWDVQUzBQZFpGdnNxUWZ0UUdyUUNIWU1YNTd4SE5PeHMzYkNwUE44S3lJN1NBOU9YRElnbjgtaWRRbkxfVTZ3bXJWUkZJSnBNZHdaUm04dGM5YkQzT2RmaHhySGlZemM5UE1JdkxWdURQUTZUU2NzZ1M0NUdQVEY4N3V1NEpl?oc=5"
+      }
+    ]
+  },
+  {
     "id": "be43a5bac36c",
     "publishedAt": "2026-12-24T05:21:01.000Z",
     "firstSeenAt": "2026-12-24T05:47:21.106Z",
-    "title": "IKEA 香港第三方物流系統遭入侵 約 16328 名送貨顧客資料或外洩",
-    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSFhtU0gxcjhsQy1wLWxNd2hVSUZmV0F0Sm1BSXIycHBIWkc4Uk9KMzZkeVNKVGl1TnA5OHB2ME42U21iRzhCUnliUUpXaW0xSmgzSGJBUUlnaVR5Y1VuaWE2SjJER2dsR0lGNjg5OVRwVHp2ZGZpanpNV0dNaURQamNrNA?oc=5",
-    "source": "unwire",
+    "title": "IKEA 香港第三方物流系統遭未經授權存取 約 16,328 名送貨顧客資料或受影響",
+    "link": "https://hk.news.yahoo.com/ikea-%E9%A6%99%E6%B8%AF%E7%AC%AC%E4%B8%89%E6%96%B9%E7%89%A9%E6%B5%81%E7%B3%BB%E7%B5%B1%E9%81%AD%E6%9C%AA%E7%B6%93%E6%8E%88%E6%AC%8A%E5%AD%98%E5%8F%96-%E7%B4%84-16-328-160323404.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "香港宜家家居公佈，第三方物流服務供應商的送貨及車隊管理系統於 2026 年 12 月 15 日確認曾遭未經授權存取，可能影響約 16,328 名顧客。可能涉及姓名、電話、送貨地址、訂單編號及產品資料，但目前調查顯示不涉及銀行帳戶或信用卡資料。官方通告於 12 月 24 日發出。 調查從可疑來電及訊息展開 宜家家居表示，近日收到顧客反映，有人在可疑來電或訊息中提及顧客訂單資料，公司隨即展開調查。調查結果顯示，目前沒有發現香港 IKEA 自身系統曾遭未經授權存取或出現資料外洩的證據。 公司其後進一步調查第三方物流服務供應商的系統，並聘請外部專業鑑證機構協助。調查於 12 月 15 日...",
     "status": "Unverified",
     "type": "Incident",
     "sectorCategory": "Transport & Logistics",
     "industrySubCategory": "Transport",
     "breachType": "Data leak / exposure, Hacking / unauthorised access",
-    "severity": "Medium"
+    "compromisedData": "Names, Phone numbers, Addresses",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "unwire",
+        "title": "IKEA 香港第三方物流系統遭入侵 約 16328 名送貨顧客資料或外洩",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSFhtU0gxcjhsQy1wLWxNd2hVSUZmV0F0Sm1BSXIycHBIWkc4Uk9KMzZkeVNKVGl1TnA5OHB2ME42U21iRzhCUnliUUpXaW0xSmgzSGJBUUlnaVR5Y1VuaWE2SjJER2dsR0lGNjg5OVRwVHp2ZGZpanpNV0dNaURQamNrNA?oc=5"
+      },
+      {
+        "source": "NewMobileLife",
+        "title": "IKEA 香港第三方物流系統遭未經授權存取 約 16,328 名送貨顧客資料或受影響",
+        "link": "https://www.newmobilelife.com/2026/12/25/ikea-hong-kong-data-breach/"
+      },
+      {
+        "source": "香港經濟日報HKET",
+        "title": "資料外洩｜IKEA香港第三方物流供應商被入侵 影響16328名顧客",
+        "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOaHgzUWJBX2RoTnZsc1pmT044V25pU2hVdDBTOWNUZGtYdzdGenVNZmpXZl9ucHdObFdQLWt6UzhxXzFtZ3ZqcWtHOWs4UW1CYURGcUZELWItZXhVTjljSkdRMFl4ZU1GR1BfX0JHU1MyQjhVMW9QeHNWWXRtMG5TZVpoRFdoUUV0UHp3OWd2cVNCRTFyS3FfQWphcXF6WVJjRFppNVI4ejR4TEdZUEYwM3lkc0tabm0xZXRGS3pqRlY3empkMTg5bk9FUGdDaWZpOFBrSjh1N1A1VmxUNkdZbXNiRThfM0Y4RFhoaV9iWlJvQlNWV21QWU5rU0FYOUpuajVyZDVVdnU5QS1wNm1JTFllVlpXZkhLS2h2aGJtdm0xN1NXaTljbzEySGtOZFY3NUpOVzlWY0hwU0licjZJamQ0b19jeWxmOExxbnlQaER2Ym1BTjJWWGZsM3RkX2lJM2tNakdNUXlKbWZxM2cyMkRGb0o3S1dfMllz?oc=5"
+      }
+    ]
   },
   {
     "id": "8165889da23a",
@@ -69,7 +247,14 @@
     "status": "Unverified",
     "type": "Policy / News",
     "breachType": "Hacking / unauthorised access",
-    "severity": "Low"
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "香港01",
+        "title": "防住網絡攻擊不能只靠罰款——香港更缺的是什麼？｜論壇",
+        "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxORWM5WnEtZ0VXOHhaaFBxWG1IdTUwOERBTjNNWlhmSmRoMXg2S1Z3Q0pHbDNuNWNQT0J3S05WYk5ING1fRDNFa210UmZYNkE5WGN1blZuanM0X1pvbTd0RjNiRW1qSTZhRGIzMkl1VS1sZk9pcy0tblpLOHctZ1kzRFB1VnVDdWFuMVlSMW0xcURvRXFpaVpDLV8wUmx0RWZieXBnX2U5MlY2ZWVTSnZrdEFwQlJHZzd2WEdOWjdQRFVKX3Z0ZlNGajk2U0M2WEVOVXlYMUVwUTh4NlhMTG8wR1F1dFdqNjBuekJKUEpMamVQZnlvQXJrSDJtclVwTk1GQXlWZUJiTDJHSGp5c244Q1UySmJsMjg0SXNGT3FmRk4tTHpkcFNTX2V4UnpVVnpuYmx5VVUzQ0FTbENoR1BZcXhUTzA5RWlVUGVqallCS1RoYTl0NkFQSEdR?oc=5"
+      }
+    ]
   },
   {
     "id": "f0a337346529",
@@ -89,16 +274,24 @@
   },
   {
     "id": "49b63737ce3c",
-    "publishedAt": "2026-12-23T19:38:49.000Z",
+    "publishedAt": "2026-12-23T18:41:43.000Z",
     "firstSeenAt": "2026-12-24T05:47:21.106Z",
     "title": "勞力士香港發生資料外洩事故 逾15萬人受影響",
     "link": "https://news.google.com/rss/articles/CBMijANBVV95cUxNdS1iVnJFSEZEbXVsSjdiOHl3SFF0b1lZUTJobWxKbGQxZ19PZVpVZ0VORWtTdGZuS0ZQeHl6WVQtNGFLODR2MW9kQ0ZsLVhnNHkxWW9Ka09zMVprUml6SXlyV3RZY0FPLVhXTXZkZS1CRTFCalM2VlI2d0JPa0R5dEdRZVpYenVnU2Z3UUNPWldnT1MtWUFKanp6TWV6U3BTcFZlNVdtbUt0VTcwSEtXQklMZVoxVXBDaFNqdXlxSTRiX1AyWVlReWw1QU5YMndIUmYxd2ttQm5oTUZPcm5xd1BwRXFmSDlFdUlqam1FSVFpendjT3JLWFNrNk5qR1lXeWx0YUx1WVZoeFJkem9SYzZVbmpLTFktX2xrRXFad0xlRVlVTE92RmNjb0hVYlRHOWJyMVpZTDFtSUo5NTFCQXZJLWx4bmFZUGJHbTR0cXE1LTRQdmotRXhnVkkyYVVBaEMtSUwxWHl5MkpjSExFNHFjdHQ5aGNRTkdaZlpQWnkyeEFaYjA3STdTRm8?oc=5",
     "source": "東方日報",
     "status": "Unverified",
     "type": "Incident",
+    "organisation": "勞力士香港",
     "breachType": "Data leak / exposure",
-    "estimatedAffectedCount": 150000,
-    "severity": "High"
+    "estimatedAffectedCount": 157000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "信報網站",
+        "title": "勞力士香港資料外洩 料涉15.7萬人",
+        "link": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxQVnAtckdKbm14VlBsWTlXZkxsd2swSkp0alFkbUJjV3NIRktPc2ZjZ3diS09BejM0MUZzUnpQZmZoUTV2emFUdUdyV0FwalRadzJjTnpGX3FkanlwTHJoOE9oeTZSbWF2QngySWMyRHNCMkdYSjZON3NIZC01cU5wZktKNl8zblNEd3g0QnRCSWExQVFnOEdYenJ6bDJOZkVmMjBYR2F6Wk80RXl3ODZCMnlzemJSSkdtNVVnTnQyYW1xeWhrQ3REd3ZXSVBfblJzcDk5Wk5PcWl6bm5zck45MTdLeFFRY2NSTTh6UFhMYUsydVhOX0VMTDJKMXBRb1FSR0lYbE4yZDdyNXRCSERuSHN3VjNqNlktYzB5VWpJWVBWSzVrY09yenVuR292MWZ1WkdodlFsTDhEaXoyRDJ3X0ZJQjExM1d2TEhOY1ZHQnBiSnJ3U3M4cE9HQnhlTWQ1OEZqamV1QzNjc3V6emJTcmNR?oc=5"
+      }
+    ]
   },
   {
     "id": "98470811367f",
@@ -110,7 +303,7 @@
     "status": "Unverified",
     "type": "Incident",
     "organisation": "Rolex Hong Kong",
-    "estimatedAffectedCount": 157000,
+    "estimatedAffectedCount": 157050,
     "severity": "High",
     "relatedLinks": [
       {
@@ -122,6 +315,11 @@
         "source": "China Labour Bulletin",
         "title": "Rolex Hong Kong data breach may affect 157,000 people, says privacy watchdog",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQakhjMUd6YjJvZm5yMks2dGx1WXR5clIyV0NzV2ZYSm5aMXp2dVkyS0FrNVBsZExhek9ZMEdBSkk0d0ZCcU1pMVVBSEp6WXpGcVVXY2g1eDQxeEMwX1ZSa0VBV0FCY2pTb2N6S1hGOUo2STVaLU1kcHlVbFFHWW1aOVJRT3VPS3hxMEgwNFByY3VfWkxhVXU0Szk5OFNoV2xm?oc=5"
+      },
+      {
+        "source": "Nation Thailand",
+        "title": "Data breach at Rolex Hong Kong may affect 157,050 people",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tZXk4eDQtdUVXbnFnYWV5Ti1vdkh6VFhsV2FveU1RMGNPaG5ZNVFtLW1NR3VleXlWc2hhQ2o0dHNmWkltZUJtemNYdVFHUTRNbXVVei1kd1dxc1loVGRZ?oc=5"
       }
     ]
   },
@@ -230,7 +428,14 @@
     "organisation": "Rolex HK",
     "compromisedData": "HKID numbers",
     "estimatedAffectedCount": 157000,
-    "severity": "High"
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "AASTOCKS.com",
+        "title": "Rolex HK Data Breach Involves 157,000 Personal Records Incl. HKID Numbers",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNVQzX1lFVnhncUJQeVMzT0RZNWI3TkdhOE1jTUxYQldvVkRYUVlMaHJ6SlpVUDE1Z3RFR3JZSWlBa1RTZzBBemhCencwYTYtZ0g4LTJTd0Y0RENtV3A4X28wZTNCODBRcmNTeWt2YmZSc2p4RGFWcGc1Ulg0ampkZk5QYw?oc=5"
+      }
+    ]
   },
   {
     "id": "cc674b91cd23",
@@ -315,6 +520,11 @@
         "source": "信報網站",
         "title": "私隱公署:勞力士外洩事故或涉15.7萬人財務資料",
         "link": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPNUtrMHBkMjJZbTdvXzZtSzd3LWs0TEpyNjF2c0M1ZkRSRlFMZWhLUlhOX0ZzUnNJa1VmOEZ0V2kwUlkybHg2cVhBOEZ0SFI2UGN0LWdlVWFFeDh6TndhS2JsQ3BDc2lpel9YOVVMTnBZZmxvanVHWWtFSmoyNk8xbXZJNnRYYzhrcnBRRmNIb202TTkyaTdmenV0UUZMRlJnQkdYRDR1MjR3bFFHRUNSa1ZpMjlzdXZ0LXpsR2JCTjZlbW5ZaHd1a1BBWmpwVGZ4aFRTc01RRHVpXzQ1ZkZKTFd1ZXBfLWVIaGE0Vm5yazBYMWd4SXpuMDBNY2RjckdfNk5JMTI0T3dBZ0FBdnVrc1MyRHNhT3BXaHZ6RmdpMHl1dmpRaE4tYnBHamk3UW1ZOUFUclE2VFRXaHlwOHBNWnpOSEVXUG9lQUE?oc=5"
+      },
+      {
+        "source": "信報網站",
+        "title": "私隱公署:勞力士外洩事故或涉15.7萬人財務資料",
+        "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNVVBiU2FGTno1bHQ3SzcxTzRXOUlZRzRuWGtINFY0WnFMME9vcVZJc3NXVEVyNmtwV296Z0NTR294Q0RpZW9xenhkR24tREk2TjBjTUxyMkhxU2Noc0dXckhRTTBwcHBnYUkzNXZkdWF0dDdkZEpJcnRqNDljUlRXNTdCci1ySEttMEpBQ25YUzZwb2g1eUMwVkRlMmtoOEZYYXNubG9jZTRQQ3hTRTA5LURtdjNOZzhYUnhTWWJoVjRFdHJ1RDlIeDlUV2FTMzBidHFjbWQ4MzJha3IxX2dycDFfY2UtMFRaVVJ3bklMWm8wNGg4QW0ybmxtNlRNYzVmdHhlRV85MGZCc2xLaWcyei1zbkdCVGtwV3V4M2pRUnVIbHQ5MzNET2JhbWEtQU5wY2ViMWx3Mmk5bGFwZDItcFJJVGl3Wk5yeFBHSy1XWVY2NWc?oc=5"
       }
     ]
   },
@@ -405,6 +615,20 @@
     "status": "Unverified",
     "type": "Policy / News",
     "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
+    "id": "929d7d5e79f9",
+    "publishedAt": "2026-12-23T03:25:00.000Z",
+    "firstSeenAt": "2026-12-25T05:38:44.228Z",
+    "title": "證監會：黑客不會放假 籲券商節日期間保持警覺",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBYNnVmN1RWa3pkcTIxRDBuUGYxbVRsNVBEbDNDWUNSeG1FNk9uVDZVYkc0NTVfVDgwbjNuRVpfTzZEbll6ekhTODZNZ3h3SVVHR0dFU0MxWmoxU2Uyc0JNb1hYZTNEZGtaaUxCTmV6NGZuU1dKUnk3VEt3?oc=5",
+    "source": "香港商报",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Hacking / unauthorised access",
     "severity": "Low"
   },
   {
@@ -802,6 +1026,11 @@
         "source": "HK Government Press Releases",
         "title": "Scam alert related to banks",
         "link": "https://www.info.gov.hk/gia/general/202612/23/P2026122300533.htm"
+      },
+      {
+        "source": "HK Government Press Releases",
+        "title": "Scam alert related to banks",
+        "link": "https://www.info.gov.hk/gia/general/202612/24/P2026122400496.htm"
       }
     ]
   },
@@ -850,7 +1079,14 @@
     "source": "MLex",
     "status": "Unverified",
     "type": "Incident",
-    "severity": "Medium"
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "MLex",
+        "title": "Hong Kong clarifies when 48-hour data-breach reporting clock starts",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVzBEdktCR3RtYjRTVjZLMG9rM3U0cGpsSEJQV282Vml0YXU0WnRDQkhGYW41UHA5SUMwMFBiRHBVUTlhdDlucEEzVFhxc0pYc3NtWjlwMmgydW01eWZKNkVrZDFneGpZNF9rdVNvVjdDRTdHclh6UWtzZHZLQ0dPMjA5SHNRMnF6VjZrV05XQ2pjUktZSS1uS2UxLUdtMTVWRkhreFNkUjZYOS1JLVpn0gFaQVVfeXFMT3cxRF9VVk5scUU3azhScUhOTlNIYzY5WUQ3TDY1Rl9pOXFxb3prREtUaUJRTXEtLUZSRE5nYWNxT1ZvVFBwU0FsRFJHbHMxT3p0Y05pRTduNnBB?oc=5"
+      }
+    ]
   },
   {
     "id": "4dc4627fa6fc",
@@ -1245,6 +1481,20 @@
     "organisation": "HKEX monitoring",
     "sectorCategory": "Finance & Insurance",
     "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "0fb148c2f0ea",
+    "publishedAt": "2026-12-21T05:29:21.000Z",
+    "firstSeenAt": "2026-12-25T05:38:44.228Z",
+    "title": "據報金管局下令全港銀行即時驗身 防AI網攻兼備戰量子破解",
+    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcW5DNktQeHdheWFkaEw3c1NvTjNPcUNiazNWTXY0QWN0dkdFenhqdE80XzdFZzNTM25LMmYyaWFqaFgyMjR5WHg0eUtQcTRfVWVLckJUdmFpNUNJa2taTXVSZWd3MlowVnNqNE1oRGVUOWVuVDRBWjZLdWY0MTFkXzUtelE2Q0RHbzNpVi03eTY0Zw?oc=5",
+    "source": "unwire",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
     "breachType": "Hacking / unauthorised access",
     "severity": "Medium"
   },
@@ -1704,6 +1954,11 @@
         "source": "AD HOC NEWS",
         "title": "AIA stock: Blue Cross suspends online services after cyberattack",
         "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUFpjMTNneWdmSXNaTVFSR3lEaU85ME5nNlBJYmZfRGNkTnlMSENQV0RFbHQ3VzZaaDEyd1JDal9JUTUyTS1QbmR6R3ZIRkVRQ0lBVl9DdW50YTNBeG1oSTVqUGtFRUYzbDBKYlZxbEt3Sm51eXMwd0R1Q2xFVTQ0czM0bFRoS1FPRFQwTFFlM3FTQ0V4THVEZ0hCNjZ4MXBYLUp4RTZUZHVRVnJzZ1J0cDJiYUZUY1BDcmM5VjZuWHJYNC1y?oc=5"
+      },
+      {
+        "source": "The Star",
+        "title": "Hong Kong insurer Blue Cross halts online, app services after detecting cyberattack",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcDg1ZWVoREdVUXZsanY2RlhsRFJVNkFwcHpBSHVsRDlRc3c1UjZPVVF1SFhYMFZqVHhTU0pYZFcycU9CT252SkszMXI3Y1M1R3VmSGROS3JGeWh6TjNFV1JkUnh0aVZZNzdBdzJjVERnUi00Vmpjd0ZXOWJPLUNXUTlhdnBpMmtQWHlNODJmSmVabXZ2LW1jaEJ4a1lqMTRxcU9XYk1sdC1lR0c2SjdXaldyQUJIZl9PSVVNQlRHQ25wWEhYcThnTE9NOE9oTWdTTDc0REM3aEZMNDI3RFE?oc=5"
       }
     ]
   },
