@@ -1,5 +1,36 @@
 [
   {
+    "id": "730275a9f643",
+    "publishedAt": "2026-12-28T02:00:51.000Z",
+    "firstSeenAt": "2026-12-28T05:53:04.467Z",
+    "title": "AI黑客攻破香港最弱缺口 一次性免費保安掃描難防守｜思路研究會",
+    "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxPT1M4SmZZT1ZIMXdQRzJUMkRSRUhFRUN1SzA5cm1BcEEzVDJuY1c1cXkteHJrakUtSEl5bjAzMVpvSU5QVElFOHBGTUdhbVBqRDVvVThrQ2MzMGphSXNjdW1zZVY2bzIyVTFQZ2NaaFNWSlhxeWlCbkRhMXlkeFpOZWpVQ1pYWHdUVkhBVllBOThnV2w5TVREM2hIY2oxUFJ2VnR5N1hnZDVSd0VVQ2hrR0EwdDhWMXYwYm5ENHJGYVQ5c3lKSVl0bnRSd2U1QU5UaXNjV2ZWMDJ5NFJPNjBvOWw5ZEUwM3VhWXU3b1QzazdyMTk1cEtEQjFyNnU5SkxiLTFRbThGbnB4cTlURHRSS2JNcnlUTUY3cElMVkxhQ0xqTDc1cTZTOXk2Q0RESUxtRFdxVTA4QmFpckp3UmxlWXFQSzB4UWlENlJRa29kTnFxLWVCazdDY0J6NXM3QXVyVHpaTVpqemhYeVhXemR2UEpzRG9UYkdzYzFpN3poalRYaklVd2E1azNrNlVUTV84cV9Sd3J4U01wbU9nYm5tN3VqNndNdDdqR2c?oc=5",
+    "source": "香港01",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
+    "id": "5127af89b631",
+    "publishedAt": "2026-12-28T00:31:24.000Z",
+    "firstSeenAt": "2026-12-28T05:53:04.467Z",
+    "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Cc2xIenV1ZDNFVHhMcFZwSG04TFZYN180Z1ZBRWZlRFRMOFluSTVFUWVucnltc3owWU5SUFdvR3ZIU2M0bDFBa3QtSlpmQ0hIRVA1VnJxU2dUNU5JaDhVcUhNbWhqNUXSAWxBVV95cUxQd1pmQlhPRy1jMHBYdHBIdWRGU29JYlI1ZmE5SE5nUVNvV0VWaXU1S2lpQ09uYnBLV0ZoemxONEhGUDdsRnZsWUlXZ1QweEtfVkdOeWlwTWZocjlrVjBBUW1nYncyR2E5MTlpMEc?oc=5",
+    "source": "BBC",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "聚財網",
+        "title": "香港資料外洩事故激增，AI如何改變網絡攻擊？",
+        "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZLV9GbzhWbVRLODdvU2oyc05UWThoV0pDQUNfcUp3dnV1M2FBRlNiN3JKYTk5RTJyeDBHbEhDbFhEd0dEOTlvdVFSQUU?oc=5"
+      }
+    ]
+  },
+  {
     "id": "8f33feea7721",
     "publishedAt": "2026-12-26T08:04:07.000Z",
     "firstSeenAt": "2026-12-27T05:23:56.647Z",
@@ -64,6 +95,11 @@
         "source": "Unwire.hk",
         "title": "友邦 300 萬客戶資料傳暗網 800 美元兜售 公司稱未有證據已報警",
         "link": "https://unwire.hk/2026/12/25/aia-hong-kong-dark-web-data-claims/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=aia-hong-kong-dark-web-data-claims"
+      },
+      {
+        "source": "South China Morning Post",
+        "title": "Insurer AIA files police report over alleged dark web sale of 3m customers’ data",
+        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOV3Rwbmx1OEVhRmpUTlNKVHJPd1h1UVBUTG84UFVSejBNc1ZxVVVvOGFNVnRENUVPemlhcGFMSm9zVkFXUTl3WlRKX3pBU1NLRXJlM0xtUVJIMU5rUC0tSUoydVNFNXJRNVRoVm9aTWZ0ZkVnMDkzNW42N1l6NnY0X0ZFVnhPZTV0THBjWmtKdUNJOURCXzAzaWlqX3hVcFlRRkw3YjFJNHhOM0FhSm9QSG5UcHBpUHM4UGRzNXdDLVJmcU1Md0RKcDBNeGY5aUE5TDdKTldhTnc2eDk3YUQ40gHfAUFVX3lxTFBOd3NleG5FQ0dScjRXVllYcFlKU21aeGxQRXpSM1ZYT196RllzUThNWUstZVFESUdodUQ4c3RpOEZIOUhuN05TamhlMEhHTlFoTGpTYWo0eGlzOHpGNEFTMkRpWUFkUHdJN2JPeGFHQVBpYUJNTXBxaDR3dUNjM1dBdGVNc2haZGtlQlNybkJiT0lfU09SREc0YTFRYm4ySzJCeklPN25OZlI1cEd5Q2F6X19zNkNVNGxZbkg4dkFQN3Y4QUtBYnRJMXprY2ttLVg4cUxNSWJUcjBPY1VyMzQ?oc=5"
       }
     ]
   },
@@ -264,6 +300,34 @@
     ]
   },
   {
+    "id": "d9837008868e",
+    "publishedAt": "2026-12-24T06:02:22.000Z",
+    "firstSeenAt": "2026-12-28T05:53:04.467Z",
+    "title": "Bank Of Maharashtra Cyber Breach: China, Hong Kong IPs Flagged A Month Earlier",
+    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbktSRllDQnVIYUtwOC1yUjVhTFdmTTZoT1l0ZnAzTjBhUG82T0pqS2Y0LWpmUXFuMFlvbjUxa0hDSVhVUE1aNGdySUdIVW1BQmtqUjhNN3NsZlFIZ0xzLTJBeVczRXRzOC1zY3hlOGdsOGE3a01jb3h3TzB6WVllNHVGNkpEdnlQRmJ6SHd1dXRlRXA4MUN5dmd3TG5PSjk2b3c?oc=5",
+    "source": "Inc42",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "severity": "Low"
+  },
+  {
+    "id": "17465530e196",
+    "publishedAt": "2026-12-24T05:36:00.000Z",
+    "firstSeenAt": "2026-12-28T05:53:04.467Z",
+    "title": "IKEA香港第三方物流系統被入侵約1.6萬名送貨訂單顧客資料或外洩| 獨媒報導",
+    "link": "https://news.google.com/rss/articles/CBMioANBVV95cUxOWFotRXhEMVA4d3ZVN01WZ0RFa2xOM0ZWbGxyMFNqaGw3MGdackd6NWNrQ25RSU1pTVdBdERUcDJhZ09Jby1ES0hHSHdfUi1rM3pSMXY0bHRScmxhUXBSUnRiWDBWSG9KQlJqS1N0Vlk5RVFIbm1Wcmd1dnNDUzBpeHNGa1hTaHNXangydERHUDB5cGVtSWFYZGtuaHdEbEp3clhTZGNoMzB6V1EtdjZqa2xCODRWUmVVakVfWHdrWUpkanpzQVdGT3ZkcGVyYzlQajloRHZyMHM4YlBzNzhPdVFMamlyVnhxYjNqN0tPWk8zTkt4d2lldHhtbDNnLTRpdU9HR2Y5TENqaEFRT0w0U3lfQmR5ckktZzFzZkhEZDNraTFFWk5Gb3NkcC03d3ZidDN1dDlGdmYtb05SLW5BeUQ1LXdvWHllZnVqZ0NIQV9sUE5mXzV5eXZVLUllWjFwc2lsVG51WEVjQjNMcFUtbWVyRHJuV25KclQwZHdNRlhfdEVIZjNNZE5ZbFFNeW4xZG95RVVfSE1oOHVqOU95Zg?oc=5",
+    "source": "獨立媒體",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "IKEA香港第三方物流",
+    "sectorCategory": "Transport & Logistics",
+    "industrySubCategory": "Transport",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
     "id": "be43a5bac36c",
     "publishedAt": "2026-12-24T05:21:01.000Z",
     "firstSeenAt": "2026-12-24T05:47:21.106Z",
@@ -295,6 +359,20 @@
         "link": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxOaHgzUWJBX2RoTnZsc1pmT044V25pU2hVdDBTOWNUZGtYdzdGenVNZmpXZl9ucHdObFdQLWt6UzhxXzFtZ3ZqcWtHOWs4UW1CYURGcUZELWItZXhVTjljSkdRMFl4ZU1GR1BfX0JHU1MyQjhVMW9QeHNWWXRtMG5TZVpoRFdoUUV0UHp3OWd2cVNCRTFyS3FfQWphcXF6WVJjRFppNVI4ejR4TEdZUEYwM3lkc0tabm0xZXRGS3pqRlY3empkMTg5bk9FUGdDaWZpOFBrSjh1N1A1VmxUNkdZbXNiRThfM0Y4RFhoaV9iWlJvQlNWV21QWU5rU0FYOUpuajVyZDVVdnU5QS1wNm1JTFllVlpXZkhLS2h2aGJtdm0xN1NXaTljbzEySGtOZFY3NUpOVzlWY0hwU0licjZJamQ0b19jeWxmOExxbnlQaER2Ym1BTjJWWGZsM3RkX2lJM2tNakdNUXlKbWZxM2cyMkRGb0o3S1dfMllz?oc=5"
       }
     ]
+  },
+  {
+    "id": "736852aea1f6",
+    "publishedAt": "2026-12-24T05:15:00.000Z",
+    "firstSeenAt": "2026-12-28T05:53:04.467Z",
+    "title": "Youtuber墮詐騙陷阱 IKEA調查報告：物流公司資料外洩 涉逾1.6萬名顧客|香港經濟日報",
+    "link": "https://news.google.com/rss/articles/CBMiiANBVV95cUxQb3hKT3pXajZHdkJQQzVSNEtvUHJFM25pWmJ3QUlIc1l5ZHNWaDQ4MU5xUWFhbjQzdFY1QURUUkpubTdtZGpSNnlKZjlJV0RNYnBvVzZ1ZEQ1dDVFcjlUbUh6VUhpOW4tNFNQOHdrZVVBYzZmMHg2TF9sa1NCak51QW5GOXdGLV9KMEpmaUlldFBRdWJyZDhNcnVocldvREVZckU1aHRmMVBjM0NPX1lKNDk1dWJPWDAtMDVKenEzbWVEYkVyMHkwTjB1bjNDSWFqYk5pR2lQQkFlOS1VRkJEdVctNDdDeTlWMW14bGNMc0NHSllVYzl6eWNaUUNMclFJWFEtV3FrSGMtdVVZeC1PVTc4b0FRR3NHQWUwWFdpMUROQXgwZk0telhwV09scnQ3VGZkcG5aMXpURG1NNXVyRzcxUEl2YndUVE9rNFNVakxIVU9JZ19lVWxLaGVydE5ycEZLU0d4cjR3ZWgzcUJMWDRaQ3dCZ3VPbHJJS19VTVJNU3h0TVFZNg?oc=5",
+    "source": "地產站",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Transport & Logistics",
+    "industrySubCategory": "Transport",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium"
   },
   {
     "id": "8165889da23a",
@@ -649,6 +727,11 @@
         "source": "信報網站",
         "title": "私隱公署:勞力士外洩事故或涉15.7萬人財務資料",
         "link": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxNVVBiU2FGTno1bHQ3SzcxTzRXOUlZRzRuWGtINFY0WnFMME9vcVZJc3NXVEVyNmtwV296Z0NTR294Q0RpZW9xenhkR24tREk2TjBjTUxyMkhxU2Noc0dXckhRTTBwcHBnYUkzNXZkdWF0dDdkZEpJcnRqNDljUlRXNTdCci1ySEttMEpBQ25YUzZwb2g1eUMwVkRlMmtoOEZYYXNubG9jZTRQQ3hTRTA5LURtdjNOZzhYUnhTWWJoVjRFdHJ1RDlIeDlUV2FTMzBidHFjbWQ4MzJha3IxX2dycDFfY2UtMFRaVVJ3bklMWm8wNGg4QW0ybmxtNlRNYzVmdHhlRV85MGZCc2xLaWcyei1zbkdCVGtwV3V4M2pRUnVIbHQ5MzNET2JhbWEtQU5wY2ViMWx3Mmk5bGFwZDItcFJJVGl3Wk5yeFBHSy1XWVY2NWc?oc=5"
+      },
+      {
+        "source": "信報網站",
+        "title": "私隱公署:勞力士外洩事故或涉15.7萬人財務資料",
+        "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxQMWZ3SG9YWDlTS3FBNW8wQ01JbW50UGdkZUx5VGJwMmhFaGRwaTZ3ODlERTNCS1dqTXJFQ2gxUzNXUEdiZTloMjJscjFkbmMwSDVlY1hBenYyQXNhQmJVb1JQRC1BaHkxbEpDQ0R4QzNFU3ZxZG52QV9zLXNXTXlnSVIwNDdfd3g5LUlFVG5pcnRjaGlTOXFlQjZwUmVlRm85emN6ZEw5dVRULUY2enRTeXVrZmJsS1hHNm4tQzRvUmpPNmZzWHdNRkFmWlg3NGZ6c0NJaF93RU5Hekp6eUxCRDB2M1ZHcFlOUHZ1Yjc0czRWWDA1Smg3VDBMMEtVNmttUFZpT2lGMk9PUHp0S1ZqQ21tbElYTlp5SElMS2MzZVFMY3FJWi10Q2dqS1FrVXlSSnFrTFZCVjhzMVB6UnF3R3l6Qjg5Mk04THZtNkpoYnozUnVPVEE?oc=5"
       }
     ]
   },
@@ -716,6 +799,22 @@
     "industrySubCategory": "Securities / virtual assets",
     "breachType": "Ransomware, Data leak / exposure",
     "severity": "Low"
+  },
+  {
+    "id": "92e4e41196a2",
+    "publishedAt": "2026-12-23T05:04:46.000Z",
+    "firstSeenAt": "2026-12-28T05:53:04.467Z",
+    "title": "香港永明金融資料外洩事故 逾 11 萬名客戶個人資料或受影響",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA1UEVEaXg3cEh1ZU9fbkpmTkJyWnUwTWdtRk5GdFBHank0bGRzTDR0N1d4Mm9NWWEyb0dVX3c4ZmVra1JaQkJTR1hYcl9PSC1CWVJJTngwTlhzZWFobnFQdnhVa1hMcFBvMVlrdHZpZEtwcWRrQ3NjdC1uaw?oc=5",
+    "source": "TechRitual",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "香港永明金融",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Insurance",
+    "breachType": "Data leak / exposure",
+    "estimatedAffectedCount": 110000,
+    "severity": "High"
   },
   {
     "id": "65aeeb7556fb",
@@ -926,6 +1025,19 @@
     "severity": "Low"
   },
   {
+    "id": "d242a8a37372",
+    "publishedAt": "2026-12-22T19:28:02.000Z",
+    "firstSeenAt": "2026-12-28T05:53:04.467Z",
+    "title": "Hong Kong marketing company becomes the latest victim of ransomware",
+    "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPNUVkZGEyaldxTG5ZbUtoblVpLWprMTlSZHFGTC1xSVYyWmpwM3IxeVdqVXZDcUk1RUdHSmQwZHY3b3ZwSFVxVXhwWG5xeVlBdXBhUEdLYWQ2QVA3OFZtS0V3UEsxNURhdlprYWJpT09pb3ppUjdCaVhuMldlOWEtLTNIZ3ZfNElkaXZKdVl1NkppU3F6c1VzRmV1MXJ4T2hWbUxTWm4yNHF4YVNBRUZHSk5IR1VYMUp1WTR4MFNDbE56WjJDSVF5TEp0UUFvNkNKVXhSNExGd0dKaWloS1hkYV9MM25saTZIZ29CSlY3UmhyYzhWc2tTcDQ3ZUZ4eFFJMHZvWW13d2h6Z3c4TnhTNTdXNXllSzd4UHh1bWtRZTdhVWk1WTI3TWdiNTVBU2pRODJEZmdCWlRwblNq?oc=5",
+    "source": "TechPana",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "organisation": "Hong Kong marketing company",
+    "breachType": "Ransomware",
+    "severity": "Low"
+  },
+  {
     "id": "1bd0c7ddfc3c",
     "publishedAt": "2026-12-22T18:08:59.000Z",
     "firstSeenAt": "2026-12-23T05:44:28.330Z",
@@ -975,6 +1087,11 @@
         "source": "AASTOCKS.com",
         "title": "美亞保險香港客戶資料外洩 網上平台已恢復運作",
         "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ284YUllc2ZBeElqX1RhdWNMWUNpRTFMM04wZE94eXFYSTh6SlNWX1dMeVhzVnN3VFdGcUdhVHBlWE5Gb2RJcmhpN1hQZThaX3ZGRVB1c2V4TDBEcHFjRHpKSTBVNE9qZVZQZ0J5Uk1UTmRaczJ1YUFJQkx4OXJ6NUxpNA?oc=5"
+      },
+      {
+        "source": "AASTOCKS.com",
+        "title": "美亞保險香港客戶資料外洩 網上平台已恢復運作",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzNWFDbzFkUE9ZYWlZODcxbVFQVWJadUFQcDd2U3FIQ3RDQlcxbHZUMUtSb3VXay0weEFQS2FhYy1MWXo1V29sMGhqank0OHJNRnhKOUVsa0RucHBZWkN1MWhzMi1vM3FYOXRHbU9VdjA?oc=5"
       }
     ]
   },
@@ -1001,6 +1118,11 @@
         "source": "巴士的報",
         "title": "勞力士資料外洩事故涉15.7 萬香港客戶私隱公署展開循規調查",
         "link": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxNLU5ET2poV3hFTmlhN0xrcGo3c0tkZGgtbTdHNUt5em1PT0NuOUJlNHhWNTJJOWhJOFZLeS1JeTVIOWtzQWY3Q0YwRWpENFRaME9McDhQT0xVVmNtZERvUl9zNGxoNWNaNHh4UW11Q2FkQUdQck44b0w4VzZ1LXRucVlEc1ZqVGlXdW16QkZNU1I0em5lbFQzT3VzT3NzemJnNmh2Y3dyX1pYWGtiYjNFZllfWDJObGxMdGU0Vjc0NkR3cXJGTmp5eFg0YlFKakdiT1BCVHVqemtDdi1vanVrLTYxb3hFNUw5dU9MOVlMVUl5eFlJbThQS191QTBLVG9SWk45SmN2VUROWjJWanVzY0o2dzlVanhmZ1lLekxjRGRzNU94LUhKWFFCcWJrUkEyTF9mb0dVRmpPZlJqUFYyR0tZNFZYcXFZM3IwZndzYk9zTmVldjVDWTZsTzl2cVFPZHEtc0Nkenk?oc=5"
+      },
+      {
+        "source": "香港文匯報",
+        "title": "勞力士系統疑遭入侵15.7萬人私隱恐外洩- 香港",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1MHFLSzRmR2tQdmNYN2ZkWE1UbGxJd2NnVTVEY2NoRnZjR3dnLUhLS0tpNkVnTUx1Q0NGak01Umx0a21odGsta2lPMUVRajZMaV9LNVM3TzZUT2xnYkZCSDVmQWVnbnc3cGlyb2tJYUJTLWNVOVAw?oc=5"
       }
     ]
   },
@@ -1026,6 +1148,7 @@
     "summary": "美亞保險香港（AIG Insurance Hong Kong Limited）公布，旗下網上保險申請平台遭未經 […]",
     "status": "Unverified",
     "type": "Incident",
+    "organisation": "美亞保險香港客戶",
     "sectorCategory": "Finance & Insurance",
     "industrySubCategory": "Insurance",
     "breachType": "Data leak / exposure",
@@ -1036,8 +1159,24 @@
         "source": "unwire",
         "title": "AIG 美亞保險香港客戶資料外洩 身份證及護照號碼或受影響",
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbGszRU52OVVoanNQV0FqYjVTTUdTSVV3ZTF6VjF5WU52OTM1Sl96ZHRfVHBGREJGeVhzQkF1NEtxS3NndkdMRUF5cFFjdjlsTFNCeW82M2pfM2xKWEhHaFFjYnVIa3NtU1FMX1N0amZSRmI1UVFVR0x2aVFDVGJHb25UREhkUE5ncEZCRDJwUQ?oc=5"
+      },
+      {
+        "source": "TechRitual",
+        "title": "美亞保險香港客戶資料外洩 涉及身份證及護照號碼",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4tYlVXWlJBdXBad2w1QW9VUHhsOEpaNzZGRnFBOFJRYk1vRzQ5SFp5dzhoV0c4RW9ESHZuRWtfMlhrR01HSGhvd1RKc0JwanltanJVUE9nU2xKdkhHY0hfQU91RVAtdnV3MHVsWHNHVU1LN0sxTzdQbA?oc=5"
       }
     ]
+  },
+  {
+    "id": "5b86171e847c",
+    "publishedAt": "2026-12-22T14:13:41.000Z",
+    "firstSeenAt": "2026-12-28T05:53:04.467Z",
+    "title": "Hong Kong Probes Unauthorized Stock Trades After Cyberattacks",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVd3F0dm1PT25Wc1l4SzZTeFNrd3lxeWRsUGR1YWkzRUlpTlpRa0E1Q1cyOGZSVkdvV2o3dkRXMWRyVWlNUVZHZjBERGpiQ1p6ZWp0R0VhaDcxVG5LQ2d4WWg5YzRmcVBkTVZjREhpVTE?oc=5",
+    "source": "International Business Times",
+    "status": "Unverified",
+    "type": "Incident",
+    "severity": "Medium"
   },
   {
     "id": "4b510bdff46b",
@@ -1342,6 +1481,18 @@
     "severity": "High"
   },
   {
+    "id": "7f2f24bfaedb",
+    "publishedAt": "2026-12-22T03:56:00.000Z",
+    "firstSeenAt": "2026-12-28T05:53:04.467Z",
+    "title": "Hong Kong orders tougher cyberdefences as hacking fears spread",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMVV1YjZZN1ZrVWVyXzJyc3JwbHhoNkdhbkdMNlZncHVWYXJvUnMzX21IbEUtTUpwWlEzVkV0WGZVNEcwN2Y1VndCTTZoZzE0WlEtdjJkTUY2SEw0WkVqOHJ5c2FFeVhhWkdJRElMLWVaREpkQkNPT2RuUHJZRjNBbDVPUVNGczMyNkM0aGhHamI2UnhORmgxel9IcmVfb294OHVZTWFQTDhzNGpjYl9KeE92akprVVJzbTFKUm1CeHQ5aVlOc0ZrYlI2Rmk0S1E0emRR?oc=5",
+    "source": "The Business Times",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
     "id": "4139f789960b",
     "publishedAt": "2026-12-22T02:46:17.000Z",
     "firstSeenAt": "2026-12-22T06:25:59.855Z",
@@ -1462,6 +1613,11 @@
         "source": "Newswav",
         "title": "Rising AI attacks heighten data breach risks for major Hong Kong enterprises — Kaspersky warns against supply chain infiltration and AI-powered identity impersonation",
         "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORW03WG05d2t4V3lCMGI2ZWRkNlMwUHZhUmEyS212anJqUGRhcVVjck5qUTBRTkppTHdUMUlieGdaVjN6SmpHWVRIeDV3OEEzLVdMZGpOT1gyeWkxb204VGllMmlhT3dUcG5QZlk0d1dTbXlZSHhUaTRSX1NKNk5QMFVwT2oyV085b2l2aGtlblo4MTVfT2NiMXRPR2JRcmxYVnZreE5lekZ1Tm95SlRlVVJPNVhmbUU?oc=5"
+      },
+      {
+        "source": "Sin Chew",
+        "title": "Rising AI attacks heighten data breach risks for major Hong Kong enterprises — Kaspersky warns against supply chain infiltration and AI-powered identity impersonation",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LV1BGRGpiS3Joc3QtOGtMSUhWa0J1RXN4WUhYbVAtRnBXb0tTYU5tVWNlWVdTV0pzNnBtWTVQRFpOT3hkUVpoRnExM2dGR0VUck96cENEOUE4cnhUVFNCdjZXSS1mblJvR3c?oc=5"
       }
     ]
   },
