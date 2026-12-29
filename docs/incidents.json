@@ -1,5 +1,140 @@
 [
   {
+    "id": "6d2b61c6f5bc",
+    "publishedAt": "2026-12-29T01:19:13.000Z",
+    "firstSeenAt": "2026-12-29T06:52:28.535Z",
+    "title": "香港都會大學資料疑遭兜售 賣家稱涉 65.6 萬人兼有銀行資料",
+    "link": "https://unwire.hk/2026/12/29/hkmu-data-breach-dark-web-sale/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hkmu-data-breach-dark-web-sale",
+    "source": "Unwire.hk",
+    "summary": "香港都會大學（HKMU）11 月遭入侵，約 67 萬人可能受影響；據資安情報帳戶 The Darkweb Ne […]",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "香港都會大學",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Higher education",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "estimatedAffectedCount": 670000,
+    "severity": "High"
+  },
+  {
+    "id": "f2899e716ea2",
+    "publishedAt": "2026-12-28T16:01:07.000Z",
+    "firstSeenAt": "2026-12-29T06:52:28.535Z",
+    "title": "2026科技10大新聞事件｜香港被hack潮、AI危機、iPhone Duo爆屏門",
+    "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPWUdFREhod1gydWc5c2RERTUtVGxqUkpUMVhKYlVLTjFmekJ5MGdxS1lkYS0zZDFlNkYzdHBiN2NNVlk3cXN0blB6VjZCbGNZMkc3ZTJDZUZWVlRIazJ6X0dsd3JSbURiQXFTNTNBS1A5TmJIbnFucG0zN0NBVURVenZ0LU9OTkRBSUZjVmZyaVM4N0ZyemdOSGZsOEdQSU9JNFJFenhiT252ajFYclc4OUR5WGNhMW14WldGbUZyN1JQZEJLUGM1MXlUWFpudjQ5dFF2dnFOLXVYMGxFVjNLcjd3bnpXc29tSHRnV2JQQmlRM0xlWmZ1UjZhTDN6bHdoQnduM3l2SVBla0VRYmlIc2E2RkdyRmtPdGx3VmhwR01BaDhNYVZKdVFIR3NtTnRkcGJxYUQ0dXk0ZG9haXBKdXNNdFBEZXktWmdPcGp1MWRDZDlrZXpV?oc=5",
+    "source": "香港01",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "fcf66f7f164f",
+    "publishedAt": "2026-12-28T15:34:37.000Z",
+    "firstSeenAt": "2026-12-29T06:52:28.535Z",
+    "title": "Standard Chartered denies cyberattack behind latest outage in Asia, Africa",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdTdfd0JZb2lOajlMWmNHS19DMTY2U21qdHljOGtVMExLNWVsTWlUUktkbzRKaVI5a2RjZ1JHVGpSWWNVQkxJUngyWnFtU3hiLXhmX1hEeklHdmFWTUh6X1JwZW5ld3hYZmdHREdjbE1kbU1CRTBORnZvbi04UVh3bUdmdVdHN1lBcnFEUDJSNWZ3aTdXa21LLWVFekZCbmJTYVdwbHU4SEVTVEE3N0s2bFM1NGVzRVQtOU1saVBhblk4aEpybHFsVFA5NWJDdkR1dVR0MDlqeE1FZU02eXc?oc=5",
+    "source": "Business Day",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Standard Chartered denies cyberattack behind",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "d04d65e161e1",
+    "publishedAt": "2026-12-28T14:00:51.000Z",
+    "firstSeenAt": "2026-12-29T06:52:28.535Z",
+    "title": "Hong Kong brokerages patch IIS systems on time after HK$35.82m hack, SFC says",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUEF5Y2NqUDcwZ3Vkb25VYzFuVEdWbGdWaDc5dE1xMmRYcGJnSmFhblJyeFZTcFN2aGJSaW1rRFU4WldFVG9KZWNkZGUyRC1IOWhiTFJSUUh0SGtNWjRvQnpsUF9XcFZtUkZPakpYUGhFcUwyV3R5Y00zZXdqTkxyX1VWbmR0RVVCVUhDREM4LWNpT1JFUEx3YWplUUZKaDNW?oc=5",
+    "source": "China Labour Bulletin",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "438d333a0d4e",
+    "publishedAt": "2026-12-28T11:08:58.000Z",
+    "firstSeenAt": "2026-12-29T06:52:28.535Z",
+    "title": "私隱公署與職訓局簽備忘錄 開發預防資料外泄相關課程 (19:08) - 20261228 - 港聞",
+    "link": "https://news.google.com/rss/articles/CBMisANBVV95cUxPcnctcHAyRnNMRjhYaS1LUUUwLWgzMWtxell2T2YwWlNJdVVHcEZZR2xhTzlLcDg2dWcxQ3J3eHZEQl8tRGs5cHk0emd1WmtOOU5BM0pzLWhoLW1TcmFtQXV2V3puTXNsb3F0OWNHT2RaYWpoWFlfVmt0UjREM0JKYUJ0QzlNMFpZRnlXLVpWZWJsaWNlWUdzOGpXNGhWbk9XVmgxdUVoM2xQVFFTMGNvd2Q1TzZFVmFhS1VtcUw0YXRqc25EMy1nYVhvUnluSmFfRmd2NzJwaldvQ192Rk5RVzd3NVRWNG9pcHMwbHViQ2lUMXp6V0xwT2RtbFhFekpucS1zc0xzWm56dnVOeThpRVowbnRjS0lwS09ocGdYZ001V0JoazV3NzJVWEJtWkplUF9VVUJldWYwMVJvQjhZNElmZG5BdElBRDUyeGhWTF9YY190OHdfcU4xTkZkdWJaTmFQbGpPWVpTNlRUeFd0UWVNY1JZRkZmUU54VWhKRU90bnZuVC1oaXZxSlRPbHVCT2xXMlFLVW9Od2h5M29KdG1EWmdsWTc2WWhWQ1hJVUI?oc=5",
+    "source": "明報新聞網",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Higher education",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium"
+  },
+  {
+    "id": "05c6e6be8a21",
+    "publishedAt": "2026-12-28T09:58:00.000Z",
+    "firstSeenAt": "2026-12-29T06:52:28.535Z",
+    "title": "Hong Kong Cyber Attack Threat Has SFC Working With 5 Peers",
+    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQzhjanV4VURvSEstV1NpUG1rS1J6MGxUcnh4bmtMMHBsblhiRFFMeFgwV2szNW9uREQ3d1Mta2RDMEpiZUV3ek5rMmozTDQ4TmJxdGdjWEVqVGE2ZHhWd0pBU0FldVNTbDhGYlIydENlYkpkbDJXaUZ0cDJ5VVZ5UkdjOW4?oc=5",
+    "source": "Gotrade",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "dd81cc7d880a",
+    "publishedAt": "2026-12-28T09:58:00.000Z",
+    "firstSeenAt": "2026-12-29T06:52:28.535Z",
+    "title": "環保署呼籲市民提防偽冒香港減廢網站",
+    "link": "https://www.info.gov.hk/gia/general/202612/28/P2026122800510.htm",
+    "source": "政府新聞公報",
+    "summary": "環境保護署（環保署）今日（十二月二十八日）呼籲市民提高警覺，留意一個偽冒環保署香港減廢網站的虛假網站（http[:]//web[.]89516256[.]cyou）。有關偽冒網站設「註冊」及「登入」功能，可能會通過虛假短訊或電郵企圖欺騙市民提供個人資料。環保署澄清，有關偽冒網站並非官方網站，與環保署及香港減廢網站並無任何關係，市民切勿點擊超連結至該偽冒網站。 環保署提醒市民，香港減廢網站的官方網站網址為www.wastereduction.gov.hk/，域名結尾為「.gov.hk/」。香港減廢網站為市民提供減廢回收的多元化資訊，絕不會要求市民登記帳戶和登入系統。…",
+    "status": "Official",
+    "type": "Policy / News",
+    "breachType": "Phishing / Scam",
+    "severity": "Low"
+  },
+  {
+    "id": "681d314f281f",
+    "publishedAt": "2026-12-28T08:55:00.000Z",
+    "firstSeenAt": "2026-12-29T06:52:28.535Z",
+    "title": "Standard Chartered hit by fresh login outages in Singapore weeks after cyberattack shutdown",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaVlF6M3lFRHFFTTc2T1g3X1o4cmJwYlFYaGVoVzBKU2tYSzRJQnlBdXQ0ZnlIY0ZyYkd4RTRKM2ZUZmMyN2tTbGZxeVE1VkxRNUtRaU5ROFhpRmFXOXE0aWtLX3puVHRvcVo4c1JlX1Fyc0RkREE?oc=5",
+    "source": "BigGo Finance",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Standard Chartered",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "BigGo Finance",
+        "title": "Standard Chartered Restores Digital Banking After Asia Outage, Denies Cyberattack",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ramY1NDZva2RiSmZaVnFuX3g1RkxRZXZLUlFWUTMxd2xEN2JfLUQ1Qmp5WHI5ZlJLbXZRdndoNWctSUxYXy1IMUFhd09BZVBiTDUzZ3gxcGZCQ0pVazU3ZUlyN3d5QzI5WHE3WWp1X01mN3RsZXc?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "a382c5f4ac32",
+    "publishedAt": "2026-12-28T06:09:50.000Z",
+    "firstSeenAt": "2026-12-29T06:52:28.535Z",
+    "title": "香港今年至少85宗個資外洩 金融、保險、零售業最嚴重",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBPZzRyTkh2Sjd3c2E0dlM1R0xzaWV4X2JIUWxoWGVUZlpqZVRtTzZPS0NERmZPQnA4ckxFYjBpV3FXWW9ERVdmTWdrVXdQMHMyakM1dXNSSHNvQ0F4Smlyblln0gFnQVVfeXFMT0xaUFBnWGI1TVN0QzVLejdZY2V6MFo2WWlvVC01ZHl2UGZnN0dGUk0wUE5KU1JRQVhIWHdVRU5EMXBvWkoyMFVXdk5TazhYdnlMMUlUbGJnZng4RW9zVVk0TkZVdFYtMA?oc=5",
+    "source": "世界新聞網",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance, Retail & Consumer",
+    "industrySubCategory": "Insurance, Retail / e-commerce",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium"
+  },
+  {
     "id": "730275a9f643",
     "publishedAt": "2026-12-28T02:00:51.000Z",
     "firstSeenAt": "2026-12-28T05:53:04.467Z",
@@ -45,6 +180,20 @@
     "severity": "Medium"
   },
   {
+    "id": "9d0e865794db",
+    "publishedAt": "2026-12-26T06:06:24.000Z",
+    "firstSeenAt": "2026-12-29T06:52:28.535Z",
+    "title": "勞力士遭駭 台灣客戶身分證號恐外洩、香港估15.7萬人受影響",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYXBQVC10WWFnNlFTQmd5WnAyUkNzeTRVcTFvTldtUHBFWXBTTjlqMTFfQmd0c3lwWTR0cE5wdzJlcF9BTHZ5c1RxemdETVE0N3h0bm45d2hkV09lTWV5SWRLZ2RYZFYxRmp4dHExUzhmYXI0X3d2R3BIWUJzclNDRXJ3QzR4YXY3X3JfTS12LXItaHF6MHhvM0VMVm9wTTF6dW5jMld2NzJ2R2gtY0lR?oc=5",
+    "source": "報新聞 Mega News",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Data leak / exposure",
+    "compromisedData": "HKID numbers",
+    "estimatedAffectedCount": 157000,
+    "severity": "High"
+  },
+  {
     "id": "275efcb5fbe6",
     "publishedAt": "2026-12-26T05:28:35.000Z",
     "firstSeenAt": "2026-12-27T05:23:56.647Z",
@@ -73,6 +222,21 @@
     "industrySubCategory": "Government",
     "breachType": "Data leak / exposure",
     "severity": "Low"
+  },
+  {
+    "id": "92ac65d423c3",
+    "publishedAt": "2026-12-25T14:22:00.000Z",
+    "firstSeenAt": "2026-12-29T06:52:28.535Z",
+    "title": "Breach at Hong Kong cinema chain Broadway Circuit exposes data of 30,000 members",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdjY1eElEM1hfU0FNaVUzZHBQUklSdEVVZFFldlhLaVVrQm5MdW1QMk9DWG5FVzhybVdsQVVwelJxYXB6aTJNRWctWFptdXlfSmp5bXR5V2NZWENnalB0cXVPbHo1MHgteWhBR2hneUdsYi1oU095TFUxZGVYaW95NXZOSmNBQm1hRkZDakY1Y3E4S0xuUW1lYzJWSUJtdktvaTlnVEZuNzVqZDNUNGhtTXZRd0RoT3NPbzhkbGRvdTVzb1djbTNqYmtvalY5QkxXRnBwRERCR2tGdw?oc=5",
+    "source": "The Star",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Broadway Circuit",
+    "sectorCategory": "Hospitality & Leisure",
+    "industrySubCategory": "Hospitality / travel",
+    "estimatedAffectedCount": 30000,
+    "severity": "High"
   },
   {
     "id": "061ea71c0df0",
@@ -175,6 +339,32 @@
     "compromisedData": "Names, Phone numbers, Addresses",
     "estimatedAffectedCount": 16000,
     "severity": "High"
+  },
+  {
+    "id": "05d86df5fa2b",
+    "publishedAt": "2026-12-24T19:53:25.000Z",
+    "firstSeenAt": "2026-12-29T06:52:28.535Z",
+    "title": "Hong Kong sees 17 cyberattacks per second",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkxsdlJJOGtqZjJvNEYzUndjNkhRQnd4S1dMbWxYV19VTDJJWFZyMjNzN284Ni1sZ2paMDk0cWtjLVY2VW5keFAyUlRkQUN1OUM1U0VGdzV4c0c1Zlp0THBsT1BZTWkxSk4yeUtHb3hoRklBckFJNFpBNldpYlFSeFc5dTBKekE?oc=5",
+    "source": "Daily Sun",
+    "status": "Unverified",
+    "type": "Incident",
+    "severity": "Medium"
+  },
+  {
+    "id": "8bdb9040bf80",
+    "publishedAt": "2026-12-24T12:58:10.000Z",
+    "firstSeenAt": "2026-12-29T06:52:28.535Z",
+    "title": "香港忠意保險約157名客戶資料或外洩 兩平台停用",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtNngxNlVZbjVtcm9oeHFEMkVyWEt0dDhBd0plVkNDWnlwck5zVWlKWWlVNHRsdEJja3g1SHVLa3NHRzgyLS1qMGRqMkxCaURQeFF1ektuY1E4VThjUlpMU2YzVjdWeTZm?oc=5",
+    "source": "TechRitual",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Insurance",
+    "breachType": "Data leak / exposure",
+    "estimatedAffectedCount": 157,
+    "severity": "Medium"
   },
   {
     "id": "800e1ce14b54",
@@ -397,6 +587,32 @@
     ]
   },
   {
+    "id": "0b9bace53070",
+    "publishedAt": "2026-12-24T04:16:00.000Z",
+    "firstSeenAt": "2026-12-29T06:52:28.535Z",
+    "title": "據報金管局要求銀行假期增強戒備 防範網絡攻擊及詐騙",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KNEZzcVhodkF0N2Z1NDlyY0pETFRPZFVpUnRxcHRmOVFQeFd2b2YzdnJfU3c1eUxwZUd4bVN0QlBFaTd2MXBEdHNpMDZqRXhIZFR1Rk03LTdnMFV5RWgw?oc=5",
+    "source": "大紀元時報香港",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
+    "id": "dae6edaa2f63",
+    "publishedAt": "2026-12-24T03:11:48.000Z",
+    "firstSeenAt": "2026-12-29T06:52:28.535Z",
+    "title": "黑客「突襲」港股 | 政政經經 - 財富管理 - 生活 | etnet 經濟通|香港新聞財經資訊和生活平台",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMFU3OVFiZjdma0xPc2luVHpXTWRsN0FEUl82QkVMV1Z4N3hDNHZKUzlNdkFaVWFhWnFnd3NjWnc3Sm1VRjNfcW9VOE9aRGdMOGF0VnRxMjY3SlFxYlFzQ3dlcnI2MW1YS1VpNFAwSjJSSkFQcVYzME9OQnFmaktOR1VHNGwxM1FSRDNlN05rc2Z2YVR6X3Z5ekdWek9rTUhRMElxMHk1UEpSeXFGNFowd1VXaFlVcW9BaUIwVzlR?oc=5",
+    "source": "etnet 經濟通",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
     "id": "8263fe81044b",
     "publishedAt": "2026-12-24T02:04:08.000Z",
     "firstSeenAt": "2026-12-24T05:47:21.106Z",
@@ -525,6 +741,18 @@
     "organisation": "Vita Green",
     "estimatedAffectedCount": 145000,
     "severity": "High"
+  },
+  {
+    "id": "80dc2c56dc3a",
+    "publishedAt": "2026-12-23T15:00:11.000Z",
+    "firstSeenAt": "2026-12-29T06:52:28.535Z",
+    "title": "香港網絡安全事故協調中心提醒企業防範假期期間網絡攻擊",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15X1VxdzB1ZXQxeGYxWVVQVGRmU25USmdJZXNtYjNTcUd0ZlJMUFg3bTBoSERjX0FGNlVuLVVzS296dGdidHRXZFcxMXBkQW1vZ1lJZnhXc1htWmZlSkxGTUIydUVXbDM1?oc=5",
+    "source": "TechRitual",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
   },
   {
     "id": "1f2d4ca38120",
@@ -829,6 +1057,20 @@
     "severity": "Medium"
   },
   {
+    "id": "349dba09453e",
+    "publishedAt": "2026-12-23T04:02:44.000Z",
+    "firstSeenAt": "2026-12-29T06:52:28.535Z",
+    "title": "香港今年56宗證券網攻損失約1億 證監擬免費體檢中小券商",
+    "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qM2d3Z014bldoQ1l4NHBsZDdLU0dhQ2tKekdnOUdab0NvZjhQVzZ1QWg4V2tkZWpaZVBnNU1fR0FFVzE3S3p2VW5lQV9SdmZKME8zOXpsS1NGbXNmTWw1aWYxUXJoT3M2?oc=5",
+    "source": "TechRitual",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
     "id": "86cd8ba28d86",
     "publishedAt": "2026-12-23T03:25:40.000Z",
     "firstSeenAt": "2026-12-23T05:44:28.330Z",
@@ -984,6 +1226,7 @@
     "summary": "勞力士香港（Rolex HK）12 月 22 日通知香港客戶，公司在 12 月上旬得悉系統遭未經授權存取，可能 […]",
     "status": "Unverified",
     "type": "Incident",
+    "organisation": "勞力士香港通知客戶",
     "breachType": "Data leak / exposure, Hacking / unauthorised access",
     "compromisedData": "Names, Phone numbers, Email addresses",
     "severity": "Medium",
@@ -992,6 +1235,11 @@
         "source": "unwire",
         "title": "Rolex 勞力士香港通知客戶系統遭入侵 姓名電話及電郵或外洩",
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNektYR2tNY09rcFlrZi1tU2ZiOThTdms0Qi0tNDlycFNxSTNkWjNLSmxiRnN0SlhLSHZUbm5jVzRiNU15SDZFZ19sQTduX2xEel9Xanl5U291TXBhUDVfSV9td3JKekJvd21UUUpUNnpEa3pRdHpxemwtZ1BuOXpBNWNQSFA?oc=5"
+      },
+      {
+        "source": "TechRitual",
+        "title": "勞力士香港通知客戶系統遭入侵，個人資料可能外洩",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LNGZXc3dmcUExQkRQWmpGUmNaRl9Ed1NGR1QxSERxVDN1c21hNlk3MFhvWFlmLXNvcjlZR0t4bUJZTHJjamxaRXlSdnBxVWk2d05MeU5QVkRMbDZ0UXBtRGR5cTdIdWps?oc=5"
       }
     ]
   },
@@ -1123,6 +1371,16 @@
         "source": "香港文匯報",
         "title": "勞力士系統疑遭入侵15.7萬人私隱恐外洩- 香港",
         "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1MHFLSzRmR2tQdmNYN2ZkWE1UbGxJd2NnVTVEY2NoRnZjR3dnLUhLS0tpNkVnTUx1Q0NGak01Umx0a21odGsta2lPMUVRajZMaV9LNVM3TzZUT2xnYkZCSDVmQWVnbnc3cGlyb2tJYUJTLWNVOVAw?oc=5"
+      },
+      {
+        "source": "TechRitual",
+        "title": "香港勞力士系統遭未授權存取 客戶資料或外洩",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE90OW4zOGI5dlJtRUpEcmlITnNVZS1uWjgyMkJvODk1NmlOdm5kMU80akdoYnp0WGpGeV9EUVBmUHdJLWlYY3ZhUWltSWJ3QTB3ZzBKbGlmN3NNN29ibzVTc2FRamtrTC1a?oc=5"
+      },
+      {
+        "source": "TVBS新聞",
+        "title": "勞力士遭駭客入侵！韓國、香港客戶個資外洩 恐影響逾15萬人",
+        "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SRmlBckQ1MjV2T1ZyV2tKT015Y1Q3ODM4aWVnZXRuZDdrZjdRZUV3LXplNm5vbVdqRUQwR25sc1ZKZEZTYkI5NU9BZHJ0MjQ?oc=5"
       }
     ]
   },
