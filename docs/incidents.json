@@ -1,5 +1,229 @@
 [
   {
+    "id": "a7d9544ab2e3",
+    "publishedAt": "2026-12-31T05:11:37.000Z",
+    "firstSeenAt": "2026-12-31T05:56:57.722Z",
+    "title": "資料外洩丨會計師公會向會財局提交報告",
+    "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOdnFkRGJyUFA4UTJIQjN0a3lwOGZBQ3M5bGFiUzVJTUZsSXo0RGZPNDhLUWxiblBUWTdHSU0xMF9NLW5ETU1qVl81a3JTRFdMd2JDYVRWVFhTS0E0Z2tFNm1sQlZKR0N4eTk4NzRJVmdnSzdLS2RxR2M2UDhhdDFjWTAxbk9ZYkNlZDRqVVZ3WTFyUmZBUWcxRXd1QnJjek9zcFNRSjJsZ2dvd2JibFZ5T3RpY0pRdGcySnJ4TklMUVlaRFJ5VExQYXh5SVdGZ3YtbDZrUGhZbnMtWnR2OXBaTUpMTDVKZlhETFVRRVc3clhzb0JIOFhRODRjMEI0UWY5Si1KMk8zV3dkc1pNM2tTcHBGSFV2Tm5XVGVDaWZJeDlaaWM2d0tiZmphS2xvVHhoTVBrMkRlWXdQUGw4UEtjbmFuaw?oc=5",
+    "source": "信報網站",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "會計師公會",
+    "sectorCategory": "Professional bodies & NGOs",
+    "industrySubCategory": "Professional body",
+    "breachType": "Data leak / exposure",
+    "estimatedAffectedCount": 110000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "明報財經網",
+        "title": "香港會計師公會：已就11萬會員資料外泄事件向會財局提交報告(13:37) - 20261231 - 即時財經新聞",
+        "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxNVE1aV1hoeFVnWDRUOFNYYUROY1hvR2xiVDRDclRRbWZQUjQ2dXpkMFdYazdmaUhBNkFSUTkycDhxdWI4OVNVUkZoVkVyTkxfelZQQXFCMFlEOXYxSnRaWTZSQWJzVHp0UDhhSERlc0tybURpNldNRGFhQnVvWGgtaEZiY0Z2Mi1VdTVxNlRsd3ZGSWpaeFhuUGQwdlVrMGZSWUdPRzRYdWJnNVZCYTVDMlJ3aGFJVTFrbFBjaVVpdHctanNjT3AxNDZOdDN0ZU5LQVNzZE9pUTIzQk5JVVY3MmhtdTExdmI2ZC1DWkVvUjVIMUk4NUN1cDQ0S1F2RzF2c2FCSWNCdlFUbHVfdWZaSGVudEpOTGpabzNEQTRfa2UxUEpSaUNYQXZvbGstMnJUWDZoY2k2dGpmYTZYQU9DcGNiMHdNRVpVeEN3dk5LcnJTWG5WclFQSHBXUlEzZjdWTmVpajA0dnpiSGFqNktkRHZNWmxLQ0pVV1FzbUNUcVpFNjU0LW4wMmZrZmRoZWwtLW9RU2YyYk5TVGhka1BzSlF4aG5UcVNBZENXUzRR?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "9762d128edec",
+    "publishedAt": "2026-12-31T02:02:02.000Z",
+    "firstSeenAt": "2026-12-31T05:56:57.722Z",
+    "title": "HKTVmall 澄清暗網兜售的客戶資料屬偽造 籲勿買勿轉發",
+    "link": "https://unwire.hk/2026/12/31/hktvmall-fake-customer-data-dark-web/tech-secure/?utm_source=rss&utm_medium=rss&utm_campaign=hktvmall-fake-customer-data-dark-web",
+    "source": "Unwire.hk",
+    "summary": "HKTVmall 就有人在暗網兜售所謂客戶資料一事，於 12 月 31 日發聲明澄清，指公司詳細核對樣本後，確 […]",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "HKTVmall",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "SCMP (Hong Kong)",
+        "title": "HKTVmall denies customer data for sale on dark web, calls claims ‘fabricated’",
+        "link": "https://www.scmp.com/news/hong-kong/society/article/3379894/hktvmall-denies-customer-data-sale-dark-web-calls-claims-fabricated"
+      }
+    ]
+  },
+  {
+    "id": "979de2189399",
+    "publishedAt": "2026-12-30T21:34:00.000Z",
+    "firstSeenAt": "2026-12-31T05:56:57.722Z",
+    "title": "Hong Kong broker hacked in HK$16.6m share manipulation scheme",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX2QwR1Z5ZHJPMkRGRk1lTEx1ZDFtNE83REZkNDFCeEdRUXZ0TTV5eGl3OHhOa3diU2VWWTZuR0xaemVIVHZUTVU2dTdVczB2YVNMbTZncHd1SXAtalg1a1FaNTN4dXNpOC1OVEg5bVZNdDctZ255NjFrQ280T1pLTTdpem9aWDdXY00zX3ZlWG1ld3BkUTlLUjB1MVF4WVlw?oc=5",
+    "source": "China Labour Bulletin",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Hong Kong broker",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Securities / virtual assets",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Medium"
+  },
+  {
+    "id": "c3845181c27c",
+    "publishedAt": "2026-12-30T20:36:18.000Z",
+    "firstSeenAt": "2026-12-31T05:56:57.722Z",
+    "title": "銀行逾十宗網安通報 一宗電子賬單外洩 金管局成立專責小組發布兩刊物 籲金融機構強化多重防線",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTSUFmRm45TGNBa0k5TnNidWpJTC0zcktUVmswVm9Wb1NudmRJdUV6SGRFVnp2d1lYWFhPOEI5d2JTSFFUQm1kS3RKMmQ1NXNTamZZNEJGRmFqWjZYb3czR3MwcUpOeWpYcVJPYXhsREZBbjBpQXlF?oc=5",
+    "source": "香港文匯報",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
+    "id": "b97a79e9ab9b",
+    "publishedAt": "2026-12-30T14:43:26.000Z",
+    "firstSeenAt": "2026-12-31T05:56:57.722Z",
+    "title": "香港擬推48小時數據外洩通報：2027企業ERP與AI數據治理挑戰",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPamZHUlJuQml1REF2Yk9IQjg0SGpVNGkxbU85ZTZuNXNUUU5Yd1hDd3JQOGFtM1BKNkdXMHZudk8teGdjQkk5Zk5rNG9OZ1RTX1F4NEgtempsaVV3aHFuU2JXbzZqZGQxR3dfTWI2eGxPQl90aE5vMFJqQ3dXbVlZb0ltQzZ0TFh2a2NRMUF4MXdKYmllQmQtUHQxNERJTURnNVNpMWQ3dHRXdw?oc=5",
+    "source": "unwire.pro",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "organisation": "香港擬推",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
+    "id": "07f9f5c83664",
+    "publishedAt": "2026-12-30T12:30:50.000Z",
+    "firstSeenAt": "2026-12-31T05:56:57.722Z",
+    "title": "Hong Kong health department reports data leak",
+    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zYkVNMXI0STRVZjZ3NEdlU3lGN1JuYUVYa1lsVE4tSEN3MXRtSGxZdC1KWDMzbXVCSzZhak42dnhvdkY5T1gzR0ZPc3pjS2w4MlFWb3dBemJBSW9FdC00U0FYMkJLbVVfRXk3Z2FLTHZpenlBTWdPcHg4alY2dw?oc=5",
+    "source": "Medical Buyer",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Healthcare, Government & Public",
+    "industrySubCategory": "Health services, Government",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
+    "id": "bbfc4eb1fec3",
+    "publishedAt": "2026-12-30T10:42:57.000Z",
+    "firstSeenAt": "2026-12-31T05:56:57.722Z",
+    "title": "5則必讀新聞丨金管局籲強化銀行多重防線 抵抗網攻",
+    "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPSTQ3Z2lyOHdlSFRINXRJTW5acmFzVnhERU5lLWN2ZTdHMGZHQzBxWVhTZGN4bjBNTU9HVzBIOFF4OG5DaVdCU0xFbmNTb1owNXo1MndjMmRVWVBmTmN1UFVSellLM1BicmdvMXBxVjY4b1hDRmowTXFQb2FEWXppdThfNjB6T0dLNkI3N3kxY3o2SXc2RGFFWE9wZTVlS3M3M1F6V1A2bHcxYUVkTTZId2F2Sk5HV2t3VW4ybTk4bTlvMzZXcEQ1T19yUU5oV0s2Y0p6eVAtTHhPeHlobDlIc0taUmt1NkhVUXFyaERlbzB3Y0ZqZUhYMlNfTWtERTV4SFNSejBzdVR0eWEteVRHU2RKdlVRWXVsRXV1ZTUzTEZxS2JVMDRmNGY1RnluLV9KcXd1Q2Y0THhlX3hWWjJxbjhaNnEzdG9meFJfMzJuWFNwVmVySHFEekpnMkNTd044SkdkZk9RMmwxUFIydnJfSEpmUEY?oc=5",
+    "source": "信報網站",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
+    "id": "b538d4aad8a7",
+    "publishedAt": "2026-12-30T10:35:04.000Z",
+    "firstSeenAt": "2026-12-31T05:56:57.722Z",
+    "title": "金管局阮國恒：越多黑客嘗試入侵銀行系統及竊取數據- 香港",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1xY2o5SDNsSC13Y2NFcktVOWowWXk2QWdFRnQ4bVIxVUFDajNoNlRPV1JwREFXZm9RMXp5TzFsMTBVZUlfc1haX1JJRVlOMjdrMXdfUVFUa015dVM4dDhDUEpkbGlnTjhMUnVONnk5X0JfU2I4VHNv?oc=5",
+    "source": "香港文匯報",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
+    "id": "b8e47b37ef4b",
+    "publishedAt": "2026-12-30T10:32:33.000Z",
+    "firstSeenAt": "2026-12-31T05:56:57.722Z",
+    "title": "香港AI網絡攻擊急增 港專責小組發指引應對",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QSzUyeHlJcEJJTWJRZGp5ODdkRGl2TGdNYl8xN2JmeEFXbDVmS0lyTFl5a2taWWNuM3lKc0wyOXdSTnYwQ0dpSUpUUWZqSGJwb2h6bVlsbzl2cXVLUWNuMmxCNnFrQUJJbGNYc1BCVm9Ya3h0UlFfMWotZ9IBX0FVX3lxTFBCS1htaGxCX3pnWFlJUHkzN2gzNUE4RU5hS1NKaGJqZmhqc0VlZjlvM0FtZUE0aTVycDFndTVpV2VIRkJIY1lEUzRBblA4d255YW1WTUZQUVhYUjlnVTFn?oc=5",
+    "source": "經濟日報",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
+    "id": "3763db0ffa82",
+    "publishedAt": "2026-12-30T09:11:33.000Z",
+    "firstSeenAt": "2026-12-31T05:56:57.722Z",
+    "title": "金管局本月接獲十多宗網絡安全事故通報",
+    "link": "https://hk.news.yahoo.com/%E9%87%91%E7%AE%A1%E5%B1%80%E6%9C%AC%E6%9C%88%E6%8E%A5%E7%8D%B2%E5%8D%81%E5%A4%9A%E5%AE%97%E7%B6%B2%E7%B5%A1%E5%AE%89%E5%85%A8%E4%BA%8B%E6%95%85%E9%80%9A%E5%A0%B1-091133690.html",
+    "source": "Yahoo 新聞 (香港)",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Banking",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "Yahoo 新聞 (香港)",
+        "title": "金管局接獲十多宗網絡安全事故通報 八成涉直接針對銀行系統攻擊",
+        "link": "https://hk.news.yahoo.com/%E9%87%91%E7%AE%A1%E5%B1%80%E7%89%BD%E9%A0%AD%E5%B0%88%E8%B2%AC%E5%B0%8F%E7%B5%84%E7%99%BC%E6%8C%87%E5%BC%95-%E5%8A%A9%E6%A5%AD%E7%95%8C%E6%87%89%E5%B0%8Dai%E9%A2%A8%E9%9A%AA-%E8%A8%B1%E6%9B%A6%E5%BD%A4%E5%A0%B1%E9%81%93-111526896.html"
+      }
+    ]
+  },
+  {
+    "id": "474dffe2eb0f",
+    "publishedAt": "2026-12-30T08:25:05.000Z",
+    "firstSeenAt": "2026-12-31T05:56:57.722Z",
+    "title": "《香港第一個五年規劃》講座系列— 香港國際數據私隱學院x 香港網絡安全事故協調中心「個人資料收集及保留實務與資料外洩防範及應對」研討會",
+    "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQazlra1dzelBKY0lIY1N1VFZjMU1Ma2FDTW12V1RiQlVJY1hPVlJwRW1sSkF6QjdzandBc1QyMVFqM3IwYkhvbnBPdVVOd0x1MkEyZ1d2QkMtX0xUUWd6NnZJRktHaTdONGVuU0VIYUdiODU5dEJEd0xMN1J2VTZ5NkhOTE9HNjVNeW9DNzY0ZTEtTkY4VUxFQkNGTEFBU0hqY2pkaHZXNmkybnRTVXJXOVBrNG53cjhQbmN5YVVMdmhuWXZGOS1VTnlTVWE2MzdERkNUZndBVUlRV1F2NF9UbGtHQU5scmtFbDUySWpCNTN5T01yczFTcVhTTkhSZ3ZPcGg5RkljOExkdWY5M3hWdDJFRjNnTmN4c1FMNEFNT0tDMUp6aElUeHlwVkxibjBmQ0lrUVBUSGE3dU9ndWNQakJ2dkZyUC1zenRvQm5PRjd0cjlKQkY5dm0yby12QjQ?oc=5",
+    "source": "HKCERT",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "sectorCategory": "Education",
+    "industrySubCategory": "Higher education",
+    "breachType": "Data leak / exposure",
+    "severity": "Low"
+  },
+  {
+    "id": "4f76eb1f0b0c",
+    "publishedAt": "2026-12-30T08:18:00.000Z",
+    "firstSeenAt": "2026-12-31T05:56:57.722Z",
+    "title": "Singapore Investment Platform Endowus Suffers Data Leak, Hong Kong Accounts Unaffected",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hUURNdGVURHQ4YTJCNjdONTdJWXZhbFN6UHc1T2IyLWd0U3FxeXVtY0VlTFNLNmFNLWpLTVp0SWJtZ2FaM1VqSFByT1QzbVhTMlZmaldNT2RRMDRyMHZ6QVd1dVpvNHFFcG5iUlo0SnA?oc=5",
+    "source": "AASTOCKS.com",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "Singapore Investment Platform Endowus",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium"
+  },
+  {
+    "id": "a694c9a86a22",
+    "publishedAt": "2026-12-30T08:18:00.000Z",
+    "firstSeenAt": "2026-12-31T05:56:57.722Z",
+    "title": "新加坡投資平台「智安投」資料外泄香港賬戶未受影響財經新聞Financial News",
+    "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR25FYkhZTkxxeWNwTFZLLU5sck42Z3V2MElOQ1hxcmQ1NDB1TGMzSG5PRS11UTdFWHAxY05zVjk4TUlEdzVWb09sbTc5YXhvRzNpQUNwR2JTaGV3c1NLN1k5ZUdMXzBiMGQ2Ym8xSzJJWlVOVFIya3Vya2MtaXlDQkJiT1lhZw?oc=5",
+    "source": "AASTOCKS.com",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Finance & Insurance",
+    "industrySubCategory": "Financial services",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "AASTOCKS.com",
+        "title": "新加坡投資平台「智安投」資料外泄香港賬戶未受影響美股US Stocks Quote - 外圍新聞內容Golbal News Content",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNODZrSXJEYWpiWGpLS1dMY2NhV2NMcXBhRGd2MzA2ZnJuQWFKaTU5OEJFYzZLYjlqWDlaRHNxWTJfNzdxT1JwcU5zV0FPb3djRW01cGwwclllZndVYnJCSm9GTVljMHdORV93cWRsZk1SZFVrd01XWEJmd09NYkhZdFVYcldDQm9yaVpr?oc=5"
+      },
+      {
+        "source": "AASTOCKS.com",
+        "title": "新加坡投資平台「智安投」資料外泄香港賬戶未受影響Financial News",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZnFkdHlfXzc4b3I0U091WExfSThfN3lKakVJVnhXdExyeVNSWW9RdzZnTDFEbUFXNmtxQnlJUG9EZFEybXAtUXAzdE9jc1ZNWFFUTHh5QVJoWmdQdTIzVkdnM2UydjRYVVZDZ19TdW9tb1RqYS1QVTJLUnZOQ3Bsc29ZS3ZjdG9qQi1SalVWdw?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "7a0b2385a9de",
+    "publishedAt": "2026-12-30T08:00:31.000Z",
+    "firstSeenAt": "2026-12-31T05:56:57.722Z",
+    "title": "“Hong Kong’s First Five-Year Plan” Seminar Series – Hong Kong International Data Privacy Academy x HKCERT Seminar on “Best Practices for Personal Data Collection and Retention, and Data Breach Prevention and Response”",
+    "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQZk1hbE1ZeUdCV3FWcXJRQjJEUV8tSVlxUDZrdnMyNUVZdzZvQ0pnczNHQzhibzB3WWI1aGswemRsLWo2Z1BVOV9iWklIUlZuS3o1ZUhMdnBHTjItLVFIVmpRd3piRWtFZUYzNjVfeVAtUnNoSW9QQ0lhejktSnZRUm9oUEloZWFyTVVFUTAyTThaYXpHeXJhVHpBb1A2TjdJRUhqaHlURU1aUUVudDJiZGkwMFljcjJqUS1TbmZDRVdqekN5QzJjaGl5Z1VtdGRLMmlQVlJDY2VhUndHdWZmVnZ4NTNQR2dvSnZtSUwtd0VDcEppcTluRV9pSjdIQk5ZY0xhUGFDWjVLeUxDOXFXb2xXaDk3enh6UEdFeDB2RFFuUWpKTnFtaWNhOEFFZnpJeF9hU0ZvUkowSTZiV3cxNzk5Rk1ESmpRNzRYdDNkclE3Z1lIVkNPejBoVQ?oc=5",
+    "source": "HKCERT",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "severity": "Low"
+  },
+  {
     "id": "b616dc5e378a",
     "publishedAt": "2026-12-30T05:37:44.000Z",
     "firstSeenAt": "2026-12-30T05:55:19.153Z",
@@ -75,6 +299,25 @@
     "title": "前私隱專員倡企業設資料保障主任 指外泄頻因權責不清法例落後 促建機構違例名冊 - 20261230 - 港聞",
     "link": "https://news.google.com/rss/articles/CBMiwgRBVV95cUxPcHVlTUp2RzkyMmdkdWxUZnBtN2wwRnlfb3B6Mlg3Zm82UFJaV2xKc3RQeHNJbThpbTRkWFdKS3VVUWYycXNBUkluQmtTSzBhUXRHdmlGOVoxdmoxUDFBbjNkTEloX09WRF80Vy1iNGFKY2UyYkg1YzdWRnV6MV9jV2ozY2NFMVZ5djc2aXYyUVBGMF9oanMzd1kzWVhMaVNUU2k2cmlvSGk5bDh4ZGVaWTczb1V6Tl9NS1JTaHlZMW53eUltbkwxVXdrTUlnNDlBWXphTVkzNmVmVGJpbnV2a0ozLXdzS3FzWVhxbWQwdVZIY1UzMzRWVkhjM0FLLWJBV1RIX2xvVXBMdkU5ZWw0MmgxQ0pEZXFqSEc3T2V1cVpXVGFwYWtJYXlkbTM1QlJjZXNvX0ZsdkF1VmV3N1VNTElBTFNJUDBzRlhSWnRJTF92S3B0dzZOT1Jsblo3bVNIalJ6OWk2cjZsbHVmN000eXl1ZkZwamhsS0d1UmpFNG1FSlFLb0YyUUJIX1VtMUpwOS1ZbVlqRWEya2ZWcE1RTTBIQTA2Nl93NkNzdVVSd25OOHZsa01DNjhvTGxrX3U3VEt4ZW5vTF8xQmhfZWc3V0E1MXFPeHVhMjlvc0ZHemQ3eUY0QUx1bXRjMDIzTTlGc2UyZ0xjVHF0aXA3UVpIaFNPMXF0enFRdDA3SkVWMWhPTnViUXU0N2t4YlpkNFN0alV6cXVWQUhxY0czVVBkSFBOS2wyOThDdFpxaUk3bTVXZw?oc=5",
     "source": "明報新聞網",
+    "status": "Unverified",
+    "type": "Incident",
+    "breachType": "Data leak / exposure",
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "明報新聞網",
+        "title": "前私隱專員倡企業設資料保障主任 指外泄頻因權責不清法例落後 促建機構違例名冊 - 20261230 - 圖片看世界",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOGxIc3hWUXhCSnQwekhxMk5fRHVKMVB5dHhoR1FnUVZfX2dNTThFOVJQYlFMSjJMTVl5b1Ftd05kOC1jTWNwWTFjV0FSQ1dKMy03SEV5QzRFUThpNlBIZURhTGZONGZsanVvY3F2WTQ0aWVCdW14bHdveldXQ1d3VEk3WDFoT3J1b2d3cklOS05SbkxTS2l5Y2RhTnpSMTA?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "c9330b88f180",
+    "publishedAt": "2026-12-29T20:22:28.000Z",
+    "firstSeenAt": "2026-12-31T05:56:57.722Z",
+    "title": "資料外洩擬須48小時內通報政制局：中小企不例外- 香港",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03RUV3VDJxa09ncEdTc1A2djJ1aVN2a1V3UU96TkgyUGVNT3p3MGZTS0lwM2hHa0wtX0dKV0JpOWEyVThHM0RFbWQ5eWNHVUxrZkozTnc0eGY4bnE0SDNTdER0elBDcE5ncG4zRTVCdVczaGNYLWhZ?oc=5",
+    "source": "香港文匯報",
     "status": "Unverified",
     "type": "Incident",
     "breachType": "Data leak / exposure",
@@ -161,7 +404,14 @@
     "organisation": "Hong Kong health department",
     "sectorCategory": "Healthcare, Government & Public",
     "industrySubCategory": "Health services, Government",
-    "severity": "Medium"
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "NewsCord",
+        "title": "Hong Kong Health Department Investigates Matilda Hospital Data Breach: 5 outlets compared",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdmtWSS1pME5LQVVrWmRTRklrTlQwZ3pNZmZvLTdMWkZ0UGRqdTZ6S3ZIMkNTV1BROUQ5NElGbG1GWGttOXdDLTFiVFNNRDZRZi0zaW94U0J3b3R6dXFsaXgxNjNGYUlldy1BUV82TWNIYXZKX3F6TUNDOS1zcjN2cmhqSDlUTUY2SkkyVk5ZaFRJVTdmV3JDaF90VVdiTEV5WFUwMjJobHFYMno1TlcydjBpLTBjSGF4d0dCcE9pc2NqUFRYdzEtVjdPQ1FaUjlTeXNrdVVyeDdqaFU?oc=5"
+      }
+    ]
   },
   {
     "id": "6d2b61c6f5bc",
@@ -308,7 +558,14 @@
     "status": "Unverified",
     "type": "Policy / News",
     "breachType": "Hacking / unauthorised access",
-    "severity": "Low"
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "香港01",
+        "title": "AI黑客攻破香港最弱缺口 一次性免費保安掃描難防守｜思路研究會",
+        "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOdy04Y2I0QjZBNUUxc2VKTXFyMWdWSE80bTZ1bWJtMU44ckI4X3ViLUtvY2x5RjJGWTk4ZU13bzNxaV83ak96Mk5LV1RKZExtVnRMNDdqYVJ6Slh1cXFDeEZnNTVQVFVQZzBLMGJkWjBkeE9YOHdaSGlTcnhvRDExSDNHMzRjVEI3OTN3cGZCS3NhN0U1STVXN0M3X3cxcWduZndlMkFEemdXSHBEN3lrR0k4emVReGZ0aWZ6SGFCRGtvWHp0ZmtYMmtLSXRMMkVFcE5EWmxBeGhXYUVMa3BNbVZyVGI4QzFpMjJVbVZXMTRjVlBQSW5yTmFYdjhTaWNuamU1REhWeXpHdzlxaTFZeUN2RjJ4VnNSNTVpNlF6U3lLVnlTazhOQ0V3TjN5WEk4OTBmQjUzM3dKalhURXlZOFlxMi1KNVpfTU0wVWNqdWlzOUFVNGRueXIxNXpBeWoxd3pEeGpyQlBfUkFsT0ozaUl6RkdsOWw3NFo4QlA3SjAxa3pjd2ZIQWhxSWNoUTM4RGR0eS1WT0g1c3NXbzlzeEtJc2JFSHlYQ1E?oc=5"
+      }
+    ]
   },
   {
     "id": "5127af89b631",
@@ -355,7 +612,14 @@
     "breachType": "Data leak / exposure",
     "compromisedData": "HKID numbers",
     "estimatedAffectedCount": 157000,
-    "severity": "High"
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "蕃新聞",
+        "title": "勞力士遭駭 台灣客戶身分證號恐外洩、香港估15.7萬人受影響",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1jSlpzTm91ZWZsYVp4ZVY4T2ExZUNwUXhQSWhpa3h1cXRGbmxxZ2RkU21zZXpsQWxJMlE1WHR6cVduMzZxc1o5ZHhWN1pRRUJDOUE?oc=5"
+      }
+    ]
   },
   {
     "id": "275efcb5fbe6",
@@ -693,7 +957,19 @@
     "sectorCategory": "Transport & Logistics",
     "industrySubCategory": "Transport",
     "breachType": "Data leak / exposure, Hacking / unauthorised access",
-    "severity": "Medium"
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "TechRitual",
+        "title": "宜家家居香港第三方物流系統遭入侵 約 16,328 名顧客資料或外洩",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53ZlRncEtJZEVka3JmV0dtaFI2cEtLakNqZjdyOFZYN0wyemZQZTNZZkpGTU5Wb0VwbFFybXlRU2E4Q3hoOFNxOXc4RTA3VEcydDhIQ0U2SVlIVGpFNF9tdHRfZWM1eDln?oc=5"
+      },
+      {
+        "source": "星島頭條",
+        "title": "IKEA香港第三方物流商遭入侵 逾1.6萬顧客資料外洩",
+        "link": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQZlBFdE16Z05LbnBTZUVkRlptUXNFRERxTTRvd21fTWlLcmFEOVAtY1ZoQmV3QkhFbU9idEtnZkFjVDZPWTItaGxHUzBISTVVanpwQ3NBcU9XbzYtanJ6M0Nxbnppa1FUU0lBZTJxZVlySUp3VjNtaHh5M0ViNHFVVGY0SUdzR0t4YTZVOGo1SElHUjhNSjJpZ2lILWdtNEZBcGQ4MjYxOHZFSUpub0hwX0dIVWtKTWlXci1UazFXaUpTbzRiUUVvUlRzZ1RMNVdCVUVFRl95aUQ2c2Y0VkEwQXkteVdaYmZLM3c3SEtSYXZVTTNfbzg1d2VDSWxaNV9ObmV4Y0R1N29XdzBaVG9lVUxEV2V6NU1feHFFT0I5TENQdDhyd1dGalFMaW5SV0trLU43SmtmdDhxMl9sLWszQ21ua2R0eXdMYXV2QQ?oc=5"
+      }
+    ]
   },
   {
     "id": "be43a5bac36c",
@@ -922,6 +1198,11 @@
         "source": "Nation Thailand",
         "title": "Data breach at Rolex Hong Kong may affect 157,050 people",
         "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tZXk4eDQtdUVXbnFnYWV5Ti1vdkh6VFhsV2FveU1RMGNPaG5ZNVFtLW1NR3VleXlWc2hhQ2o0dHNmWkltZUJtemNYdVFHUTRNbXVVei1kd1dxc1loVGRZ?oc=5"
+      },
+      {
+        "source": "jiji press",
+        "title": "Data breach at Rolex Hong Kong may affect 157,050 people",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56QjJFYVBTSGE2S1FQc2w1NzJlS25jMk9ZN2Q4SkM5Nk42RGZFaTR0cG9mcXZWSk1scElJckYxTng2Z0s4cHVWYTRsdFE4OG5UdzZjUkVsV1dTSHI0ZUtTaWdra3cta2Ffa2NuSHVn?oc=5"
       }
     ]
   },
@@ -973,6 +1254,11 @@
         "source": "TechRitual",
         "title": "香港宜家家居確認送貨系統遭未授權存取 約 1.6 萬名顧客資料可能外洩",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BdTIyWFgzWEJXYWV3UnBudnJaN3dYUUVxN2QwMzdObGxTcDUyNk9hdGU3VzhJb285Q050aS1fN0ktbnY3SG1Ra1NPYTZsVmRHY0tQcWFpZFc1VW5GQk9jZ1BzZUpUSnlB?oc=5"
+      },
+      {
+        "source": "TechRitual",
+        "title": "香港宜家家居確認送貨系統遭未授權存取 約 1.6 萬名顧客資料可能外洩",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDNG9BZ29qcVJRcHBVZHRUSkxndUhCUlAxc0VGS3dNdWZ2NC13NkVVWG9ld0o0UC1rdGlKSWRrTldkLXNDVF81WTJIRG1VRGxVclktWVhCTFhhU0RtQXFYbWl5LXpRRnU5?oc=5"
       }
     ]
   },
