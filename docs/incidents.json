@@ -1,5 +1,198 @@
 [
   {
+    "id": "a309a0e1ec74",
+    "publishedAt": "2026-12-31T16:08:36.000Z",
+    "firstSeenAt": "2027-01-01T06:24:39.205Z",
+    "title": "Adventist Hospital breach larger than thought as 646,000 and 965,000 records hit",
+    "link": "https://www.scmp.com/news/hong-kong/society/article/3379990/adventist-hospital-breach-larger-thought-646000-and-965000-records-hit",
+    "source": "SCMP (Hong Kong)",
+    "summary": "Hong Kong Adventist Hospital has revealed that a data breach reported last month was far larger than first thought, spanning two hospitals and compromising personal data for 646,000 people at one site and 965,000 at the other. The Health Bureau said it was highly concerned about the incident. As a…",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Healthcare",
+    "industrySubCategory": "Hospital / clinic",
+    "estimatedAffectedCount": 965000,
+    "severity": "High"
+  },
+  {
+    "id": "750cb7c953b8",
+    "publishedAt": "2026-12-31T15:05:15.000Z",
+    "firstSeenAt": "2027-01-01T06:24:39.205Z",
+    "title": "Health Bureau highly concerned about data leakage incident of Hong Kong Adventist Hospital",
+    "link": "https://www.info.gov.hk/gia/general/202612/31/P2026123100761.htm",
+    "source": "HK Government Press Releases",
+    "status": "Official",
+    "type": "Policy / News",
+    "organisation": "Hong Kong Adventist Hospital",
+    "sectorCategory": "Healthcare",
+    "industrySubCategory": "Hospital / clinic",
+    "severity": "Low"
+  },
+  {
+    "id": "88550424e296",
+    "publishedAt": "2026-12-31T14:45:56.000Z",
+    "firstSeenAt": "2027-01-01T06:24:39.205Z",
+    "title": "資料外洩｜「香港警察招募App」有帳戶遭未經授權登入 涉約540個帳戶",
+    "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxNdExNSWRucVd4c0xSM1BEdXFOd2xDUVZ0a0R2QWE4Wm4tREJ2LUhlUVQ0a2dlSjVyVjFPcnFqRTRKNGFqaHlnRU01YWp0RE9oS2ZJUllmb0E4WERDc0xjQ1dRZDlfWXNfOUhpT3BjcWM0SDdVQ1R6alRET2FXcTRUeHN4YnRPYk9PZXBqcjN5aTB2OFNqVXJWaFc3d2ZuWG9veGpZcENqNDJaQzBMMDJKLVJfV0Nzay1WVTZWU1g4aDM2WjJjTl9pa1YybV9EclZvQ0lmU3VRemlBTkI1aVRQQXVfZUt1Mml0eXVES0lIZElHenVnckYtM1J2TkdvODZLMHJCWExKT005eVBLZzZBdXdtSGJ0Vk9HM05PaG8tSWRldTBLdGpPM0Q0MlBVd3VnckhHX2t6czBtMFF4alEzMDhNSUFGV20za0tJbGEzaDEtR0kzd0Y5YXlrMEJ4ekdvWGh1NFhSRGVnQ3RoMWpKRjdXQnp5OE8xRXRlTUdEYlRsTTBCVlBRNVltOWhXMTJfUGlXek4xR3BpVGhTeG1sX29iRVNXWlRpTmZGVWxGLUtaa1E?oc=5",
+    "source": "香港經濟日報HKET",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Telecom & Technology",
+    "industrySubCategory": "Telecom / IT",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "estimatedAffectedCount": 540,
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "dotdotnews",
+        "title": "資料外洩｜香港警察招募App遭未授權登入涉約540個賬戶- 港聞",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1jbEZodHRZT2lZaG1rS3JmaG55UXNRamVyTVNrVl9KZnZmblJ3bDMzaEg2Z0R2THRGVk1MeFlINzBzbnNOSGJld0phVWlPQTJEMkVxMWhXT3FqWnRoZTV5TU1ya0lpdW5uRkdnbHotN1dGR0hrYnZ6RklB?oc=5"
+      },
+      {
+        "source": "追光者 Pulse HK News",
+        "title": "黑客之都？｜「香港警察招募APP」遭未經授權登入、涉約540個帳戶",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xVmxzcElFLUtGUlo3VmtFODVLUHV6aFg4NmgzUkd0bE80djVYM2o1QmFTV3F3dTNPMG4ycEUyZmRyMWNlalQzU2x6NUJxYlhzajFGVHN4WmxfVE9VSWtN?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "c32ddce4c295",
+    "publishedAt": "2026-12-31T14:41:27.000Z",
+    "firstSeenAt": "2027-01-01T06:24:39.205Z",
+    "title": "衞生署繼續跟進早前公布的私家醫院網絡安全事件",
+    "link": "https://www.info.gov.hk/gia/general/202612/31/P2026123100663.htm",
+    "source": "政府新聞公報",
+    "summary": "就香港港安醫院—司徒拔道本月初公布一宗網絡安全事件，衞生署一直密切跟進及調查，今日（十二月三十一日）接獲香港港安醫院—司徒拔道以及港安醫院—荃灣通報，發現事故影響範圍較原先通報遠為廣泛。衞生署高度關注事件，隨即展開調查，亦已要求醫院於四星期內向署方提交詳細調查報告。 根據香港港安醫院—司徒拔道最新提供的資料，院方聘請的獨立網絡安全專家在調查早前一宗涉及其司徒拔道分院的網絡安全事故期間，發現司徒拔道分院的病人紀錄系統和荃灣分院的診斷影像部病人紀錄系統均曾遭未經授權存取，分別導致646 600名人士和965…",
+    "status": "Official",
+    "type": "Incident",
+    "sectorCategory": "Healthcare",
+    "industrySubCategory": "Hospital / clinic",
+    "estimatedAffectedCount": 600,
+    "severity": "Medium"
+  },
+  {
+    "id": "c5c304c8c2dd",
+    "publishedAt": "2026-12-31T14:27:22.000Z",
+    "firstSeenAt": "2027-01-01T06:24:39.205Z",
+    "title": "Police report cyberattack on their recruitment app",
+    "link": "https://news.rthk.hk/rthk/en/component/k2/1883631-20270101.htm",
+    "source": "RTHK",
+    "summary": "Police say a cyberattack has hit their recruitment app. In a statement on Thursday, police said an initial investigation pointed to about 540 accounts in its HKPF Recruit app being hacked. The force said it was contacting those affected to check personal data, and to warn about suspicious phone…",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Government & Public, Telecom & Technology",
+    "industrySubCategory": "Government, Telecom / IT",
+    "breachType": "Hacking / unauthorised access",
+    "compromisedData": "Phone numbers",
+    "estimatedAffectedCount": 540,
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "China Labour Bulletin",
+        "title": "Hong Kong police recruitment app hacked, about 540 accounts affected",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRnV3MHBTeGpSRTFvSFJlSnRpcUFnUGt4bkNUaUJYaHd4RWN1LTh6MFhwcW5Wd09IakQtdE9GS0pGNEQzT2kwaXBXX2hwa2JWZzlidFdERXhjZkx3d1ZvTFZfMG9oakdJeGpRY3VhYjVpYW9wdzVIWEdZbzh3VkNIellaOW9JOHBCNDJ2bUlTMEFLOEE2T1NqLXJNOG5PUmFY?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "cafdda055b7a",
+    "publishedAt": "2026-12-31T14:21:25.000Z",
+    "firstSeenAt": "2027-01-01T06:24:39.205Z",
+    "title": "港安兩醫院資料外洩分別涉96萬及64萬人 醫衞局即時暫停港安與醫健通連接",
+    "link": "https://hk.news.yahoo.com/%E6%B8%AF%E5%AE%89%E9%86%AB%E9%99%A2%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9-%E6%B6%89%E5%8F%8A160%E8%90%AC%E4%BA%BA-142125631.html",
+    "source": "Yahoo 新聞 (香港)",
+    "summary": "港安醫院資料外洩受影響範圍擴大，荃灣及司徒拔道兩間醫院分別涉及96萬及64萬人。醫衞局表示高度關注，即時暫停港安醫院與醫健通系統連接，要求醫院提交進一步跟進報告。 司徒拔道港安醫院早前公布，約1200人的資料有未經授權披露風險，經檢查後院方確認受影響人數逾64萬，資料包括2026年11月18日前求診者的臨床病歷、醫療報告、信用卡號碼最後四位數字等。 荃灣港安醫院的診斷影像部病人記錄系統亦遭未經授權存取，涉及逾96萬人，包括2026年12月30日前求診者的影像診斷報告、身份證號碼等。院方已通報衞生署及警方等，會陸續通知受影響人士，對事件深表歉意。 #要聞",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "港安兩醫院",
+    "sectorCategory": "Healthcare",
+    "industrySubCategory": "Hospital / clinic",
+    "breachType": "Data leak / exposure",
+    "compromisedData": "HKID numbers, Payment card data, Medical records",
+    "estimatedAffectedCount": 960000,
+    "severity": "High"
+  },
+  {
+    "id": "d0027be426a5",
+    "publishedAt": "2026-12-31T14:20:52.000Z",
+    "firstSeenAt": "2027-01-01T06:24:39.205Z",
+    "title": "Cybersecurity incident involving HKPF Recruit app",
+    "link": "https://www.info.gov.hk/gia/general/202612/31/P2026123100705.htm",
+    "source": "HK Government Press Releases",
+    "summary": "The Police discovered yesterday afternoon (December 30) that accounts on the \"HKPF Recruit\" mobile application had been accessed without authorisation and immediately conducted an investigation and took corresponding follow-up measures. Initial investigation revealed that the incident involved…",
+    "status": "Official",
+    "type": "Policy / News",
+    "sectorCategory": "Telecom & Technology",
+    "industrySubCategory": "Telecom / IT",
+    "severity": "Low"
+  },
+  {
+    "id": "016c854dc4b4",
+    "publishedAt": "2026-12-31T13:25:06.000Z",
+    "firstSeenAt": "2027-01-01T06:24:39.205Z",
+    "title": "司徒拔道港安醫院資料外洩範圍擴大事隔近個半月確認波及荃灣分院分別涉約64.6萬及96.5萬人",
+    "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxNakhRTWJJdFR5Y08zX09ITjlSQU4weGdGVmtucE85amRsUEpxSy1KSFZTU1dwMlZ0WEYxa1VLVFdyY3ptQnpwNXlFN2Z3VnpKcy1jNTJ5WVZPblBFNWlQRnhJbXpJWEo2MzBBZ1l6bzR4UzZ0d3J2OXRhTm1Va3VIMkUwME9OeFRhamhvYUpMNXhjaFBZMFpOSFJfN1RYRkM3NGhVclBGQXBHSi04X1BLUzdEYk5TQVg3WDVtbEV1cUdieDlnWmZxamZvRFB2eko5RHJWd25wd0ZYTDdwUXJIazhKaXJ1bTNrU2dBNGhBbWhVWTB3SUtYbllSRnJ0Z1VYb19VdFhodm85d3ZDb1lLemlENDVEc2Ria2l0LUtWUGVzcWZma1lrYzFsTWJkN2VVaHNDeWt2eWZJRkxONFZKQTdyNTM0ZGdHbVNWSktLUHNrM0lMV0RmdW93eVVuWEQ2MlZpRU1feXlscFl0Y01qNHNZZmZkaWoxRUtsQVd2aEpGMkE3a2REeDIyajhOUmFVclZVck1MRHl2cEZMQXVhWVZua0IxVTNTSGptaThKWm1MTDhEZ2V1V1VKR1dRUk50ZEg2aHpMWXRrSHhuc19GYzdQZmZxZ3lBN19yMGhmSXhZLWhER3dIWXg1aF9oSy1yZGV5RXlUbDc3Z2tQZVM5S0w2RFBDSkpGekoxZGw1aXJpNlNFM0w1MFdLaWRyOXc0YkJ1SVNtZXE?oc=5",
+    "source": "星島頭條",
+    "status": "Unverified",
+    "type": "Incident",
+    "organisation": "司徒拔道港安醫院",
+    "sectorCategory": "Healthcare",
+    "industrySubCategory": "Hospital / clinic",
+    "breachType": "Data leak / exposure",
+    "estimatedAffectedCount": 965000,
+    "severity": "High"
+  },
+  {
+    "id": "a1b72046387d",
+    "publishedAt": "2026-12-31T13:12:03.000Z",
+    "firstSeenAt": "2027-01-01T06:24:39.205Z",
+    "title": "醫務衞生局高度關注香港港安醫院資料外洩事故",
+    "link": "https://www.info.gov.hk/gia/general/202612/31/P2026123100740.htm",
+    "source": "政府新聞公報",
+    "summary": "醫務衞生局（醫衞局）轄下電子健康紀錄統籌處（統籌處）今日（十二月三十一日）接獲香港港安醫院（港安醫院）通報，該院按當局要求聘請獨立網絡安全專家深入調查早前一宗涉及其司徒拔道分院的網絡安全事故後，發現其司徒拔道和荃灣兩所分院的電腦系統均曾遭未經授權存取，醫院內部系統所儲存的病人醫療紀錄遭到外洩，事故影響範圍較原先通報遠為廣泛。醫衞局高度關注事故，為審慎起見已即時暫停港安醫院所有醫療機構與醫健通系統的連接，以確保醫健通的系統安全及完整性，直至確認機構所有系統安全風險已經受控。鑑於事故的嚴重性，統籌處已即時要求港安醫院採取一切必要措施，徹底隔離受影響系統、堵塞已知及潛在保安漏洞、妥善處理及減低對病人…",
+    "status": "Official",
+    "type": "Incident",
+    "organisation": "香港港安醫院",
+    "sectorCategory": "Healthcare",
+    "industrySubCategory": "Hospital / clinic",
+    "breachType": "Data leak / exposure, Hacking / unauthorised access",
+    "compromisedData": "Medical records",
+    "estimatedAffectedCount": 1610000,
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "RTHK",
+        "title": "Adventist Hospital hack worse than first reported",
+        "link": "https://news.rthk.hk/rthk/en/component/k2/1883649-20270101.htm"
+      },
+      {
+        "source": "China Labour Bulletin",
+        "title": "Hong Kong Adventist Hospital data breach affects over 1.6 million patients",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWXFjb0VVenpmT0x6dGhWTEFXaUJSUHVLU2lsM2VqdUFLR3hHTDdFN1ZoNzJwOXpoR1dJZ05Ka3V2WllLUkdzakx1cFJTMEpYVWMwX29OZmJiSkMzdE1VWjdmbk1RSHFfSEdBMVBGaFJveU1VUUM5czRXNlh3NkhsakdvaU9FZ3dvTUhza1NvVko2NjdieVdRblpleE83M21K?oc=5"
+      },
+      {
+        "source": "明報新聞網",
+        "title": "香港港安醫院上月資料外泄 司徒拔道及荃灣兩分院分別逾64萬人及逾96萬人資料受影響 (21:47) - 20261231 - 港聞",
+        "link": "https://news.google.com/rss/articles/CBMixgRBVV95cUxNbFVCSlhueUd6LWdTakRYNFBJRkcyV2ZGYjdBbmZJdG4zODhCbHJiaGlELWV6eFJuXzZ1a0RFZTN2VXdYQURka203VFdMLUxUR1RZQ0pVTU15dERmV0g3UlFfbExueXA5ZGlNWHEtZjY4Y3VWcEZGWXlnWUxTa214Q0xMMTJMOWVzZzlTRWtyV0ZiVTFqNWlvbDhlTTVjd1dCNk93WjhTZy1GdXkyTHJsNkxYWFFIMzN4ZmtSLWttaFZiVEg3R1dzX2xQR3lULUhCdjU3WmNXVUpwckhXVklGUFRwamdKeWw4dnVUZEY1amo1WWVQUkw0SFZNSjdyQ3hqWWkyckJMLXI1aHNOU1ZuWk5ZT0RVQk1Qdy1ITHE4S1hscjEzbVZsVllXSDY1MTU3b0NTMHZ1NXUyWUxjcUkteWozZ0thOHU5YkM0N2ZVTlhNdzhwSmNxTVg2VkxzSGxkM0haNWdKQ0JfMHAyNmpMVWdib0dLYjFpcHBDM3NmWkx5OGhoNU5uZnFoMWYyRkxMSnNzSWZ5cUhCTlE4SF9DRnJxa3pVZFBybmgwbVhmSTZERkpiY2dlb1U1UGlkNU1DZktFVzNTajl3Q0RHX3lOLXp3dDc1TWIzWVlvNXY1d0M0N1NPTGtIajVoNzlvbnFBb3pib2xHTThaeXpmTklYbkZvcVk4bXgxTk1fNjAtV3JKYXNKS2tfOTRwbkcwUUVidjhRbFJxcTlQUWFGV2pWUTNzLVlJdkdPMW9uckFzall6ejJWVmc?oc=5"
+      },
+      {
+        "source": "singtao.ca",
+        "title": "港安醫院資料外洩擴大 醫衞局：即時暫停港安所有醫療機構與醫健通連接",
+        "link": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxQcGtjLUVwdE14bXF2WkZWQTlHS0FNT0daYjNmN2JLeDBMRkxXMjhxb25DWEU1SWxlUnl6S2piSWlzRGlpTEFUd0tWZGtfaVpGUkNVRFVGVE1rLXpxNFo0WWtDRWhaa0M1Q3V4REp2QXc1enQ4am13RnE2dDRLd2FHN0tFa2FnaFdoc2ZFdEFjd1c5THEtRzFUZW9PbHZ1b21IT0xHa3pHQUdGWFRKNnJuYlRGMmtVcnFkQ2V0NnQxMGpnLWd3M3J0a2tzTElGNTFwTUpzbXo2WjZtMi1rSjJZSG80My1wWXNIekVVZVRJdDV2c3d2Qmd6VWpkeEYyMkxfZ0d2cWpkQ2VvQzdwSFF4M3FQM0JPVmRRMENYTnNIZ1J2TTRPalZKMkUwWHowNW9ubXJTdnY0Y3JoOEtHY0hhaHQwNWRxY29pLXF2UlNRRUNQc3VCUFBTbEJ4b1ozanIwbHNGbXlJU1dEcDd5eV9zRzA0cDBqcXdlaGNzbzhDODN4bURIcHhrTnh4cFFMalljelZHVF9HNnI4WGQ2dE4xb3FhZmJvX1ZKWVhDcXRqQ1JfTFFOWW9wM2pmTWhJaklJZjBEVV9iR3UyWDhLbTRpdENvZVBiT01rQ2JoczlfdzTSAYwBQVVfeXFMUHh5eHJyNmpEQWtYVzBnbGhGblRNOTZvd0dUNVFOZ25BY2dsQnowVzF3VTRiWlI3VkhyUDVkQ1BBdUh0NFFkSzZ4OXJtNTVrMzZzTDVpMkt0cHkxU0c5MVJtaGZyano3emF3SWpKci1CQnN5SmlXdXk1Q0lWZEpDczNtTGpkYmhvWGlvRkw?oc=5"
+      },
+      {
+        "source": "香港文匯報",
+        "title": "醫務衞生局高度關注香港港安醫院資料外洩暫停其與醫健通系統連接- 香港",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHSTZuQTlkWTlzMEVWNVJVVmlCVEZQM1pGX0s4RngtNjhmN0k4bDVRTUh2Tnc3OGk5LS1BdW1rRkdsamgya0JKMUlGTnFlSjJmZ0U3M01abmVrQU1IOXRGM0RXLTU4eXJabnFDUlBxNGtPb1gwZmln?oc=5"
+      },
+      {
+        "source": "巴士的報",
+        "title": "Data Breach Affects Over 1.61 Million Patient Records at Two Hong Kong Adventist Hospital Sites; eHealth Link Suspended, Hospital Ordered to Submit Report Within 4 Weeks",
+        "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQWHlXYmVSZFY3QmJ0cG9oLUV5TE5QcWYzbmFvLUlLeWtFNmJiY0swYVB1ZjhrbFpqUGZCR2RrU2JpWWhwdFp2WmRoVGpPVVhEc3lwRE9XMFVRM0tWNTBUU0Yyd3N0OGRPWVFkUm5pajUtenM3b2ozNFZoVU0zY0YzalczbHRib2s5c1FZYjF1RmJST3EwbzFHMVQ5OV9seWVUanhIUG14V01TSFdMbWFDNzBiM2s0VXZvaTlra3M0bTFRNW96NEFjMGc4SnNPb3FVMmx1OWUxeWtjTGFyQUhlS3Y1SVNWcG1zTXJGZjMxckszdkVleHRNaXEzeEVjaFFEbjZ1aVRjNDdqaGJmSVhlamVWUTRDbkxYei1vVkxHUXlySkZ0cHV1TXh0andTTEZIZG9XRXhPWGl5R2k2aWowUA?oc=5"
+      }
+    ]
+  },
+  {
     "id": "a7d9544ab2e3",
     "publishedAt": "2026-12-31T05:11:37.000Z",
     "firstSeenAt": "2026-12-31T05:56:57.722Z",
@@ -19,6 +212,11 @@
         "source": "明報財經網",
         "title": "香港會計師公會：已就11萬會員資料外泄事件向會財局提交報告(13:37) - 20261231 - 即時財經新聞",
         "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxNVE1aV1hoeFVnWDRUOFNYYUROY1hvR2xiVDRDclRRbWZQUjQ2dXpkMFdYazdmaUhBNkFSUTkycDhxdWI4OVNVUkZoVkVyTkxfelZQQXFCMFlEOXYxSnRaWTZSQWJzVHp0UDhhSERlc0tybURpNldNRGFhQnVvWGgtaEZiY0Z2Mi1VdTVxNlRsd3ZGSWpaeFhuUGQwdlVrMGZSWUdPRzRYdWJnNVZCYTVDMlJ3aGFJVTFrbFBjaVVpdHctanNjT3AxNDZOdDN0ZU5LQVNzZE9pUTIzQk5JVVY3MmhtdTExdmI2ZC1DWkVvUjVIMUk4NUN1cDQ0S1F2RzF2c2FCSWNCdlFUbHVfdWZaSGVudEpOTGpabzNEQTRfa2UxUEpSaUNYQXZvbGstMnJUWDZoY2k2dGpmYTZYQU9DcGNiMHdNRVpVeEN3dk5LcnJTWG5WclFQSHBXUlEzZjdWTmVpajA0dnpiSGFqNktkRHZNWmxLQ0pVV1FzbUNUcVpFNjU0LW4wMmZrZmRoZWwtLW9RU2YyYk5TVGhka1BzSlF4aG5UcVNBZENXUzRR?oc=5"
+      },
+      {
+        "source": "信報網站",
+        "title": "資料外洩丨會計師公會向會財局提交報告",
+        "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQaWZGTnNvVmxob0t0ZVBic1pEQXV4aUo2WHIxYms3NVJaMGhGdTc3anpsUnNkZ0ZkWk1JYUZyaGFVc1JTWGhkR0hBVGw0UWxLeDBheTZ0a3FRcW1DUVM0TV9qTGllRFc4OEpNeThMNHZLNUVaa0p0TG90bnN5M0did1JMRWsxSWNqRVk2ekxUWVlVWkRvVEQ0djRTaTZGaXNmekVGMkFqZlZmd0lNdm4wTGFXYzZtUVQtTE1xcEMyczJCNWR5bi1Rci1Fci16T1AzZm92UzhlX0xqX3F5di1FZ18wTHM4SmZpWC10bWk3T3U0UkhUTVdzMm9BNWpJRHBWWXI5Y0RXZm9DR0M0MVoyMGZSVkg1a2kxT2RjOGRsakhhcngzd0g5ZWZXT3R5OExZSGEwMEpzQQ?oc=5"
       }
     ]
   },
@@ -101,7 +299,7 @@
   },
   {
     "id": "bbfc4eb1fec3",
-    "publishedAt": "2026-12-30T10:42:57.000Z",
+    "publishedAt": "2026-12-30T10:42:56.000Z",
     "firstSeenAt": "2026-12-31T05:56:57.722Z",
     "title": "5則必讀新聞丨金管局籲強化銀行多重防線 抵抗網攻",
     "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPSTQ3Z2lyOHdlSFRINXRJTW5acmFzVnhERU5lLWN2ZTdHMGZHQzBxWVhTZGN4bjBNTU9HVzBIOFF4OG5DaVdCU0xFbmNTb1owNXo1MndjMmRVWVBmTmN1UFVSellLM1BicmdvMXBxVjY4b1hDRmowTXFQb2FEWXppdThfNjB6T0dLNkI3N3kxY3o2SXc2RGFFWE9wZTVlS3M3M1F6V1A2bHcxYUVkTTZId2F2Sk5HV2t3VW4ybTk4bTlvMzZXcEQ1T19yUU5oV0s2Y0p6eVAtTHhPeHlobDlIc0taUmt1NkhVUXFyaERlbzB3Y0ZqZUhYMlNfTWtERTV4SFNSejBzdVR0eWEteVRHU2RKdlVRWXVsRXV1ZTUzTEZxS2JVMDRmNGY1RnluLV9KcXd1Q2Y0THhlX3hWWjJxbjhaNnEzdG9meFJfMzJuWFNwVmVySHFEekpnMkNTd044SkdkZk9RMmwxUFIydnJfSEpmUEY?oc=5",
@@ -111,7 +309,14 @@
     "sectorCategory": "Finance & Insurance",
     "industrySubCategory": "Banking",
     "breachType": "Hacking / unauthorised access",
-    "severity": "Low"
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "信報網站",
+        "title": "5則必讀新聞丨金管局籲強化銀行多重防線 抵抗網攻",
+        "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQemtoaXJBQVllOHpMTHFwTzl1em9MVk1iZGVfdHF2QUptSlFzU2ZqU1BYSkVjbFJ2NkExZU56N0xiNnFTT3dqY2xGYlZrVXUtS3FxU1U5MDhPakZuWXY0d05NZTlEQ250RFJibk9YV3BESkxEbS1LaVdJMmtYbmFlS1NTc0sta1J5YzMyenJCZDJQenFQVDRCYjRqRWRQNHg4UG1yR3NaUEh5TXJPRlROR0dEQnJyU09Rdm10ZTN1SjJlTlRmeWh1aDdCbjBRSnVETl9NTkFEQl9rU3FKMEdfX1ZjYUdFUTJtcXJNQmx1LUZ1M2pVeHhRd3BkQ0FibC1MbkFfSjVfcXpSUVdINEVHOHUxNlhkQ29vV2t4c3VzNWNsZkw4bDFsejZ1alhIaVRULTFEUk1qV3BDM211dUp0RW40QVNSMEk1RHgxbUptSnhsWjdyeVBrcU5VcWphV1hUSzJGSTF0TWZGRG1oZUJIS28xVQ?oc=5"
+      }
+    ]
   },
   {
     "id": "b538d4aad8a7",
@@ -137,7 +342,14 @@
     "status": "Unverified",
     "type": "Policy / News",
     "breachType": "Hacking / unauthorised access",
-    "severity": "Low"
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "經濟日報",
+        "title": "香港AI網絡攻擊急增 港專責小組發指引應對",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5yWVFfX29IOFNyaXdMUEZoOERFU1B5WnN6ZTNsLUpHMEthdFhLMkVFVkVNamcya001TWEzVi05X3dDd1ZIOWxUTGFpSV83T2xvbmhwN2Y5RmY2Z9IBX0FVX3lxTFBCS1htaGxCX3pnWFlJUHkzN2gzNUE4RU5hS1NKaGJqZmhqc0VlZjlvM0FtZUE0aTVycDFndTVpV2VIRkJIY1lEUzRBblA4d255YW1WTUZQUVhYUjlnVTFn?oc=5"
+      }
+    ]
   },
   {
     "id": "3763db0ffa82",
@@ -184,7 +396,14 @@
     "type": "Incident",
     "organisation": "Singapore Investment Platform Endowus",
     "breachType": "Data leak / exposure",
-    "severity": "Medium"
+    "severity": "Medium",
+    "relatedLinks": [
+      {
+        "source": "AASTOCKS.com",
+        "title": "Singapore Investment Platform Endowus Suffers Data Leak, Hong Kong Accounts Unaffected",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNzVyQ0JQUFBHMnJ0ajhFelFVa2ZuUkVPcUtIa2RFMGdSODItU1hoTVhLOS1NTmN5U3l1RUJ3TnhRUG4tLWV2Y1VUVk81ZEdlQTF5TVVGTmxTTnNzT3U4VkpXZE91ZW1LOUFJRWRzUS1WUkY5cFh4RzJQc2JTYzFlaHR5STU4QQ?oc=5"
+      }
+    ]
   },
   {
     "id": "a694c9a86a22",
