@@ -1,5 +1,43 @@
 [
   {
+    "id": "2e60079f4a3c",
+    "publishedAt": "2027-01-02T01:00:17.000Z",
+    "firstSeenAt": "2027-01-02T05:47:48.412Z",
+    "title": "警方呼籲市民提防偽冒反詐騙協調中心網站（附圖）",
+    "link": "https://www.info.gov.hk/gia/general/202701/02/P2027010200069.htm",
+    "source": "政府新聞公報",
+    "summary": "警方今日（一月二日）表示，發現一個偽冒警務處反詐騙協調中心的虛假網站，誘騙市民提供個人資料，呼籲市民提高警覺。反詐騙協調中心官方網址為 www.adcc.gov.hk。 警方指該偽冒反詐騙協調中心網站（hxxps://adcc18222[.]com）並非官方網站，市民切勿點擊相關超連結或向該網站提供資料。市民若曾向該網站提供資料或對反詐騙協調中心網站有任何查詢，請致電24小時防騙易諮詢熱線：18222。 警務處提醒市民切記以下防騙資訊： 市民瀏覽網站時應小心核對網址； 切勿點擊來歷不明的連結，或向可疑網站提供個人資料、報案資料、銀行帳戶資料或密碼；…",
+    "status": "Official",
+    "type": "Policy / News",
+    "sectorCategory": "Government & Public",
+    "industrySubCategory": "Government",
+    "breachType": "Phishing / Scam",
+    "severity": "Low",
+    "relatedLinks": [
+      {
+        "source": "香港電台",
+        "title": "警方呼籲市民提防偽冒反詐騙協調中心網站 勿點擊相關連結",
+        "link": "https://news.rthk.hk/rthk/ch/component/k2/1883747-20270102.htm"
+      }
+    ]
+  },
+  {
+    "id": "5b033b3bd369",
+    "publishedAt": "2027-01-01T10:43:16.000Z",
+    "firstSeenAt": "2027-01-02T05:47:48.412Z",
+    "title": "港鐵稱採用業界最優方案防網絡入侵",
+    "link": "https://news.rthk.hk/rthk/ch/component/k2/1883701-20270101.htm",
+    "source": "香港電台",
+    "summary": "港鐵公司主席金澤培在本台節目表示，港鐵一直採用業界最優的網絡安全方案，防範黑客入侵。同時，港鐵持續引入數碼化科技，包括具備預測能力的專項AI技術，令服務更高效，更可靠。金澤培指出，AI是很有用的工具，但在涉及安全的相關決定，港鐵仍會依靠專業人員判斷，不會交由AI全盤決定。 編輯：劉景輝",
+    "status": "Unverified",
+    "type": "Policy / News",
+    "organisation": "港鐵",
+    "sectorCategory": "Transport & Logistics",
+    "industrySubCategory": "Transport",
+    "breachType": "Hacking / unauthorised access",
+    "severity": "Low"
+  },
+  {
     "id": "a309a0e1ec74",
     "publishedAt": "2026-12-31T16:08:36.000Z",
     "firstSeenAt": "2027-01-01T06:24:39.205Z",
@@ -11,8 +49,29 @@
     "type": "Incident",
     "sectorCategory": "Healthcare",
     "industrySubCategory": "Hospital / clinic",
+    "breachType": "Data leak / exposure",
     "estimatedAffectedCount": 965000,
-    "severity": "High"
+    "severity": "High",
+    "relatedLinks": [
+      {
+        "source": "Hacked.com",
+        "title": "Hong Kong hospital leak exposes 965,000 imaging patients’ records",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0eFhiWl9SYy04LVVmWjlJaURtcEJfUkwwMWNqMTdYamlySUxqU0VyREdvbmo5QzJtS1JaU0JNaUVHNmxONUlRaWFSWkp6blRhdmJMSHV6WHhxcEhwMWstN2FwaHJVd3EydGwwOWlFRGFFVUZyakxGblFndHdPclU?oc=5"
+      }
+    ]
+  },
+  {
+    "id": "e41f555269e8",
+    "publishedAt": "2026-12-31T15:24:03.000Z",
+    "firstSeenAt": "2027-01-02T05:47:48.412Z",
+    "title": "Hong Kong Suspends eHealth Access After Hospital Data Breach",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPR0wxRUViRXQ5a0xlOXAzMlBEOVR0TVR3aVByeldTVVlIVExKTUNad3d0bHJQWVhDaXNYVmlrOFppb19zc1NmSk1ibHNjNnh1X0g3bTI1bldIQnJNRjlsam80bldiUzVZYUF6S3hUdVhRU2dqNnJ0Tk1laTI0VGJ3SlplelpTSzZhUjN1M1JR?oc=5",
+    "source": "OpenGov Asia",
+    "status": "Unverified",
+    "type": "Incident",
+    "sectorCategory": "Healthcare",
+    "industrySubCategory": "Hospital / clinic",
+    "severity": "Medium"
   },
   {
     "id": "750cb7c953b8",
@@ -189,6 +248,21 @@
         "source": "巴士的報",
         "title": "Data Breach Affects Over 1.61 Million Patient Records at Two Hong Kong Adventist Hospital Sites; eHealth Link Suspended, Hospital Ordered to Submit Report Within 4 Weeks",
         "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQWHlXYmVSZFY3QmJ0cG9oLUV5TE5QcWYzbmFvLUlLeWtFNmJiY0swYVB1ZjhrbFpqUGZCR2RrU2JpWWhwdFp2WmRoVGpPVVhEc3lwRE9XMFVRM0tWNTBUU0Yyd3N0OGRPWVFkUm5pajUtenM3b2ozNFZoVU0zY0YzalczbHRib2s5c1FZYjF1RmJST3EwbzFHMVQ5OV9seWVUanhIUG14V01TSFdMbWFDNzBiM2s0VXZvaTlra3M0bTFRNW96NEFjMGc4SnNPb3FVMmx1OWUxeWtjTGFyQUhlS3Y1SVNWcG1zTXJGZjMxckszdkVleHRNaXEzeEVjaFFEbjZ1aVRjNDdqaGJmSVhlamVWUTRDbkxYei1vVkxHUXlySkZ0cHV1TXh0andTTEZIZG9XRXhPWGl5R2k2aWowUA?oc=5"
+      },
+      {
+        "source": "香港01",
+        "title": "港安醫院資料外泄擴大 醫衞局暫停該院所有醫療機構與醫健通連接",
+        "link": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxQbjh6LXdWXzNPNDdZU00waW1RUlMtbnU3NVNYZFdQcWNVVzVnN0xneVFVWW54RDNJUEU3YTZZQXUzUVMxa2RiUnJGTEYwNVZybFEwOGI5ZE5NZWNJQ0JfQXJKcVNmbHBIeTdpcGZfcUFocTFWUFZiZFVnVDN1bmJ1X0hIdlk4dG1JUjdUcTBiMXFKRDFMQVh0ZUJkdFJ0VEE2NmQzdUxKNWh5ZnBHSzJuMXUybjNOSmdNYW4tOFRERS1RdUl1SkRYc3B2Y0NCaEprUjVMcmo1UkRjWEY5QUw2WUZHQkkxV05Yc3Z1SjZrV0JvZWEtVXkxZVVsT0oyRVlNdWkwYTJUb0lZa3VuSVVpWi1uTmt6eDUxM090aU4tWEVJcGg4d2I1QUo0SEVhQURNMVBNQmZhOTBxY1NQTG9xbnY2UW1pRG5ZWWtuNVc3RlBwTjVwUHhQR3MyUjdYbFJFRGpncUZkaXJpU2VDN1g2NmM1djhPQ25uYnhKUDRTQ280X3J1UnhwXzFFUXdORXp5R0xJSm1YeDlLX3F2WHc0TUZ3eWNJc1BmclAzTlFHQnJfb1JNWlR0aFFTZFc4TDJxRDdqTTRlWVlsUzV2Z090SHJ2RQ?oc=5"
+      },
+      {
+        "source": "香港01",
+        "title": "港安醫院資料外泄擴大 衞生署：已要求院方四周內提交調查報告",
+        "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxNMlFqcVRsMzVnT1RoUWJacml1dnhFS0U5cDJLQkdhNmdGeFNiTGFJQU1PX2hpSERzejU2bzZ5TWk1TkFraFFPRjF2UGZGOEdfelFuMWFDcTJ5VXlkUGgtczhBVnZ3dXk3LVdOUktfVjdsSkRmSWhuSVZCdUtNaF94X2lHa1YtR0FuVzUtSl9PZG9pc2lCamU3RmRRV1BUVHJrMk02N3lCNDBQWXJod0hmZjFaSE9PeDItLUg4YnpRTEJhMmhQQWNCN21hWXgwNHhvNHkxOTJwcEFDM3lYZXVZZTlvemxESE9NQVF4ZVBZYXZhS1R5QUtQRDhTcmx0dTZnbm91Y3FuNWpCNlYtOVU2TEx3eUJEYkstVXNiVWcycGRQTXVCREVuVzgxTG1rcDVGTlFURE9SSDBHWjNEd3R5MENmMFpBUDBQTDBhdEpsYkxLbl8yMFRoUGlLN2JVUTNiWXBxZTFLaDR2NXZkS3o5ZWNzNkdMMlB1NjdkYlExMWF3bDQ5bEVLbEtBSUlRSUthWFppWlZxQ09hSjY0azBDTThJOTRaZkhwTW5FaFVFVE1ZVWptZlRvRS15U2g?oc=5"
+      },
+      {
+        "source": "大紀元時報香港",
+        "title": "港安醫院兩分院系統外洩事件擴大 涉逾161萬人",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ZWUg2UGowcm11eldILVBsaHNWc3FVLU9kTkdIT0dFMVRKX05DQ19TTHNMMFREUmJVdXFKWG8wNDRTNXkxQ3hQbEh3SUlPc3h4VGdFend6X1NwVDFQT0ZJ?oc=5"
       }
     ]
   },
@@ -315,6 +389,11 @@
         "source": "信報網站",
         "title": "5則必讀新聞丨金管局籲強化銀行多重防線 抵抗網攻",
         "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQemtoaXJBQVllOHpMTHFwTzl1em9MVk1iZGVfdHF2QUptSlFzU2ZqU1BYSkVjbFJ2NkExZU56N0xiNnFTT3dqY2xGYlZrVXUtS3FxU1U5MDhPakZuWXY0d05NZTlEQ250RFJibk9YV3BESkxEbS1LaVdJMmtYbmFlS1NTc0sta1J5YzMyenJCZDJQenFQVDRCYjRqRWRQNHg4UG1yR3NaUEh5TXJPRlROR0dEQnJyU09Rdm10ZTN1SjJlTlRmeWh1aDdCbjBRSnVETl9NTkFEQl9rU3FKMEdfX1ZjYUdFUTJtcXJNQmx1LUZ1M2pVeHhRd3BkQ0FibC1MbkFfSjVfcXpSUVdINEVHOHUxNlhkQ29vV2t4c3VzNWNsZkw4bDFsejZ1alhIaVRULTFEUk1qV3BDM211dUp0RW40QVNSMEk1RHgxbUptSnhsWjdyeVBrcU5VcWphV1hUSzJGSTF0TWZGRG1oZUJIS28xVQ?oc=5"
+      },
+      {
+        "source": "信報網站",
+        "title": "5則必讀新聞丨金管局籲強化銀行多重防線 抵抗網攻",
+        "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxPOUhPbnBVblRmdXJCNDNBNV81aTJNdFlBc2V5bVRMQnFMT2JPdXZQZUJIaHRWVzZMMlB3Z1FsaS01MDZ5SzlEOG9zNTRERUEzMTNmUDhFSnJPamY4R2lQVWxQV1B6NzRONEpMYUZ2UTF4SS01RkNVNlFlYm9Wc3UyT3dSa2J6WERuWEl0SnVQbjdBbjNUV0lJVkJiaDRMQnI3dDZsZW8wSXFTajcyYm11OF9Nd01CVE9uS3lwOGdxcDRmaW94UzRCZVN2OEs2U3Y4WG41WGRqSHVFYnJkSXlyOHl0bzl0X2ZwMDhqeFBqdElsOExjY3hSNjBhWWt0RVFtbzFHZFhYTGxobGthZ29zS1JNRXBoUnFxb0JyVnNQNXVUUGdSMW5kb0dhSjMyaF9uc2djdkdJRnpqQWlhN0g5Wncya1BRT2dBcFktVVl4X3BMRWZJeUE0aUo3V0JQYVlHb1ZUdENadzhHTmZM?oc=5"
       }
     ]
   },
@@ -428,6 +507,11 @@
         "source": "AASTOCKS.com",
         "title": "新加坡投資平台「智安投」資料外泄香港賬戶未受影響Financial News",
         "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZnFkdHlfXzc4b3I0U091WExfSThfN3lKakVJVnhXdExyeVNSWW9RdzZnTDFEbUFXNmtxQnlJUG9EZFEybXAtUXAzdE9jc1ZNWFFUTHh5QVJoWmdQdTIzVkdnM2UydjRYVVZDZ19TdW9tb1RqYS1QVTJLUnZOQ3Bsc29ZS3ZjdG9qQi1SalVWdw?oc=5"
+      },
+      {
+        "source": "AASTOCKS.com",
+        "title": "新加坡投資平台「智安投」資料外泄 香港賬戶未受影響",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QN1l5NlJ6b0tPd00wNTRrT3ZvVDdwN05Ca05SNV8xcnh2WTFScGN4UHdmelpjdGtqYjE4ZGROVi1odjMyRGdqVjB1dzJkbjJYSU5BMFhYbnk0Qm9veEo1dXhRTmFNMktENk03cFUtWVVQYkhfZ3NTSWJkNGhWeFk?oc=5"
       }
     ]
   },
